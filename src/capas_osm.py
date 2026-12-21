@@ -3,6 +3,7 @@ import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__
 from provincia import PROV, EPSG, CRS, NOMBRE_PROV
 import json, os
 import geopandas as gpd
+import pandas as pd
 from shapely.geometry import LineString, Polygon, Point, MultiPolygon
 from shapely.ops import unary_union, polygonize
 from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
@@ -117,42 +118,62 @@ def fondo(ax, escala, caja, limite=None):
         if escala == "ciudad":
             rios[rios.tipo != "river"].plot(ax=ax, color="#3f7fb5", linewidth=0.4, zorder=6)
     if escala == "ciudad":
+        ancho = max(x1 - x0, y1 - y0)
+        # cuantas etiquetas entran segun el tamano de lo que se ve: en una ciudad grande, solo las principales
+        grande = ancho > 7000
+        max_calles = 25 if ancho < 4000 else (12 if ancho < 7000 else 6)
+        max_ref = 8 if ancho < 4000 else (5 if ancho < 7000 else 2)
+        sep = 0.09 * ancho                      # distancia minima entre etiquetas
+        puestas = []
+        libre = lambda p: all((p.x - a) ** 2 + (p.y - b) ** 2 > sep ** 2 for a, b in puestas)
         if "calles" in C:
             k = C["calles"]
             princ = k.tipo.isin(["primary", "secondary", "tertiary", "trunk", "primary_link", "secondary_link"])
+            fuertes = k.tipo.isin(["primary", "trunk"] + ([] if grande else ["secondary", "tertiary", "primary_link", "secondary_link"]))
             menor = k.tipo.isin(["residential", "unclassified", "living_street", "service", "track"])
-            k[menor].plot(ax=ax, color="#1a1a1a", linewidth=0.22, alpha=0.75, zorder=7)
-            k[princ].plot(ax=ax, color="#1a1a1a", linewidth=0.9, zorder=8)
-            # nombres de las avenidas y calles principales (el tramo mas largo de cada una)
-            nom = k[princ & (k.nombre != "")].copy()
+            k[menor].plot(ax=ax, color="#1a1a1a", linewidth=0.12 if grande else 0.22, alpha=0.5 if grande else 0.75, zorder=7)
+            k[princ & ~fuertes].plot(ax=ax, color="#1a1a1a", linewidth=0.35, alpha=0.8, zorder=8)
+            k[fuertes].plot(ax=ax, color="#1a1a1a", linewidth=0.8 if grande else 0.9, zorder=8)
+            # nombres: solo de las vias mas largas (el tramo mas largo de cada una), sin amontonarlas
+            nom = k[(fuertes if grande else princ) & (k.nombre != "")].copy()
             nom["largo"] = nom.length
-            for n, g in nom.sort_values("largo", ascending=False).groupby("nombre"):
+            largo_total = nom.groupby("nombre").largo.sum().sort_values(ascending=False)
+            for n in largo_total.index:
+                if len(puestas) >= max_calles:
+                    break
+                g = nom[nom.nombre == n].sort_values("largo", ascending=False)
                 ln = g.iloc[0].geometry
-                if ln.length < 250:
+                if ln.length < (600 if grande else 250):
                     continue
                 p = ln.interpolate(0.5, normalized=True)
-                if not dentro(p):
+                if not dentro(p) or not libre(p):
                     continue
                 a, b = ln.interpolate(0.45, normalized=True), ln.interpolate(0.55, normalized=True)
                 ang = __import__("math").degrees(__import__("math").atan2(b.y - a.y, b.x - a.x))
                 ang = ang - 180 if ang > 90 else (ang + 180 if ang < -90 else ang)
                 ax.text(p.x, p.y, n.replace("Avenida ", "Av. "), fontsize=5.5, rotation=ang, ha="center", va="center",
                         rotation_mode="anchor", path_effects=halo, zorder=12)
+                puestas.append((p.x, p.y))
         if "referencias" in C:
             r = C["referencias"]
             nom = r.nombre.fillna("")
-            claves = r[(nom.str.contains("Hospital|Municipalidad", case=False) & r.tipo.isin(["hospital", "townhall"]))
-                       | ((r.tipo == "industrial") & (r.area > 50000))
-                       | ((r.tipo.isin(["park", "stadium"])) & (r.area > 40000) & (nom != ""))]
-            claves = claves.drop_duplicates("nombre")
+            muni = r[(r.tipo == "townhall") & nom.str.contains("Municipalidad", case=False)]
+            hosp = r[(r.tipo == "hospital") & nom.str.contains("Hospital", case=False)].assign(a=lambda d: d.area).sort_values("a", ascending=False)
+            otros = r[((r.tipo == "industrial") & (r.area > 50000)) |
+                      ((r.tipo.isin(["park", "stadium"])) & (r.area > (150000 if grande else 40000)) & (nom != ""))].assign(a=lambda d: d.area).sort_values("a", ascending=False)
+            claves = pd.concat([muni, hosp, otros]).drop_duplicates("nombre")
+            n_ref = 0
             for _, f in claves.iterrows():
+                if n_ref >= max_ref:
+                    break
                 p = f.geometry.representative_point() if f.geometry.geom_type != "Point" else f.geometry
-                if not dentro(p):
+                if not dentro(p) or not libre(p):
                     continue
                 txt = f.nombre or {"industrial": "Parque Industrial", "hospital": "Hospital", "townhall": "Municipalidad",
                                    "park": "Parque", "stadium": "Estadio"}.get(f.tipo, "")
                 ax.plot(p.x, p.y, marker="s", ms=3, color="#b2182b", zorder=13)
                 ax.text(p.x, p.y + 60, txt, fontsize=5.5, ha="center", color="#67000d", path_effects=halo, zorder=13)
+                puestas.append((p.x, p.y)); n_ref += 1
         escala_y_norte(ax, 1)
     else:
         if "rutas" in C:
