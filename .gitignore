@@ -1,0 +1,16 @@
+data/censo_raw/
+salidas/*/*.parquet
+salidas/*/*.gpkg
+salidas/*/radios2010.csv
+salidas/*/radios2022.csv
+salidas/*/*.pdf
+salidas/*/*.txt
+__pycache__/
+.DS_Store
+# OpenStreetMap de los departamentos de la provincia: se reconstruye con colab/corrientes_2_osm_colab.py y src/osm_provincia.py
+data/*/osm/osm_red_vial.json
+salidas/provincias/*/viviendas_localidad_2022.parquet
+salidas/provincias/*/personas2022_edu.parquet
+data/provincias/*/osm/osm_red_vial_provincia.json
+salidas/provincias/*/viviendas_municipio_2022.parquet
+salidas/nacional/

@@ -1,0 +1,72 @@
+dpto,codgl,municipio,codloc,localidad,pob,radios,mapa
+46007,460007,Arauco,46007010,Aimogasta,14223,20,True
+46007,460007,Arauco,46007050,Villa Mazán,1057,1,False
+46007,460007,Arauco,46007030,Bañado de los Pantanos,353,1,False
+46007,460007,Arauco,46007040,Estación Mazán,319,1,False
+46007,460007,Arauco,46007045,Termas de Santa Teresita,213,0,False
+46014,460014,La Rioja,46014010,La Rioja,208638,257,True
+46021,460021,Castro Barros,46021020,Anillaco,2219,3,True
+46021,460021,Castro Barros,46021010,Aminga,1190,1,False
+46021,460021,Castro Barros,46021030,Anjullón,534,1,False
+46021,460021,Castro Barros,46021070,San Pedro,464,1,False
+46021,460021,Castro Barros,46021060,Pinchas,417,1,False
+46021,460021,Castro Barros,46021050,Los Molinos,306,1,False
+46021,460021,Castro Barros,46021080,Santa Vera Cruz,278,0,False
+46021,460021,Castro Barros,46021040,Chuquis,236,1,False
+46028,460028,General Felipe Varela,46028050,Villa Unión,5921,9,True
+46028,460028,General Felipe Varela,46028020,Guandacol,3131,4,True
+46028,460028,General Felipe Varela,46028040,Pagancillo,1027,1,False
+46028,460028,General Felipe Varela,46028030,Los Palacios,525,1,False
+46028,460028,General Felipe Varela,46028010,Aicuña,237,0,False
+46035,460035,Chamical,46035010,Chamical,14758,18,True
+46035,460035,Chamical,46035020,Polco,106,0,False
+46042,460042,Chilecito,46042010,Chilecito,39327,43,True
+46042,460042,Chilecito,46042090,Nonogasta,8116,7,True
+46042,460042,Chilecito,46042140,Vichigasta,4252,5,True
+46042,460042,Chilecito,46042070,Malligasta,2207,1,False
+46042,460042,Chilecito,46042120,Sañogasta,2164,2,False
+46042,460042,Chilecito,46042040,Colonia Malligasta,582,1,False
+46042,460042,Chilecito,46042060,Guanchín,317,1,False
+46042,460042,Chilecito,46042130,Tilimuqui,311,0,False
+46042,460042,Chilecito,46042110,Santa Florentina,253,0,False
+46042,460042,Chilecito,46042080,Miranda,249,0,False
+46042,460042,Chilecito,46042100,San Nicolás,185,0,False
+46042,460042,Chilecito,46042050,Colonia Vichigasta,76,0,False
+46042,460042,Chilecito,46042020,Colonia Anguinán,73,0,False
+46049,460049,Famatina,46049070,Famatina,3215,4,True
+46049,460049,Famatina,46049090,Pituil,1046,1,False
+46049,460049,Famatina,46049050,Campanas,992,1,False
+46049,460049,Famatina,46049060,Chañarmuyo,318,1,False
+46049,460049,Famatina,46049110,Santa Cruz,212,1,False
+46049,460049,Famatina,46049100,Plaza Vieja,203,1,False
+46049,460049,Famatina,46049010,Alto Carrizal,163,0,False
+46049,460049,Famatina,46049040,Bajo Carrizal,144,0,False
+46049,460049,Famatina,46049030,Antinaco,142,1,False
+46049,460049,Famatina,46049080,La Cuadra,142,1,False
+46049,460049,Famatina,46049020,Angulos,106,0,False
+46049,460049,Famatina,46049120,Santo Domingo,94,0,False
+46056,460056,Ángel Vicente Peñaloza,46056020,Tama,1389,2,False
+46056,460056,Ángel Vicente Peñaloza,46056010,Punta de los Llanos,571,1,False
+46063,460063,General Belgrano,46063040,Olta,5134,7,True
+46063,460063,General Belgrano,46063020,Chañar,859,1,False
+46063,460063,General Belgrano,46063030,Loma Blanca,685,1,False
+46063,460063,General Belgrano,46063010,Castro Barros,76,0,False
+46070,460070,General Juan Facundo Quiroga,46070010,Malanzán,1354,1,False
+46070,460070,General Juan Facundo Quiroga,46070030,Portezuelo,1170,1,False
+46070,460070,General Juan Facundo Quiroga,46070020,Nácate,320,0,False
+46070,460070,General Juan Facundo Quiroga,46070040,San Antonio,107,0,False
+46077,460077,General Lamadrid,46077010,Villa Castelli,1834,2,False
+46084,460084,General Ortiz de Ocampo,46084030,Milagro,3939,6,True
+46084,460084,General Ortiz de Ocampo,46084050,Santa Rita de Catuna,2012,2,False
+46084,460084,General Ortiz de Ocampo,46084010,Ambil,252,0,False
+46084,460084,General Ortiz de Ocampo,46084040,Olpas,173,0,False
+46084,460084,General Ortiz de Ocampo,46084020,Colonia Ortiz de Ocampo,107,0,False
+46091,460091,General San Martín,46091010,Ulapes,3527,4,True
+46098,460098,Vinchina,46098020,Villa San José de Vinchina,2405,4,True
+46098,460098,Vinchina,46098010,Jagüé,195,1,False
+46105,460105,Independencia,46105020,Patquía,1908,2,False
+46105,460105,Independencia,46105010,Amaná,86,0,False
+46112,460112,Rosario Vera Peñaloza,46112010,Chepes,13146,18,True
+46112,460112,Rosario Vera Peñaloza,46112020,Desiderio Tello,714,1,False
+46119,460119,San Blas de los Sauces,46119010,Salicas - San Blas,4287,7,True
+46126,460126,Sanagasta,46126010,Villa Sanagasta,2925,5,True
