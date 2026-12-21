@@ -254,6 +254,9 @@ const CATCOLS = {"categoria": ["#67000d", "#cb181d", "#fb6a4a", "#fcbba1", "#f0f
 let cats = [];
 const esCat = () => IND.find(x => x[0] === selI.value)[2] === "cat";
 let cortes = [], capa = null, ley = null;
+const UNIDAD = k => { const n = IND.find(x => x[0] === k)[1];
+  if (n.includes("(%") || n.includes("%)")) return " %"; if (n.includes("hab/km2")) return " hab/km²";
+  if (n.startsWith("Km")) return " km"; if (n.includes("(m,") || n.includes("(m)")) return " m"; return ""; };
 const fmt = v => v == null ? "-" : typeof v === "string" ? v : (Math.round(v * 10) / 10).toLocaleString("es-AR");
 function quintiles(k) {
   const v = D.features.map(f => f.properties[k]).filter(x => x != null).sort((a, b) => a - b);
@@ -273,7 +276,7 @@ function ficha(p) {
   h += `<tr><td>Poblacion</td><td>${fmt(p.pob)}</td></tr><tr><td>Hogares</td><td>${fmt(p.hog)}</td></tr>`;
   let g0 = "";
   IND.forEach(([k, n, m, g]) => { if (m === "cat") return; if (g !== g0) { h += `<tr><td colspan=2 style="padding-top:6px"><b>${g}</b></td></tr>`; g0 = g; }
-    h += `<tr><td>${n}</td><td>${fmt(p[k])}</td></tr>`; });
+    h += `<tr><td>${n}</td><td>${fmt(p[k])}${p[k] == null ? "" : UNIDAD(k)}</td></tr>`; });
   if (p.tipologia) h += `<tr><td colspan=2 style="padding-top:6px"><b>Tipologia:</b> ${p.tipologia}</td></tr>`;
   if (p.categoria && p.categoria !== "resto") h += `<tr><td colspan=2><i>${p.categoria}</i></td></tr>`;
   return h + "</table></div>";
@@ -293,7 +296,8 @@ function dibujar() {
     if (esCat()) { d.innerHTML = tit + cats.map(c => `<i style="background:${color(c)}"></i>${c}`).join("<br>"); return d; }
     const p = pal(), c = cortes, n = c.length, vmin = Math.min(...D.features.map(f => f.properties[k]).filter(x => x != null));
     const r = [];
-    for (let i = 0; i <= n; i++) r.push([i === 0 ? fmt(vmin) + " a " + fmt(c[0]) : i === n ? "mas de " + fmt(c[n - 1]) : fmt(c[i - 1]) + " a " + fmt(c[i]),
+    const u = UNIDAD(k);
+    for (let i = 0; i <= n; i++) r.push([(i === 0 ? fmt(vmin) + " a " + fmt(c[0]) : i === n ? "mas de " + fmt(c[n - 1]) : fmt(c[i - 1]) + " a " + fmt(c[i])) + u,
                                          p[Math.round(i * (p.length - 1) / Math.max(n, 1))]]);
     if (!n) r.splice(0, r.length, [fmt(vmin), p[0]]);
     d.innerHTML = tit + r.map(([t, col]) => `<i style="background:${col}"></i>${t}`).join("<br>"); return d; };

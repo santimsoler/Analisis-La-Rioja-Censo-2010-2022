@@ -80,7 +80,7 @@ def ind(G, anio):
         "Poblacion de 20 a 29 anos con secundario completo o mas (%)": p("sec20_29", "p20_29"),
         "Tasa de desocupacion, 14 anos y mas (%)": 100 * G.desoc14m / (G.ocup14m + G.desoc14m),
         "Poblacion de 18 a 64 anos no economicamente activa (%)": p("inac18_64", "p18_64") if "inac18_64" in G else np.nan * G.pob,
-        "Poblacion de 25 a 54 anos no economicamente activa (%) (criterio Wisconsin)": p("inac25_54", "p25_54"),
+        "Poblacion de 25 a 54 anos no economicamente activa, criterio Wisconsin (%)": p("inac25_54", "p25_54"),
     }
 
 
@@ -143,7 +143,10 @@ with PdfPages(PDF) as pdf:
                               label="Sin poblacion" if COMPLETO else "2010: radio sin hogares en la muestra"))
             if escala == "ciudad":
                 hand.append(Patch(facecolor=GRIS_FUERA, edgecolor="#999999", label="Fuera de la ciudad"))
-            fig.legend(handles=hand, loc="lower center", ncol=4, fontsize=9, frameon=False, bbox_to_anchor=(0.5, 0.03))
+            uni = tit[tit.rfind("(") + 1:tit.rfind(")")] if "(" in tit else ""
+            uni = {"%": "Porcentaje (%)", "hab/km2": "Habitantes por km2"}.get(uni, uni)
+            fig.legend(handles=hand, loc="lower center", ncol=4, fontsize=9, frameon=False, bbox_to_anchor=(0.5, 0.03),
+                       title=uni, title_fontsize=10)
             fig.text(0.01, 0.008, "Elaboracion propia con microdatos INDEC, censos 2010 (" +
                      ("censo completo, REDATAM CPV2010B" if COMPLETO else "cuestionario ampliado, expandido") + ") y "
                      "2022 (REDATAM, pachadotdev/redatam-microdata 2.0.2). Cartografia: CONICET. "
