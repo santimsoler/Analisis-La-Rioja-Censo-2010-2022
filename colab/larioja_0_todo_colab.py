@@ -34,6 +34,17 @@ if GUARDAR_EN_DRIVE:
     except Exception as e:
         print("No se pudo conectar Google Drive (", type(e).__name__, "): los zips quedan solo en Colab")
 
+def asegurar_drive():
+    # Colab escribe en Drive en diferido: si la sesion se reinicia antes de sincronizar, lo copiado se pierde.
+    # Desmontar fuerza la sincronizacion; despues se vuelve a montar (no pide permiso otra vez en la misma sesion).
+    if not DRIVE: return
+    try:
+        os.chdir("/content"); drive.flush_and_unmount(); drive.mount("/content/drive"); os.chdir(DRIVE)
+        print("  sincronizado con Google Drive")
+    except Exception as e:
+        print("  no se pudo sincronizar Drive:", type(e).__name__); os.makedirs(DRIVE, exist_ok=True); os.chdir(DRIVE)
+
+
 ip = get_ipython()
 estado = {}
 for archivo, zf in CELDAS:
@@ -52,6 +63,7 @@ for archivo, zf in CELDAS:
         print("  no se pudo correr:", type(e).__name__, str(e)[:200])
         ok = False
     estado[archivo] = "listo" if ok else "FALLO"
+    asegurar_drive()
 
 print("\n===== RESUMEN =====")
 for a, e in estado.items():
@@ -61,6 +73,7 @@ with zipfile.ZipFile("larioja_todo.zip", "w", zipfile.ZIP_STORED) as z:
     for zf in listos:
         z.write(zf)
 print(f"\nLISTO -> larioja_todo.zip {os.path.getsize('larioja_todo.zip') / 1e6:.1f} MB con {len(listos)} zips")
+asegurar_drive()
 if DRIVE:
     print("Quedo en Google Drive:", f"{DRIVE}/larioja_todo.zip")
 try:
