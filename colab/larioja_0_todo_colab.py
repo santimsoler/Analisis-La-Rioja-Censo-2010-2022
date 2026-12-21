@@ -2,10 +2,9 @@
 # Pegar en UNA celda de Colab y ejecutar. Baja del repositorio de GitHub las celdas 1 a 7 y las corre una tras otra.
 # Tarda varias horas (lo mas largo es el REDATAM 2010). Dejar la pestana de Colab abierta.
 # Si se corta, volver a ejecutar: cada celda saltea lo que ya bajo y las que terminaron no se repiten.
-# Trabaja directamente dentro de Google Drive (carpeta MyDrive/larioja_colab): si Colab se desconecta o se reinicia,
-# no se pierde nada, ni los zips terminados ni lo que una celda iba bajando a medias.
-# Al final baja larioja_todo.zip con todos los zips adentro.
-import os, shutil, zipfile, requests
+# Cada zip se baja al celular apenas su celda termina, como siempre. Si se corta, lo que ya bajaste queda en tu celular.
+# (Opcional: GUARDAR_EN_DRIVE = False trabaja dentro de Google Drive, carpeta MyDrive/larioja_colab.)
+import os, shutil, requests
 
 CELDAS = [  # (archivo del repo, zip que deja). Para correr solo algunas, borrar las lineas que no hacen falta.
     ("larioja_3_elecciones_salud_escuelas_edificios_colab.py", "larioja_datos.zip"),
@@ -18,7 +17,7 @@ CELDAS = [  # (archivo del repo, zip que deja). Para correr solo algunas, borrar
     ("larioja_1_redatam2010_colab.py", "larioja_redatam2010.zip"),
 ]
 REPO = "https://raw.githubusercontent.com/santimsoler/Analisis-La-Rioja-Censo-2010-2022/main/colab/"
-GUARDAR_EN_DRIVE = True
+GUARDAR_EN_DRIVE = False
 
 DRIVE = None
 if GUARDAR_EN_DRIVE:
@@ -56,7 +55,7 @@ for archivo, zf in CELDAS:
     try:
         r = requests.get(REPO + archivo, timeout=120)
         r.raise_for_status()
-        codigo = r.text.replace("files.download(", "(lambda *a, **k: None)(")   # sin una descarga por celda
+        codigo = r.text
         res = ip.run_cell(codigo)
         ok = res.success and os.path.exists(zf)
     except Exception as e:
@@ -68,18 +67,5 @@ for archivo, zf in CELDAS:
 print("\n===== RESUMEN =====")
 for a, e in estado.items():
     print(f"  {e:10s} {a}")
-listos = [zf for _, zf in CELDAS if os.path.exists(zf)]
-with zipfile.ZipFile("larioja_todo.zip", "w", zipfile.ZIP_STORED) as z:
-    for zf in listos:
-        z.write(zf)
-print(f"\nLISTO -> larioja_todo.zip {os.path.getsize('larioja_todo.zip') / 1e6:.1f} MB con {len(listos)} zips")
-asegurar_drive()
-if DRIVE:
-    print("Quedo en Google Drive:", f"{DRIVE}/larioja_todo.zip")
-try:
-    from google.colab import files
-    files.download("larioja_todo.zip")
-except Exception:
-    pass
-print("Si no se descarga: en Google Drive, carpeta larioja_colab -> larioja_todo.zip")
+print("Cada zip se bajo al terminar su celda. Si alguno no se descargo: icono de carpeta a la izquierda -> el zip -> tres puntitos -> Descargar")
 print("Si alguna celda dice FALLO, volver a ejecutar esta celda: repite solo las que faltan.")
