@@ -2,7 +2,8 @@
 # Pegar en UNA celda de Colab y ejecutar. Baja del repositorio de GitHub las celdas 1 a 7 y las corre una tras otra.
 # Tarda varias horas (lo mas largo es el REDATAM 2010). Dejar la pestana de Colab abierta.
 # Si se corta, volver a ejecutar: cada celda saltea lo que ya bajo y las que terminaron no se repiten.
-# Cada zip se copia a Google Drive (carpeta MyDrive/larioja_colab) apenas esta listo, asi no se pierde si Colab se desconecta.
+# Trabaja directamente dentro de Google Drive (carpeta MyDrive/larioja_colab): si Colab se desconecta o se reinicia,
+# no se pierde nada, ni los zips terminados ni lo que una celda iba bajando a medias.
 # Al final baja larioja_todo.zip con todos los zips adentro.
 import os, shutil, zipfile, requests
 
@@ -25,16 +26,18 @@ if GUARDAR_EN_DRIVE:
         from google.colab import drive
         drive.mount("/content/drive")
         DRIVE = "/content/drive/MyDrive/larioja_colab"; os.makedirs(DRIVE, exist_ok=True)
-        print("Los zips se van a copiar a", DRIVE)
+        for zf in [z for _, z in CELDAS] + ["larioja_todo.zip"]:      # zips de la version anterior del lanzador
+            if os.path.exists(f"/content/{zf}") and not os.path.exists(f"{DRIVE}/{zf}"):
+                shutil.copy(f"/content/{zf}", f"{DRIVE}/{zf}")
+        os.chdir(DRIVE)
+        print("Se trabaja dentro de", DRIVE)
     except Exception as e:
         print("No se pudo conectar Google Drive (", type(e).__name__, "): los zips quedan solo en Colab")
 
 ip = get_ipython()
 estado = {}
 for archivo, zf in CELDAS:
-    if os.path.exists(zf) or (DRIVE and os.path.exists(f"{DRIVE}/{zf}")):
-        if not os.path.exists(zf):
-            shutil.copy(f"{DRIVE}/{zf}", zf)
+    if os.path.exists(zf):
         print(f"\n===== {archivo}: ya estaba ({zf}), se saltea =====")
         estado[archivo] = "ya estaba"
         continue
@@ -49,9 +52,6 @@ for archivo, zf in CELDAS:
         print("  no se pudo correr:", type(e).__name__, str(e)[:200])
         ok = False
     estado[archivo] = "listo" if ok else "FALLO"
-    if ok and DRIVE:
-        shutil.copy(zf, f"{DRIVE}/{zf}")
-        print(f"  copiado a Drive: {zf}")
 
 print("\n===== RESUMEN =====")
 for a, e in estado.items():
@@ -62,12 +62,11 @@ with zipfile.ZipFile("larioja_todo.zip", "w", zipfile.ZIP_STORED) as z:
         z.write(zf)
 print(f"\nLISTO -> larioja_todo.zip {os.path.getsize('larioja_todo.zip') / 1e6:.1f} MB con {len(listos)} zips")
 if DRIVE:
-    shutil.copy("larioja_todo.zip", f"{DRIVE}/larioja_todo.zip")
-    print("Tambien quedo en Google Drive:", f"{DRIVE}/larioja_todo.zip")
+    print("Quedo en Google Drive:", f"{DRIVE}/larioja_todo.zip")
 try:
     from google.colab import files
     files.download("larioja_todo.zip")
 except Exception:
     pass
-print("Si no se descarga: icono de carpeta a la izquierda -> larioja_todo.zip -> tres puntitos -> Descargar")
+print("Si no se descarga: en Google Drive, carpeta larioja_colab -> larioja_todo.zip")
 print("Si alguna celda dice FALLO, volver a ejecutar esta celda: repite solo las que faltan.")
