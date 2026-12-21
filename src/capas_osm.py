@@ -120,9 +120,9 @@ def fondo(ax, escala, caja, limite=None):
     if escala == "ciudad":
         ancho = max(x1 - x0, y1 - y0)
         # cuantas etiquetas entran segun el tamano de lo que se ve: en una ciudad grande, solo las principales
-        grande = ancho > 7000
-        max_calles = 25 if ancho < 4000 else (12 if ancho < 7000 else 6)
-        max_ref = 8 if ancho < 4000 else (5 if ancho < 7000 else 2)
+        grande = ancho > 10000
+        max_calles = 25 if ancho < 4000 else (14 if ancho < 10000 else 6)
+        max_ref = 8 if ancho < 4000 else (5 if ancho < 10000 else 2)
         sep = 0.09 * ancho                      # distancia minima entre etiquetas
         puestas = []
         libre = lambda p: all((p.x - a) ** 2 + (p.y - b) ** 2 > sep ** 2 for a, b in puestas)
@@ -134,26 +134,6 @@ def fondo(ax, escala, caja, limite=None):
             k[menor].plot(ax=ax, color="#1a1a1a", linewidth=0.12 if grande else 0.22, alpha=0.5 if grande else 0.75, zorder=7)
             k[princ & ~fuertes].plot(ax=ax, color="#1a1a1a", linewidth=0.35, alpha=0.8, zorder=8)
             k[fuertes].plot(ax=ax, color="#1a1a1a", linewidth=0.8 if grande else 0.9, zorder=8)
-            # nombres: solo de las vias mas largas (el tramo mas largo de cada una), sin amontonarlas
-            nom = k[(fuertes if grande else princ) & (k.nombre != "")].copy()
-            nom["largo"] = nom.length
-            largo_total = nom.groupby("nombre").largo.sum().sort_values(ascending=False)
-            for n in largo_total.index:
-                if len(puestas) >= max_calles:
-                    break
-                g = nom[nom.nombre == n].sort_values("largo", ascending=False)
-                ln = g.iloc[0].geometry
-                if ln.length < (600 if grande else 250):
-                    continue
-                p = ln.interpolate(0.5, normalized=True)
-                if not dentro(p) or not libre(p):
-                    continue
-                a, b = ln.interpolate(0.45, normalized=True), ln.interpolate(0.55, normalized=True)
-                ang = __import__("math").degrees(__import__("math").atan2(b.y - a.y, b.x - a.x))
-                ang = ang - 180 if ang > 90 else (ang + 180 if ang < -90 else ang)
-                ax.text(p.x, p.y, n.replace("Avenida ", "Av. "), fontsize=5.5, rotation=ang, ha="center", va="center",
-                        rotation_mode="anchor", path_effects=halo, zorder=12)
-                puestas.append((p.x, p.y))
         if "referencias" in C:
             r = C["referencias"]
             nom = r.nombre.fillna("")
@@ -174,6 +154,27 @@ def fondo(ax, escala, caja, limite=None):
                 ax.plot(p.x, p.y, marker="s", ms=3, color="#b2182b", zorder=13)
                 ax.text(p.x, p.y + 60, txt, fontsize=5.5, ha="center", color="#67000d", path_effects=halo, zorder=13)
                 puestas.append((p.x, p.y)); n_ref += 1
+        if "calles" in C:
+            # nombres: solo de las vias mas largas (el tramo mas largo de cada una), sin amontonarlas
+            nom = k[(fuertes if grande else princ) & (k.nombre != "")].copy()
+            nom["largo"] = nom.length
+            largo_total = nom.groupby("nombre").largo.sum().sort_values(ascending=False)
+            for n in largo_total.index:
+                if len(puestas) >= max_calles:
+                    break
+                g = nom[nom.nombre == n].sort_values("largo", ascending=False)
+                ln = g.iloc[0].geometry
+                if ln.length < (600 if grande else 250):
+                    continue
+                p = ln.interpolate(0.5, normalized=True)
+                if not dentro(p) or not libre(p):
+                    continue
+                a, b = ln.interpolate(0.45, normalized=True), ln.interpolate(0.55, normalized=True)
+                ang = __import__("math").degrees(__import__("math").atan2(b.y - a.y, b.x - a.x))
+                ang = ang - 180 if ang > 90 else (ang + 180 if ang < -90 else ang)
+                ax.text(p.x, p.y, n.replace("Avenida ", "Av. "), fontsize=5.5, rotation=ang, ha="center", va="center",
+                        rotation_mode="anchor", path_effects=halo, zorder=12)
+                puestas.append((p.x, p.y))
         escala_y_norte(ax, 1)
     else:
         if "rutas" in C:
