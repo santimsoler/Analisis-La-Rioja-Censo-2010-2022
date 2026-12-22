@@ -31,23 +31,23 @@ def bajar(url, intentos=3, **kw):
 
 # recuadro (lon/lat) de cada area urbana, con 3 km de margen
 AREAS = {
-    46007010: (np.float64(-66.863), np.float64(-28.6068), np.float64(-66.758), np.float64(-28.5025)),  # Aimogasta
-    46014010: (np.float64(-67.0035), np.float64(-29.5096), np.float64(-66.7439), np.float64(-29.3389)),  # La Rioja
-    46021020: (np.float64(-66.9843), np.float64(-28.8411), np.float64(-66.8881), np.float64(-28.7657)),  # Anillaco
-    46028050: (np.float64(-68.2654), np.float64(-29.3749), np.float64(-68.1716), np.float64(-29.269)),  # Villa Unión
-    46028020: (np.float64(-68.614), np.float64(-29.5713), np.float64(-68.5261), np.float64(-29.4948)),  # Guandacol
-    46035010: (np.float64(-66.3635), np.float64(-30.4257), np.float64(-66.2694), np.float64(-30.3137)),  # Chamical
-    46042010: (np.float64(-67.5628), np.float64(-29.2371), np.float64(-67.427), np.float64(-29.1053)),  # Chilecito
-    46042090: (np.float64(-67.5522), np.float64(-29.3417), np.float64(-67.4644), np.float64(-29.2628)),  # Nonogasta
-    46042140: (np.float64(-67.5463), np.float64(-29.5399), np.float64(-67.4589), np.float64(-29.4443)),  # Vichigasta
-    46049070: (np.float64(-67.5732), np.float64(-28.9841), np.float64(-67.4813), np.float64(-28.8593)),  # Famatina
-    46063040: (np.float64(-66.3076), np.float64(-30.6739), np.float64(-66.209), np.float64(-30.5835)),  # Olta
-    46084030: (np.float64(-66.0411), np.float64(-31.0502), np.float64(-65.946), np.float64(-30.9659)),  # Milagro
-    46091010: (np.float64(-66.2784), np.float64(-31.6125), np.float64(-66.1931), np.float64(-31.5342)),  # Ulapes
-    46098020: (np.float64(-68.2479), np.float64(-28.7923), np.float64(-68.1752), np.float64(-28.7173)),  # Villa San José de Vinchina
-    46112010: (np.float64(-66.6351), np.float64(-31.391), np.float64(-66.5435), np.float64(-31.2936)),  # Chepes
-    46119010: (np.float64(-67.1555), np.float64(-28.4898), np.float64(-67.0376), np.float64(-28.3382)),  # Salicas - San Blas
-    46126010: (np.float64(-67.0628), np.float64(-29.3464), np.float64(-66.9852), np.float64(-29.2434)),  # Villa Sanagasta
+    46007010: (-66.863, -28.6068, -66.758, -28.5025),  # Aimogasta
+    46014010: (-67.0035, -29.5096, -66.7439, -29.3389),  # La Rioja
+    46021020: (-66.9843, -28.8411, -66.8881, -28.7657),  # Anillaco
+    46028050: (-68.2654, -29.3749, -68.1716, -29.269),  # Villa Unión
+    46028020: (-68.614, -29.5713, -68.5261, -29.4948),  # Guandacol
+    46035010: (-66.3635, -30.4257, -66.2694, -30.3137),  # Chamical
+    46042010: (-67.5628, -29.2371, -67.427, -29.1053),  # Chilecito
+    46042090: (-67.5522, -29.3417, -67.4644, -29.2628),  # Nonogasta
+    46042140: (-67.5463, -29.5399, -67.4589, -29.4443),  # Vichigasta
+    46049070: (-67.5732, -28.9841, -67.4813, -28.8593),  # Famatina
+    46063040: (-66.3076, -30.6739, -66.209, -30.5835),  # Olta
+    46084030: (-66.0411, -31.0502, -65.946, -30.9659),  # Milagro
+    46091010: (-66.2784, -31.6125, -66.1931, -31.5342),  # Ulapes
+    46098020: (-68.2479, -28.7923, -68.1752, -28.7173),  # Villa San José de Vinchina
+    46112010: (-66.6351, -31.391, -66.5435, -31.2936),  # Chepes
+    46119010: (-67.1555, -28.4898, -67.0376, -28.3382),  # Salicas - San Blas
+    46126010: (-67.0628, -29.3464, -66.9852, -29.2434),  # Villa Sanagasta
 }
 
 # ---------- 1) REFES publico con coordenadas

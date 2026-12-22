@@ -1,0 +1,245 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:22:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198396296,
+  "lat": -28.3000000,
+  "lon": -66.6500000,
+  "tags": {
+    "name": "La Tusca",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198400987,
+  "lat": -28.5399109,
+  "lon": -66.7953249,
+  "tags": {
+    "name": "Machigasta",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6723571",
+    "wikipedia": "es:Machigasta"
+  }
+},
+{
+  "type": "node",
+  "id": 198426122,
+  "lat": -28.7166670,
+  "lon": -66.3666670,
+  "tags": {
+    "name": "Cébila",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198431985,
+  "lat": -28.6763701,
+  "lon": -66.8145060,
+  "tags": {
+    "name": "Udpinango",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q25407886",
+    "wikipedia": "es:Udpinango"
+  }
+},
+{
+  "type": "node",
+  "id": 5207812423,
+  "lat": -28.8246708,
+  "lon": -66.3638967,
+  "tags": {
+    "name": "El Potrero",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214527194,
+  "lat": -28.5261292,
+  "lon": -66.9586183,
+  "tags": {
+    "name": "Allacan",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562347,
+  "lat": -28.7195818,
+  "lon": -66.8196960,
+  "tags": {
+    "name": "Chiñico Mayo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562348,
+  "lat": -28.7649749,
+  "lon": -66.7690126,
+  "tags": {
+    "name": "Tembleque",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442230,
+  "lat": -28.7655666,
+  "lon": -66.7853791,
+  "tags": {
+    "name": "La Calera",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 14278625882,
+  "lat": -28.6491433,
+  "lon": -66.6032879,
+  "tags": {
+    "name": "Villa Mervil",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "way",
+  "id": 127346416,
+  "bounds": {
+    "minlat": -28.8146552,
+    "minlon": -66.9580441,
+    "maxlat": -28.7994987,
+    "maxlon": -66.9215770
+  },
+  "geometry": [
+    { "lat": -28.8009538, "lon": -66.9486849 },
+    { "lat": -28.7994987, "lon": -66.9361285 },
+    { "lat": -28.8005237, "lon": -66.9220708 },
+    { "lat": -28.8005597, "lon": -66.9215770 },
+    { "lat": -28.8033231, "lon": -66.9222558 },
+    { "lat": -28.8032734, "lon": -66.9266217 },
+    { "lat": -28.8139849, "lon": -66.9272944 },
+    { "lat": -28.8146552, "lon": -66.9333879 },
+    { "lat": -28.8133361, "lon": -66.9461974 },
+    { "lat": -28.8086620, "lon": -66.9524023 },
+    { "lat": -28.8071175, "lon": -66.9525441 },
+    { "lat": -28.8059748, "lon": -66.9580441 },
+    { "lat": -28.8043530, "lon": -66.9576722 },
+    { "lat": -28.8040868, "lon": -66.9517220 },
+    { "lat": -28.8009538, "lon": -66.9486849 }
+  ],
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Anillaco"
+  }
+},
+{
+  "type": "way",
+  "id": 243869915,
+  "bounds": {
+    "minlat": -28.7507750,
+    "minlon": -66.9432166,
+    "maxlat": -28.7387744,
+    "maxlon": -66.9267100
+  },
+  "geometry": [
+    { "lat": -28.7387744, "lon": -66.9398633 },
+    { "lat": -28.7395288, "lon": -66.9310550 },
+    { "lat": -28.7422812, "lon": -66.9267100 },
+    { "lat": -28.7507750, "lon": -66.9278326 },
+    { "lat": -28.7501371, "lon": -66.9391627 },
+    { "lat": -28.7465100, "lon": -66.9432166 },
+    { "lat": -28.7387744, "lon": -66.9398633 }
+  ],
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Los Molinos",
+    "wikidata": "Q6682976",
+    "wikipedia": "es:Los Molinos (La Rioja)"
+  }
+},
+{
+  "type": "way",
+  "id": 374343783,
+  "bounds": {
+    "minlat": -28.3868970,
+    "minlon": -66.8326772,
+    "maxlat": -28.3764307,
+    "maxlon": -66.8216148
+  },
+  "geometry": [
+    { "lat": -28.3822142, "lon": -66.8255200 },
+    { "lat": -28.3865303, "lon": -66.8231018 },
+    { "lat": -28.3868970, "lon": -66.8216148 },
+    { "lat": -28.3817618, "lon": -66.8237828 },
+    { "lat": -28.3820358, "lon": -66.8291181 },
+    { "lat": -28.3820430, "lon": -66.8292584 },
+    { "lat": -28.3804046, "lon": -66.8293557 },
+    { "lat": -28.3781548, "lon": -66.8301340 },
+    { "lat": -28.3764307, "lon": -66.8306760 },
+    { "lat": -28.3769809, "lon": -66.8326772 },
+    { "lat": -28.3790596, "lon": -66.8321352 },
+    { "lat": -28.3788640, "lon": -66.8309817 },
+    { "lat": -28.3824832, "lon": -66.8298977 },
+    { "lat": -28.3822142, "lon": -66.8255200 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Bañados de los Pantanos"
+  }
+},
+{
+  "type": "relation",
+  "id": 2256918,
+  "bounds": {
+    "minlat": -28.5866467,
+    "minlon": -66.8304423,
+    "maxlat": -28.5369938,
+    "maxlon": -66.7837787
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:state": "La Rioja",
+    "name": "Aimogasta",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9379045,
+  "bounds": {
+    "minlat": -28.6675926,
+    "minlon": -66.9329488,
+    "maxlat": -28.6560225,
+    "maxlon": -66.9113088
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Pedro",
+    "type": "boundary",
+    "wikidata": "Q7415099",
+    "wikipedia": "es:San Pedro (La Rioja)"
+  }
+}
+
+  ]
+}

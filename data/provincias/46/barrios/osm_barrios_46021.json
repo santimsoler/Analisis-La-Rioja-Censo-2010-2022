@@ -1,0 +1,223 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:25:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198431985,
+  "lat": -28.6763701,
+  "lon": -66.8145060,
+  "tags": {
+    "name": "Udpinango",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q25407886",
+    "wikipedia": "es:Udpinango"
+  }
+},
+{
+  "type": "node",
+  "id": 198437698,
+  "lat": -28.9639778,
+  "lon": -67.0001182,
+  "tags": {
+    "name": "Agua Blanca",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4694423",
+    "wikipedia": "es:Agua Blanca (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198448203,
+  "lat": -29.1705643,
+  "lon": -67.0471121,
+  "tags": {
+    "name": "El Huaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198453147,
+  "lat": -29.0522253,
+  "lon": -67.0131618,
+  "tags": {
+    "name": "Ismiango",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454740,
+  "lat": -29.0954439,
+  "lon": -67.0250897,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562345,
+  "lat": -29.0315950,
+  "lon": -66.8858439,
+  "tags": {
+    "name": "Puerta del Cura",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562347,
+  "lat": -28.7195818,
+  "lon": -66.8196960,
+  "tags": {
+    "name": "Chiñico Mayo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562348,
+  "lat": -28.7649749,
+  "lon": -66.7690126,
+  "tags": {
+    "name": "Tembleque",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442229,
+  "lat": -29.0879655,
+  "lon": -67.0214763,
+  "tags": {
+    "ele": "1500",
+    "name": "Las Peñas",
+    "place": "hamlet",
+    "wikidata": "Q23542464",
+    "wikipedia": "es:Las Peñas (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442230,
+  "lat": -28.7655666,
+  "lon": -66.7853791,
+  "tags": {
+    "name": "La Calera",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5792881017,
+  "lat": -29.0692941,
+  "lon": -67.0527604,
+  "tags": {
+    "name": "La Gredita",
+    "place": "isolated_dwelling",
+    "wikidata": "Q5963674",
+    "wikipedia": "es:La Gredita"
+  }
+},
+{
+  "type": "node",
+  "id": 6283688719,
+  "lat": -29.0386725,
+  "lon": -66.8866646,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "way",
+  "id": 127346416,
+  "bounds": {
+    "minlat": -28.8146552,
+    "minlon": -66.9580441,
+    "maxlat": -28.7994987,
+    "maxlon": -66.9215770
+  },
+  "geometry": [
+    { "lat": -28.8009538, "lon": -66.9486849 },
+    { "lat": -28.7994987, "lon": -66.9361285 },
+    { "lat": -28.8005237, "lon": -66.9220708 },
+    { "lat": -28.8005597, "lon": -66.9215770 },
+    { "lat": -28.8033231, "lon": -66.9222558 },
+    { "lat": -28.8032734, "lon": -66.9266217 },
+    { "lat": -28.8139849, "lon": -66.9272944 },
+    { "lat": -28.8146552, "lon": -66.9333879 },
+    { "lat": -28.8133361, "lon": -66.9461974 },
+    { "lat": -28.8086620, "lon": -66.9524023 },
+    { "lat": -28.8071175, "lon": -66.9525441 },
+    { "lat": -28.8059748, "lon": -66.9580441 },
+    { "lat": -28.8043530, "lon": -66.9576722 },
+    { "lat": -28.8040868, "lon": -66.9517220 },
+    { "lat": -28.8009538, "lon": -66.9486849 }
+  ],
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Anillaco"
+  }
+},
+{
+  "type": "way",
+  "id": 243869915,
+  "bounds": {
+    "minlat": -28.7507750,
+    "minlon": -66.9432166,
+    "maxlat": -28.7387744,
+    "maxlon": -66.9267100
+  },
+  "geometry": [
+    { "lat": -28.7387744, "lon": -66.9398633 },
+    { "lat": -28.7395288, "lon": -66.9310550 },
+    { "lat": -28.7422812, "lon": -66.9267100 },
+    { "lat": -28.7507750, "lon": -66.9278326 },
+    { "lat": -28.7501371, "lon": -66.9391627 },
+    { "lat": -28.7465100, "lon": -66.9432166 },
+    { "lat": -28.7387744, "lon": -66.9398633 }
+  ],
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Los Molinos",
+    "wikidata": "Q6682976",
+    "wikipedia": "es:Los Molinos (La Rioja)"
+  }
+},
+{
+  "type": "relation",
+  "id": 9379045,
+  "bounds": {
+    "minlat": -28.6675926,
+    "minlon": -66.9329488,
+    "maxlat": -28.6560225,
+    "maxlon": -66.9113088
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Pedro",
+    "type": "boundary",
+    "wikidata": "Q7415099",
+    "wikipedia": "es:San Pedro (La Rioja)"
+  }
+}
+
+  ]
+}

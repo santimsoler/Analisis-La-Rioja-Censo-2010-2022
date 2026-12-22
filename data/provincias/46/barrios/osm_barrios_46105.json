@@ -1,0 +1,768 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:52:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198398934,
+  "lat": -29.8944240,
+  "lon": -67.1493613,
+  "tags": {
+    "name": "Los Colorados",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198399414,
+  "lat": -30.0319111,
+  "lon": -67.0856058,
+  "tags": {
+    "name": "Los Mogotes Colorados",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198408062,
+  "lat": -30.2116307,
+  "lon": -67.2858860,
+  "tags": {
+    "name": "Paganzo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409853,
+  "lat": -30.1672776,
+  "lon": -66.9446785,
+  "tags": {
+    "name": "Patquía Viejo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439886,
+  "lat": -30.4017791,
+  "lon": -66.8662098,
+  "tags": {
+    "name": "Bajo del Gallo",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198442786,
+  "lat": -29.6570084,
+  "lon": -67.3909935,
+  "tags": {
+    "name": "Catinzaco",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5148220",
+    "wikipedia": "es:Colonia Catinzaco"
+  }
+},
+{
+  "type": "node",
+  "id": 198447738,
+  "lat": -30.2112154,
+  "lon": -67.5541521,
+  "tags": {
+    "name": "El Chiflón",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q23691660"
+  }
+},
+{
+  "type": "node",
+  "id": 198453903,
+  "lat": -29.7833329,
+  "lon": -67.9333329,
+  "tags": {
+    "name": "Jumeal",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 534015095,
+  "lat": -30.2500368,
+  "lon": -67.7335637,
+  "tags": {
+    "name": "Los Rincones",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 534651080,
+  "lat": -30.3652095,
+  "lon": -67.6795006,
+  "tags": {
+    "name": "Yoca",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 2897097592,
+  "lat": -29.8536910,
+  "lon": -67.3302662,
+  "tags": {
+    "fixme": "Es el nombre o es una nota sobre un accidente?",
+    "name": "ACCIDENTE AEREO LV-ACX",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 3367069966,
+  "lat": -30.1543574,
+  "lon": -67.5730971,
+  "tags": {
+    "name": "La Torre",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 3605708978,
+  "lat": -29.9358797,
+  "lon": -67.3895683,
+  "tags": {
+    "name": "Vilgo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 4762871840,
+  "lat": -30.2016219,
+  "lon": -67.4535670,
+  "tags": {
+    "name": "Paraje Represa de la Punta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407525,
+  "lat": -30.5152850,
+  "lon": -67.2403804,
+  "tags": {
+    "name": "La Viuda Pancha",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407526,
+  "lat": -30.4329336,
+  "lon": -67.1952405,
+  "tags": {
+    "name": "El Chañar",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407527,
+  "lat": -30.5033197,
+  "lon": -67.0891841,
+  "tags": {
+    "name": "Los Morales",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407528,
+  "lat": -30.4940898,
+  "lon": -67.0006575,
+  "tags": {
+    "name": "Lomita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407529,
+  "lat": -30.4923086,
+  "lon": -66.9381664,
+  "tags": {
+    "ele": "579.395",
+    "name": "El Puerto",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407530,
+  "lat": -30.3548959,
+  "lon": -66.9906481,
+  "tags": {
+    "name": "San Vicente",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407531,
+  "lat": -30.2725506,
+  "lon": -67.0597239,
+  "tags": {
+    "ele": "645.852",
+    "name": "La Rentería",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407532,
+  "lat": -30.0026841,
+  "lon": -66.9924605,
+  "tags": {
+    "name": "El Barreal",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407533,
+  "lat": -29.9585552,
+  "lon": -66.8960295,
+  "tags": {
+    "name": "El Estanquito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407534,
+  "lat": -29.9009079,
+  "lon": -66.9719985,
+  "tags": {
+    "name": "Tudcun",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407535,
+  "lat": -30.4445601,
+  "lon": -67.3600457,
+  "tags": {
+    "ele": "888",
+    "name": "Aguanco",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407536,
+  "lat": -30.2465280,
+  "lon": -67.2206904,
+  "tags": {
+    "name": "El Balde de Medanito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407537,
+  "lat": -30.3637449,
+  "lon": -67.5493680,
+  "tags": {
+    "name": "Estancia El Milagro",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407538,
+  "lat": -30.2966192,
+  "lon": -67.4409904,
+  "tags": {
+    "name": "Balde San Isidro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407539,
+  "lat": -30.1132700,
+  "lon": -67.4709626,
+  "tags": {
+    "name": "La Represita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407540,
+  "lat": -30.0697755,
+  "lon": -67.4843390,
+  "tags": {
+    "name": "Agua Colorada",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407541,
+  "lat": -30.0166443,
+  "lon": -67.4930540,
+  "tags": {
+    "name": "Agua del Medio",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407542,
+  "lat": -29.8655962,
+  "lon": -67.4062975,
+  "tags": {
+    "name": "El Cienago",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437678,
+  "lat": -29.7758714,
+  "lon": -66.9602368,
+  "tags": {
+    "ele": "500",
+    "name": "Ampiza de Arriva",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437679,
+  "lat": -29.8094216,
+  "lon": -66.9592944,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437684,
+  "lat": -29.7241674,
+  "lon": -66.9124794,
+  "tags": {
+    "name": "Los Herreras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648928,
+  "lat": -30.5423257,
+  "lon": -67.4952639,
+  "tags": {
+    "name": "Estancia El Milagro",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648938,
+  "lat": -30.5176633,
+  "lon": -66.8664321,
+  "tags": {
+    "ele": "550",
+    "name": "Aguadita de Los Valdeces",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648944,
+  "lat": -30.3173157,
+  "lon": -66.8637293,
+  "tags": {
+    "name": "La Represita",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648945,
+  "lat": -30.2515839,
+  "lon": -66.8697491,
+  "tags": {
+    "name": "La Antigua",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648953,
+  "lat": -29.9007168,
+  "lon": -66.8606365,
+  "tags": {
+    "name": "Santa Barbara",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5771366659,
+  "lat": -30.2908667,
+  "lon": -67.7185357,
+  "tags": {
+    "name": "Rincon Chico",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5771366660,
+  "lat": -30.3520693,
+  "lon": -67.6950905,
+  "tags": {
+    "name": "San Antonio",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6536231082,
+  "lat": -30.5180418,
+  "lon": -67.5126486,
+  "tags": {
+    "name": "Estancia Médano Colorado",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6570947120,
+  "lat": -30.0474749,
+  "lon": -67.4895039,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6570947121,
+  "lat": -30.0471192,
+  "lon": -67.4897403,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6570947122,
+  "lat": -30.0477713,
+  "lon": -67.4894013,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6570971280,
+  "lat": -30.0467900,
+  "lon": -67.4566023,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6570971281,
+  "lat": -30.0458351,
+  "lon": -67.4561440,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6570971282,
+  "lat": -30.0453209,
+  "lon": -67.4560422,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6570971283,
+  "lat": -30.0451251,
+  "lon": -67.4557707,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6570971449,
+  "lat": -30.1146765,
+  "lon": -67.4702896,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6570971957,
+  "lat": -30.1973621,
+  "lon": -67.4322396,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6572646277,
+  "lat": -29.8236265,
+  "lon": -67.2824095,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6572663419,
+  "lat": -29.7233575,
+  "lon": -67.3476027,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653356,
+  "lat": -30.0421605,
+  "lon": -66.8997051,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653357,
+  "lat": -30.0417957,
+  "lon": -66.9013448,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653370,
+  "lat": -30.0492208,
+  "lon": -66.8956868,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653371,
+  "lat": -30.0471119,
+  "lon": -66.8930690,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653372,
+  "lat": -30.0482600,
+  "lon": -66.8912330,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653379,
+  "lat": -30.0443443,
+  "lon": -66.8903953,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653409,
+  "lat": -30.0532693,
+  "lon": -66.8896972,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653413,
+  "lat": -30.0560221,
+  "lon": -66.8904898,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576740829,
+  "lat": -29.9528876,
+  "lon": -66.8971471,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576740839,
+  "lat": -29.9591955,
+  "lon": -66.8968420,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576740840,
+  "lat": -29.9582703,
+  "lon": -66.8960208,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7603758083,
+  "lat": -30.3810760,
+  "lon": -67.6845789,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7613462535,
+  "lat": -30.3321411,
+  "lon": -67.6550424,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7613462590,
+  "lat": -30.3312498,
+  "lon": -67.6581806,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572574,
+  "lat": -29.7229497,
+  "lon": -66.9647062,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572575,
+  "lat": -29.7344710,
+  "lon": -66.9836828,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572576,
+  "lat": -29.7377677,
+  "lon": -66.9829237,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572577,
+  "lat": -29.8339571,
+  "lon": -66.9321120,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572615,
+  "lat": -29.7495423,
+  "lon": -66.8803695,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572637,
+  "lat": -29.7339691,
+  "lon": -66.8886280,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572681,
+  "lat": -29.6753155,
+  "lon": -66.9203317,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9070402953,
+  "lat": -30.4918438,
+  "lon": -66.8752438,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10760259939,
+  "lat": -30.0829090,
+  "lon": -67.9366019,
+  "tags": {
+    "name": "Ischigualasto",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

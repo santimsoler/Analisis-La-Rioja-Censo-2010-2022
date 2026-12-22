@@ -28,7 +28,7 @@ DPTOS = {
     46119: (-67.4501, -28.9049, -66.9446, -28.2551, -67.1355, -28.4698, -67.0576, -28.3582),  # San Blas de Los Sauces
     46126: (-67.224, -29.4327, -66.8626, -28.8476, -67.0428, -29.3264, -67.0052, -29.2634),  # Sanagasta
 }
-PROV = (np.float64(-69.76), np.float64(-32.1), np.float64(-65.31), np.float64(-27.65))
+PROV = (-69.76, -32.1, -65.31, -27.65)
 SIN_PEATONAL = 'footway|steps|cycleway|bridleway|construction|proposed|platform|corridor|elevator|path'
 
 

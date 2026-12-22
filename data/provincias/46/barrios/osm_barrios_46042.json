@@ -1,0 +1,885 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:31:56Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198400261,
+  "lat": -29.1491971,
+  "lon": -67.4839408,
+  "tags": {
+    "name": "Los Sarmientos",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6683261",
+    "wikipedia": "es:Los Sarmientos (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198400401,
+  "lat": -29.4183908,
+  "lon": -67.8092206,
+  "tags": {
+    "name": "Los Tambillos",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198417549,
+  "lat": -29.0852795,
+  "lon": -67.6392510,
+  "tags": {
+    "name": "PUESTO DON ABRAHAN",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 198439181,
+  "lat": -29.2045125,
+  "lon": -67.4576175,
+  "tags": {
+    "name": "Anguinán",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4764012",
+    "wikipedia": "es:Anguinán"
+  }
+},
+{
+  "type": "node",
+  "id": 198442786,
+  "lat": -29.6570084,
+  "lon": -67.3909935,
+  "tags": {
+    "name": "Catinzaco",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5148220",
+    "wikipedia": "es:Colonia Catinzaco"
+  }
+},
+{
+  "type": "node",
+  "id": 198446755,
+  "lat": -29.0546669,
+  "lon": -67.6962063,
+  "tags": {
+    "name": "Cueva Romero",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448203,
+  "lat": -29.1705643,
+  "lon": -67.0471121,
+  "tags": {
+    "name": "El Huaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448536,
+  "lat": -29.0983415,
+  "lon": -67.6137304,
+  "tags": {
+    "name": "El Parrón",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448569,
+  "lat": -29.1486390,
+  "lon": -67.6518767,
+  "tags": {
+    "name": "El Pique",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198453147,
+  "lat": -29.0522253,
+  "lon": -67.0131618,
+  "tags": {
+    "name": "Ismiango",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454740,
+  "lat": -29.0954439,
+  "lon": -67.0250897,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 796673439,
+  "lat": -29.1462905,
+  "lon": -67.4930960,
+  "tags": {
+    "name": "San Lorenzo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796674219,
+  "lat": -29.1540673,
+  "lon": -67.4958515,
+  "tags": {
+    "name": "Barrio Poman",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796676768,
+  "lat": -29.1585271,
+  "lon": -67.4917638,
+  "tags": {
+    "name": "Barrio Castro y Bazan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796677134,
+  "lat": -29.1512986,
+  "lon": -67.5061995,
+  "tags": {
+    "name": "Barrio Tamberias del Inca",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796677135,
+  "lat": -29.1571508,
+  "lon": -67.5034990,
+  "tags": {
+    "name": "Barrio Latino Americano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796677303,
+  "lat": -29.1592111,
+  "lon": -67.5040591,
+  "tags": {
+    "name": "Barrio Parque",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796677304,
+  "lat": -29.1658452,
+  "lon": -67.5051190,
+  "tags": {
+    "name": "Barrio Independencia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678332,
+  "lat": -29.1773013,
+  "lon": -67.5002289,
+  "tags": {
+    "name": "Barrio Mis Montañas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678333,
+  "lat": -29.1776386,
+  "lon": -67.4973428,
+  "tags": {
+    "name": "Barrio Cablecarril",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678334,
+  "lat": -29.1767580,
+  "lon": -67.4911094,
+  "tags": {
+    "name": "Barrio Paiman (Sur)",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678335,
+  "lat": -29.1737734,
+  "lon": -67.4924048,
+  "tags": {
+    "name": "Barrio Paiman (Norte)",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678336,
+  "lat": -29.1565690,
+  "lon": -67.5020421,
+  "tags": {
+    "name": "Barrio Fronteras Argentinas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796679671,
+  "lat": -29.1582337,
+  "lon": -67.4984502,
+  "tags": {
+    "name": "Barrio San Francisco",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796679672,
+  "lat": -29.1736199,
+  "lon": -67.4968493,
+  "tags": {
+    "name": "Barrio Mayo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796680006,
+  "lat": -29.1705097,
+  "lon": -67.4883950,
+  "tags": {
+    "name": "Barrio Rincón",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796680281,
+  "lat": -29.1676698,
+  "lon": -67.4893286,
+  "tags": {
+    "name": "Barrio Hospital",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796680282,
+  "lat": -29.1656918,
+  "lon": -67.5018578,
+  "tags": {
+    "name": "Barrio Santo Domingo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796680623,
+  "lat": -29.1533458,
+  "lon": -67.5022351,
+  "tags": {
+    "name": "Barrio Altos de Inti Huasi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 802498570,
+  "lat": -29.1613043,
+  "lon": -67.4817308,
+  "tags": {
+    "name": "La Puntilla",
+    "place": "suburb",
+    "wikidata": "Q6464670",
+    "wikipedia": "es:La Puntilla (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 1395240553,
+  "lat": -29.1472546,
+  "lon": -67.5311831,
+  "tags": {
+    "name": "El Trapiche",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3287130660,
+  "lat": -29.2733693,
+  "lon": -67.1436401,
+  "tags": {
+    "name": "Pampa de la Viuda",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 3455715599,
+  "lat": -29.1819328,
+  "lon": -67.4768585,
+  "tags": {
+    "name": "San Miguel",
+    "place": "suburb",
+    "wikidata": "Q7414945",
+    "wikipedia": "es:San Miguel (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 3605638348,
+  "lat": -29.5054534,
+  "lon": -67.7550297,
+  "tags": {
+    "name": "El Cardón",
+    "place": "hamlet",
+    "wikidata": "Q140327511"
+  }
+},
+{
+  "type": "node",
+  "id": 3607743781,
+  "lat": -29.0880416,
+  "lon": -67.7114608,
+  "tags": {
+    "name": "Las Placetas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 3790697220,
+  "lat": -29.1045235,
+  "lon": -67.6844218,
+  "tags": {
+    "name": "Los Acacios",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5017143484,
+  "lat": -29.1802851,
+  "lon": -67.4971439,
+  "tags": {
+    "name": "Barrio Hipólito Yrigoyen",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5017173434,
+  "lat": -29.1688129,
+  "lon": -67.5048985,
+  "tags": {
+    "name": "Barrio 147 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5018764973,
+  "lat": -29.1702547,
+  "lon": -67.5024407,
+  "tags": {
+    "name": "Barrio Italia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5018775247,
+  "lat": -29.1550210,
+  "lon": -67.5086937,
+  "tags": {
+    "name": "Barrio Parque Norte",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5018786107,
+  "lat": -29.1515314,
+  "lon": -67.5195173,
+  "tags": {
+    "name": "Barrio Sagrada Familia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5018801724,
+  "lat": -29.1452058,
+  "lon": -67.5298073,
+  "tags": {
+    "name": "Barrio Padre Inestal",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772203,
+  "lat": -29.5843945,
+  "lon": -67.7637885,
+  "tags": {
+    "name": "Agua de Abajo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772204,
+  "lat": -29.4884306,
+  "lon": -67.8305166,
+  "tags": {
+    "ele": "1512.514",
+    "name": "Los Pastillos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407543,
+  "lat": -29.4665592,
+  "lon": -67.5137329,
+  "tags": {
+    "name": "Colonia Vichigasta",
+    "place": "isolated_dwelling",
+    "population": "272",
+    "wikidata": "Q5148263",
+    "wikipedia": "es:Colonia Vichigasta"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407545,
+  "lat": -29.5559201,
+  "lon": -67.4572359,
+  "tags": {
+    "name": "El Retamo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407546,
+  "lat": -29.3868609,
+  "lon": -67.4219793,
+  "tags": {
+    "name": "Almafuerte",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407547,
+  "lat": -29.3549304,
+  "lon": -67.4398753,
+  "tags": {
+    "name": "Tierras Riojanas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407548,
+  "lat": -29.1265843,
+  "lon": -67.5690499,
+  "tags": {
+    "ele": "1500",
+    "name": "Las Higueritas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407549,
+  "lat": -29.4181647,
+  "lon": -67.5457536,
+  "tags": {
+    "name": "Ishanca",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407550,
+  "lat": -29.2976224,
+  "lon": -67.6475469,
+  "tags": {
+    "ele": "1479.653",
+    "name": "El Pozo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407551,
+  "lat": -29.2639222,
+  "lon": -67.6661344,
+  "tags": {
+    "name": "La Punta",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407552,
+  "lat": -29.2158668,
+  "lon": -67.6605942,
+  "tags": {
+    "ele": "1686.588",
+    "name": "Los Manzanos",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407553,
+  "lat": -29.2164085,
+  "lon": -67.6793007,
+  "tags": {
+    "ele": "1949.563",
+    "name": "Los Bordos",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407554,
+  "lat": -29.1239090,
+  "lon": -67.6528702,
+  "tags": {
+    "ele": "2126.447",
+    "name": "El Vallecito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442229,
+  "lat": -29.0879655,
+  "lon": -67.0214763,
+  "tags": {
+    "ele": "1500",
+    "name": "Las Peñas",
+    "place": "hamlet",
+    "wikidata": "Q23542464",
+    "wikipedia": "es:Las Peñas (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 5468318747,
+  "lat": -29.3153756,
+  "lon": -67.5998303,
+  "tags": {
+    "name": "Chucuma",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5468322783,
+  "lat": -29.3249583,
+  "lon": -67.6010049,
+  "tags": {
+    "name": "Altos de Sañogasta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5468324823,
+  "lat": -29.3292573,
+  "lon": -67.6054796,
+  "tags": {
+    "name": "La Quinta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5468324824,
+  "lat": -29.3257061,
+  "lon": -67.6053918,
+  "tags": {
+    "name": "Ernesto Salvador Zalazar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5468324826,
+  "lat": -29.3236686,
+  "lon": -67.6023689,
+  "tags": {
+    "name": "3 de Febrero",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5491300437,
+  "lat": -29.3793549,
+  "lon": -67.7931849,
+  "tags": {
+    "name": "El Siciliano",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5519584861,
+  "lat": -29.1802159,
+  "lon": -67.6432030,
+  "tags": {
+    "name": "J. Argañaraz",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5792881017,
+  "lat": -29.0692941,
+  "lon": -67.0527604,
+  "tags": {
+    "name": "La Gredita",
+    "place": "isolated_dwelling",
+    "wikidata": "Q5963674",
+    "wikipedia": "es:La Gredita"
+  }
+},
+{
+  "type": "node",
+  "id": 6289636212,
+  "lat": -29.0306850,
+  "lon": -67.5426579,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6429004308,
+  "lat": -29.3591351,
+  "lon": -67.7922670,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6429004434,
+  "lat": -29.3391116,
+  "lon": -67.8025505,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6429004489,
+  "lat": -29.3456631,
+  "lon": -67.7870791,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6572663419,
+  "lat": -29.7233575,
+  "lon": -67.3476027,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572575,
+  "lat": -29.7344710,
+  "lon": -66.9836828,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572576,
+  "lat": -29.7377677,
+  "lon": -66.9829237,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9804576175,
+  "lat": -29.1530979,
+  "lon": -67.5087904,
+  "tags": {
+    "name": "Barrio Los Cerros",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756591,
+  "lat": -29.1542064,
+  "lon": -67.5055634,
+  "tags": {
+    "name": "Barrio Jardín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756592,
+  "lat": -29.1735151,
+  "lon": -67.5017984,
+  "tags": {
+    "name": "Barrio Las Torres",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756593,
+  "lat": -29.1678780,
+  "lon": -67.4992302,
+  "tags": {
+    "name": "Barrio Puquial",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756594,
+  "lat": -29.1514978,
+  "lon": -67.5100139,
+  "tags": {
+    "name": "Barrio 80 Lotes",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756595,
+  "lat": -29.1448674,
+  "lon": -67.5217589,
+  "tags": {
+    "name": "Barrio Altos de Chilecito",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756596,
+  "lat": -29.1479781,
+  "lon": -67.5186901,
+  "tags": {
+    "name": "Barrio 53 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756597,
+  "lat": -29.1464411,
+  "lon": -67.5004170,
+  "tags": {
+    "name": "Barrio El Nevado",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756598,
+  "lat": -29.1601470,
+  "lon": -67.5093250,
+  "tags": {
+    "name": "Barrio Evita",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13680574161,
+  "lat": -29.1517817,
+  "lon": -67.5075833,
+  "tags": {
+    "name": "Barrio Tamberias del Inca",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "relation",
+  "id": 2295153,
+  "bounds": {
+    "minlat": -29.1879003,
+    "minlon": -67.5425603,
+    "maxlat": -29.1351681,
+    "maxlon": -67.4830806
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Chilecito",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9377182,
+  "bounds": {
+    "minlat": -29.3185089,
+    "minlon": -67.5240970,
+    "maxlat": -29.2843215,
+    "maxlon": -67.4778666
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Nonogasta",
+    "type": "boundary",
+    "wikidata": "Q58387",
+    "wikipedia": "es:Nonogasta"
+  }
+}
+
+  ]
+}

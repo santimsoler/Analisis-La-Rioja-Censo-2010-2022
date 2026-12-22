@@ -1,0 +1,776 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:27:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198400401,
+  "lat": -29.4183908,
+  "lon": -67.8092206,
+  "tags": {
+    "name": "Los Tambillos",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198405501,
+  "lat": -29.5475452,
+  "lon": -68.6038561,
+  "tags": {
+    "name": "Nacimienta",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198405874,
+  "lat": -29.2000000,
+  "lon": -68.6833330,
+  "tags": {
+    "name": "Nacimiento",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409489,
+  "lat": -29.9666670,
+  "lon": -68.2000000,
+  "tags": {
+    "name": "Paso de Ferreyra",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409767,
+  "lat": -29.4701592,
+  "lon": -68.2286945,
+  "tags": {
+    "name": "Paso San Isidro",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198412371,
+  "lat": -29.9500000,
+  "lon": -68.3500000,
+  "tags": {
+    "name": "Pozuelos",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198413324,
+  "lat": -29.4351411,
+  "lon": -67.9076532,
+  "tags": {
+    "name": "Puerto Alegre",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198417234,
+  "lat": -28.9984317,
+  "lon": -68.2091496,
+  "tags": {
+    "name": "Rivadavia",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198417549,
+  "lat": -29.0852795,
+  "lon": -67.6392510,
+  "tags": {
+    "name": "PUESTO DON ABRAHAN",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 198428724,
+  "lat": -29.1073096,
+  "lon": -68.7634233,
+  "tags": {
+    "name": "Tambillos",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198429423,
+  "lat": -29.0500000,
+  "lon": -68.1000000,
+  "tags": {
+    "name": "Tiaguas",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198437896,
+  "lat": -29.3175826,
+  "lon": -68.7194332,
+  "tags": {
+    "name": "Aguadita",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198437908,
+  "lat": -29.0833330,
+  "lon": -68.1000000,
+  "tags": {
+    "name": "Aguaditas",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198444136,
+  "lat": -29.1982744,
+  "lon": -68.7396899,
+  "tags": {
+    "name": "Ciénaga Alta",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198444168,
+  "lat": -29.3312382,
+  "lon": -68.8295821,
+  "tags": {
+    "name": "Cienaguita",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198444171,
+  "lat": -29.6000000,
+  "lon": -68.4166670,
+  "tags": {
+    "name": "Cienaguita",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446748,
+  "lat": -29.3333330,
+  "lon": -68.9166670,
+  "tags": {
+    "name": "Cueva Blanca",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446755,
+  "lat": -29.0546669,
+  "lon": -67.6962063,
+  "tags": {
+    "name": "Cueva Romero",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447798,
+  "lat": -28.9804880,
+  "lon": -68.2151145,
+  "tags": {
+    "name": "El Condado",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448536,
+  "lat": -29.0983415,
+  "lon": -67.6137304,
+  "tags": {
+    "name": "El Parrón",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448569,
+  "lat": -29.1486390,
+  "lon": -67.6518767,
+  "tags": {
+    "name": "El Pique",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198453903,
+  "lat": -29.7833329,
+  "lon": -67.9333329,
+  "tags": {
+    "name": "Jumeal",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 3605638348,
+  "lat": -29.5054534,
+  "lon": -67.7550297,
+  "tags": {
+    "name": "El Cardón",
+    "place": "hamlet",
+    "wikidata": "Q140327511"
+  }
+},
+{
+  "type": "node",
+  "id": 3607743781,
+  "lat": -29.0880416,
+  "lon": -67.7114608,
+  "tags": {
+    "name": "Las Placetas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 3708719484,
+  "lat": -28.9976659,
+  "lon": -67.7333795,
+  "tags": {
+    "name": "Cueva de Pérez",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 3790697220,
+  "lat": -29.1045235,
+  "lon": -67.6844218,
+  "tags": {
+    "name": "Los Acacios",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772200,
+  "lat": -29.5565829,
+  "lon": -68.0858288,
+  "tags": {
+    "ele": "1220.802",
+    "name": "Los Divisaderos",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772201,
+  "lat": -29.5487166,
+  "lon": -68.1105563,
+  "tags": {
+    "ele": "1200.316",
+    "name": "El Bañado",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772202,
+  "lat": -29.5245815,
+  "lon": -68.0691972,
+  "tags": {
+    "ele": "1250",
+    "name": "Alto del Bumbón",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772203,
+  "lat": -29.5843945,
+  "lon": -67.7637885,
+  "tags": {
+    "name": "Agua de Abajo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772204,
+  "lat": -29.4884306,
+  "lon": -67.8305166,
+  "tags": {
+    "ele": "1512.514",
+    "name": "Los Pastillos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772205,
+  "lat": -29.3938898,
+  "lon": -67.8749525,
+  "tags": {
+    "name": "Agua del Zapallo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772206,
+  "lat": -29.3406562,
+  "lon": -68.0430704,
+  "tags": {
+    "name": "Los Viscos",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772207,
+  "lat": -29.5294068,
+  "lon": -68.2384233,
+  "tags": {
+    "name": "Ormeño",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772208,
+  "lat": -29.3491890,
+  "lon": -68.2244569,
+  "tags": {
+    "ele": "1250",
+    "name": "Villa Ester",
+    "place": "hamlet",
+    "wikidata": "Q140295305"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772209,
+  "lat": -29.4170855,
+  "lon": -68.2478893,
+  "tags": {
+    "ele": "1250",
+    "name": "El Fuerte",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772210,
+  "lat": -29.5492704,
+  "lon": -68.6188906,
+  "tags": {
+    "name": "San Bernardo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772211,
+  "lat": -29.6104645,
+  "lon": -68.9575840,
+  "tags": {
+    "name": "Ojo de Agua",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772212,
+  "lat": -29.1821832,
+  "lon": -68.4571817,
+  "tags": {
+    "name": "Estancia De Maz",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772213,
+  "lat": -29.1471052,
+  "lon": -68.5364478,
+  "tags": {
+    "name": "El Janillal",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772214,
+  "lat": -29.2990946,
+  "lon": -68.6633989,
+  "tags": {
+    "ele": "1637.438",
+    "name": "Zapallar",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772215,
+  "lat": -29.3534584,
+  "lon": -68.6926041,
+  "tags": {
+    "name": "La Brea",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772216,
+  "lat": -29.2298138,
+  "lon": -68.7066121,
+  "tags": {
+    "ele": "1878.079",
+    "name": "Las Cuevas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772217,
+  "lat": -28.9964555,
+  "lon": -68.2595260,
+  "tags": {
+    "ele": "1203.385",
+    "name": "Parecitas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407550,
+  "lat": -29.2976224,
+  "lon": -67.6475469,
+  "tags": {
+    "ele": "1479.653",
+    "name": "El Pozo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407551,
+  "lat": -29.2639222,
+  "lon": -67.6661344,
+  "tags": {
+    "name": "La Punta",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407552,
+  "lat": -29.2158668,
+  "lon": -67.6605942,
+  "tags": {
+    "ele": "1686.588",
+    "name": "Los Manzanos",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407553,
+  "lat": -29.2164085,
+  "lon": -67.6793007,
+  "tags": {
+    "ele": "1949.563",
+    "name": "Los Bordos",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407554,
+  "lat": -29.1239090,
+  "lon": -67.6528702,
+  "tags": {
+    "ele": "2126.447",
+    "name": "El Vallecito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5219043296,
+  "lat": -29.7094167,
+  "lon": -68.9035739,
+  "tags": {
+    "name": "Punta de Agua",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5219043297,
+  "lat": -29.7774814,
+  "lon": -68.8859518,
+  "tags": {
+    "name": "El Toro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5219043300,
+  "lat": -29.9519027,
+  "lon": -68.8212551,
+  "tags": {
+    "name": "La Cañada",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5491300437,
+  "lat": -29.3793549,
+  "lon": -67.7931849,
+  "tags": {
+    "name": "El Siciliano",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5519584861,
+  "lat": -29.1802159,
+  "lon": -67.6432030,
+  "tags": {
+    "name": "J. Argañaraz",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5766070674,
+  "lat": -29.2148074,
+  "lon": -68.7074474,
+  "tags": {
+    "name": "La Cienaga",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5771492146,
+  "lat": -29.2651515,
+  "lon": -68.1723011,
+  "tags": {
+    "name": "Anchumbil",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6429002760,
+  "lat": -29.4192871,
+  "lon": -67.8633212,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6429004308,
+  "lat": -29.3591351,
+  "lon": -67.7922670,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6429004434,
+  "lat": -29.3391116,
+  "lon": -67.8025505,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6429004489,
+  "lat": -29.3456631,
+  "lon": -67.7870791,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7526892494,
+  "lat": -29.2904366,
+  "lon": -68.6778653,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7526893764,
+  "lat": -29.2195502,
+  "lon": -68.7564781,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7526893827,
+  "lat": -29.2308796,
+  "lon": -68.7596297,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7527700347,
+  "lat": -29.2749446,
+  "lon": -68.8198346,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 13679986862,
+  "lat": -29.2948402,
+  "lon": -68.1601996,
+  "tags": {
+    "name": "Anchumbil",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "way",
+  "id": 535053099,
+  "bounds": {
+    "minlat": -29.3209836,
+    "minlon": -68.2116030,
+    "maxlat": -29.3148456,
+    "maxlon": -68.2033894
+  },
+  "geometry": [
+    { "lat": -29.3148456, "lon": -68.2116030 },
+    { "lat": -29.3163909, "lon": -68.2112726 },
+    { "lat": -29.3209836, "lon": -68.2098157 },
+    { "lat": -29.3201951, "lon": -68.2067592 },
+    { "lat": -29.3205259, "lon": -68.2066554 },
+    { "lat": -29.3205569, "lon": -68.2055143 },
+    { "lat": -29.3184419, "lon": -68.2053211 },
+    { "lat": -29.3179793, "lon": -68.2045632 },
+    { "lat": -29.3173176, "lon": -68.2033894 },
+    { "lat": -29.3160702, "lon": -68.2038367 },
+    { "lat": -29.3154872, "lon": -68.2078528 },
+    { "lat": -29.3148456, "lon": -68.2116030 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "San Héctor Valdivielso"
+  }
+},
+{
+  "type": "way",
+  "id": 1331827934,
+  "bounds": {
+    "minlat": -29.3155079,
+    "minlon": -68.2307476,
+    "maxlat": -29.3151364,
+    "maxlon": -68.2303016
+  },
+  "geometry": [
+    { "lat": -29.3151546, "lon": -68.2307476 },
+    { "lat": -29.3151364, "lon": -68.2304227 },
+    { "lat": -29.3155079, "lon": -68.2303016 },
+    { "lat": -29.3154873, "lon": -68.2306956 },
+    { "lat": -29.3151546, "lon": -68.2307476 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "OesteRioja CO",
+    "residential": "single_family"
+  }
+},
+{
+  "type": "relation",
+  "id": 9398707,
+  "bounds": {
+    "minlat": -29.5507294,
+    "minlon": -68.1081527,
+    "maxlat": -29.5340254,
+    "maxlon": -68.0887705
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Pagancillo",
+    "type": "boundary",
+    "wikidata": "Q5480855",
+    "wikipedia": "es:Pagancillo"
+  }
+},
+{
+  "type": "relation",
+  "id": 9468637,
+  "bounds": {
+    "minlat": -29.3097994,
+    "minlon": -68.2573056,
+    "maxlat": -29.2890845,
+    "maxlon": -68.2370871
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Banda Florida",
+    "type": "boundary",
+    "wikidata": "Q4854289",
+    "wikipedia": "es:Banda Florida"
+  }
+}
+
+  ]
+}

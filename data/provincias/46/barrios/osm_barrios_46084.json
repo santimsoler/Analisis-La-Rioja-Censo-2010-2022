@@ -1,0 +1,464 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:41:02Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198398219,
+  "lat": -30.8054094,
+  "lon": -66.0924148,
+  "tags": {
+    "name": "Los Aguirres",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198398298,
+  "lat": -30.7590981,
+  "lon": -66.0051662,
+  "tags": {
+    "name": "Los Alanices",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198404021,
+  "lat": -30.7580030,
+  "lon": -65.8062656,
+  "tags": {
+    "name": "Miraflores",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198404513,
+  "lat": -30.9756261,
+  "lon": -66.4152850,
+  "tags": {
+    "name": "Mollaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198437734,
+  "lat": -30.8833270,
+  "lon": -66.1953840,
+  "tags": {
+    "name": "Agua Colorada",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439290,
+  "lat": -30.8577612,
+  "lon": -66.2675562,
+  "tags": {
+    "name": "Anzulón",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198440035,
+  "lat": -31.1867474,
+  "lon": -65.8369267,
+  "tags": {
+    "name": "Balde Salado",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445713,
+  "lat": -30.8829176,
+  "lon": -65.7914578,
+  "tags": {
+    "name": "Comandante Leal",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454185,
+  "lat": -30.7923783,
+  "lon": -66.4223284,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454198,
+  "lat": -31.1028011,
+  "lon": -66.3389025,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198455078,
+  "lat": -31.3666670,
+  "lon": -66.2500000,
+  "tags": {
+    "name": "La Diana",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647973,
+  "lat": -31.1434890,
+  "lon": -66.4412449,
+  "tags": {
+    "name": "El Potrerillo de Los Flores",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647980,
+  "lat": -31.3164268,
+  "lon": -66.4718128,
+  "tags": {
+    "alt_name": "Santa Cruz Chepes",
+    "name": "Santa Cruz",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651503,
+  "lat": -30.8298099,
+  "lon": -66.1258300,
+  "tags": {
+    "name": "El Verde",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651504,
+  "lat": -30.8459123,
+  "lon": -66.0603002,
+  "tags": {
+    "name": "La Maruja",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651506,
+  "lat": -30.7899625,
+  "lon": -66.2164728,
+  "tags": {
+    "ele": "532.572",
+    "name": "La Barrera",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651507,
+  "lat": -30.7695187,
+  "lon": -66.2047671,
+  "tags": {
+    "name": "El Consuelo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651508,
+  "lat": -30.8015224,
+  "lon": -66.3150745,
+  "tags": {
+    "ele": "673",
+    "name": "Los Mistoles",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5539190499,
+  "lat": -30.7626189,
+  "lon": -66.4475559,
+  "tags": {
+    "name": "Solca",
+    "place": "hamlet",
+    "wikidata": "Q23675919",
+    "wikipedia": "es:Solca (Argentina)"
+  }
+},
+{
+  "type": "node",
+  "id": 5770486289,
+  "lat": -30.8370621,
+  "lon": -66.0780430,
+  "tags": {
+    "name": "San Roque",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5770486290,
+  "lat": -30.9637780,
+  "lon": -66.1678702,
+  "tags": {
+    "name": "Colonia Ortiz de Ocampo",
+    "place": "hamlet",
+    "population": "152",
+    "wikidata": "Q596399",
+    "wikipedia": "es:Colonia Ortiz de Ocampo"
+  }
+},
+{
+  "type": "node",
+  "id": 7641211383,
+  "lat": -30.8530484,
+  "lon": -66.3913277,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641216000,
+  "lat": -30.8401366,
+  "lon": -66.4439124,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641216089,
+  "lat": -30.8516138,
+  "lon": -66.3943881,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641216090,
+  "lat": -30.8493111,
+  "lon": -66.3946590,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641216091,
+  "lat": -30.8487585,
+  "lon": -66.3960832,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9045728112,
+  "lat": -31.2348438,
+  "lon": -65.9585559,
+  "tags": {
+    "name": "La Isla",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9063273517,
+  "lat": -30.9674245,
+  "lon": -65.9343205,
+  "tags": {
+    "fixme": "Corroborar si tiene nombre y si le corresponde la etiqueta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9063415958,
+  "lat": -30.9740006,
+  "lon": -65.7951073,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9063416870,
+  "lat": -30.8737463,
+  "lon": -65.9261270,
+  "tags": {
+    "fixme": "Corroborar si tiene nombre y si le corresponde la etiqueta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9063416871,
+  "lat": -30.7989100,
+  "lon": -65.9508244,
+  "tags": {
+    "fixme": "Corroborar si tiene nombre y si le corresponde la etiqueta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13897856389,
+  "lat": -31.1041085,
+  "lon": -66.4321226,
+  "tags": {
+    "name": "El Cerco",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13915067462,
+  "lat": -30.9809554,
+  "lon": -66.3457029,
+  "tags": {
+    "name": "El Quemado",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13917868643,
+  "lat": -31.0580727,
+  "lon": -66.3997156,
+  "tags": {
+    "name": "Río Grande",
+    "place": "hamlet",
+    "source:name": "Mapa Educativo Nacional"
+  }
+},
+{
+  "type": "node",
+  "id": 13917974239,
+  "lat": -30.9971910,
+  "lon": -66.4628914,
+  "tags": {
+    "name": "La Playa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918120016,
+  "lat": -31.2103355,
+  "lon": -66.4638428,
+  "tags": {
+    "alt_name": "El Totoral",
+    "name": "El Totoral de las Sierras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918194162,
+  "lat": -31.2168540,
+  "lon": -66.3887328,
+  "tags": {
+    "name": "Chelcos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918860510,
+  "lat": -31.0481101,
+  "lon": -66.4355308,
+  "tags": {
+    "name": "Las Cortaderas",
+    "place": "hamlet",
+    "source:name": "registro nacional de localidades/asentamientos;fuentes educativas/provinciales"
+  }
+},
+{
+  "type": "node",
+  "id": 13918882626,
+  "lat": -30.9407725,
+  "lon": -66.4515819,
+  "tags": {
+    "name": "Los Algarrobos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13956595068,
+  "lat": -30.8544820,
+  "lon": -66.4735274,
+  "tags": {
+    "name": "El Carrizalillo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 14442900625,
+  "lat": -31.0901825,
+  "lon": -66.1221908,
+  "tags": {
+    "name": "Altillo del Medio",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 14492454960,
+  "lat": -31.1639092,
+  "lon": -66.2419474,
+  "tags": {
+    "name": "Cortaderas - Km671.9",
+    "place": "locality"
+  }
+},
+{
+  "type": "relation",
+  "id": 3496475,
+  "bounds": {
+    "minlat": -31.0179023,
+    "minlon": -66.0044899,
+    "maxlat": -30.9997383,
+    "maxlon": -65.9794132
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Milagro",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:51:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198400205,
+  "lat": -28.9833330,
+  "lon": -69.1833330,
+  "tags": {
+    "name": "Los Sapitos",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198405330,
+  "lat": -28.2784451,
+  "lon": -68.7618825,
+  "tags": {
+    "name": "Mulas Muertas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 198409807,
+  "lat": -28.3889079,
+  "lon": -69.1284876,
+  "tags": {
+    "name": "Pastillos",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409835,
+  "lat": -28.5000000,
+  "lon": -69.1333330,
+  "tags": {
+    "name": "Pastos Largos",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198412356,
+  "lat": -28.6500000,
+  "lon": -68.1166670,
+  "tags": {
+    "name": "Pozuelos",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198412612,
+  "lat": -28.3494440,
+  "lon": -69.2172220,
+  "tags": {
+    "name": "Pucha Pucha",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198414740,
+  "lat": -28.6000001,
+  "lon": -68.6500000,
+  "tags": {
+    "name": "Punta de Agua",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198415833,
+  "lat": -28.5948867,
+  "lon": -69.1773666,
+  "tags": {
+    "name": "Ranchillos",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198417234,
+  "lat": -28.9984317,
+  "lon": -68.2091496,
+  "tags": {
+    "name": "Rivadavia",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428699,
+  "lat": -28.0734016,
+  "lon": -68.1471690,
+  "tags": {
+    "name": "Tambillo",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428717,
+  "lat": -28.8828259,
+  "lon": -67.9580811,
+  "tags": {
+    "name": "Tambillos",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198438730,
+  "lat": -28.6833330,
+  "lon": -69.1500000,
+  "tags": {
+    "name": "Alumbrera",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198442297,
+  "lat": -28.4166670,
+  "lon": -69.1833330,
+  "tags": {
+    "name": "Carnerito",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198443518,
+  "lat": -28.9166670,
+  "lon": -68.9666670,
+  "tags": {
+    "name": "Chaparro",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198443588,
+  "lat": -27.8052114,
+  "lon": -68.0263616,
+  "tags": {
+    "name": "Chaschuil",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447205,
+  "lat": -28.6000000,
+  "lon": -67.8500000,
+  "tags": {
+    "name": "Durazno",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447798,
+  "lat": -28.9804880,
+  "lon": -68.2151145,
+  "tags": {
+    "name": "El Condado",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448201,
+  "lat": -28.7402735,
+  "lon": -68.2184229,
+  "tags": {
+    "name": "El Horno",
+    "place": "neighbourhood",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454511,
+  "lat": -28.8043480,
+  "lon": -68.1896387,
+  "tags": {
+    "name": "La Banda",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454929,
+  "lat": -28.3105719,
+  "lon": -68.2384333,
+  "tags": {
+    "name": "Potrero Grande",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458202,
+  "lat": -28.4666670,
+  "lon": -69.1166670,
+  "tags": {
+    "name": "La Sepultura",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458573,
+  "lat": -28.8833330,
+  "lon": -69.1666670,
+  "tags": {
+    "name": "Las Peñitas",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198459329,
+  "lat": -27.9820059,
+  "lon": -68.1941785,
+  "tags": {
+    "name": "La Tambería",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 214196515,
+  "lat": -27.8857303,
+  "lon": -69.4243399,
+  "tags": {
+    "is_in": "Chile, Latin America",
+    "name": "Cachitos",
+    "place": "locality",
+    "source": "GNS"
+  }
+},
+{
+  "type": "node",
+  "id": 214203161,
+  "lat": -27.9263629,
+  "lon": -69.3653587,
+  "tags": {
+    "is_in": "Chile, Latin America",
+    "name": "Cuevitas",
+    "place": "locality",
+    "source": "GNS"
+  }
+},
+{
+  "type": "node",
+  "id": 1732170974,
+  "lat": -28.3820175,
+  "lon": -67.9996671,
+  "tags": {
+    "name": "Casa Pintada",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 1765660038,
+  "lat": -27.9812720,
+  "lon": -68.0928160,
+  "tags": {
+    "name": "Ciénaga Grande",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5206923591,
+  "lat": -27.7867800,
+  "lon": -68.0834342,
+  "tags": {
+    "name": "Chaschuil",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772217,
+  "lat": -28.9964555,
+  "lon": -68.2595260,
+  "tags": {
+    "ele": "1203.385",
+    "name": "Parecitas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772218,
+  "lat": -28.5104448,
+  "lon": -68.5122551,
+  "tags": {
+    "ele": "2340.841",
+    "name": "Boca de La Quebrada",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772219,
+  "lat": -28.7932898,
+  "lon": -68.2288819,
+  "tags": {
+    "name": "Buena Vista",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772220,
+  "lat": -28.2668438,
+  "lon": -68.1413727,
+  "tags": {
+    "name": "Rosario",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772821,
+  "lat": -28.1225962,
+  "lon": -67.9734449,
+  "tags": {
+    "name": "Punta del Agua",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772822,
+  "lat": -28.1835389,
+  "lon": -68.0049219,
+  "tags": {
+    "name": "La Greda",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772823,
+  "lat": -28.4135677,
+  "lon": -68.0246749,
+  "tags": {
+    "ele": "2200",
+    "name": "El Durazno",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772824,
+  "lat": -28.6397450,
+  "lon": -68.3501680,
+  "tags": {
+    "ele": "1800",
+    "name": "Bajo Jagüe",
+    "place": "hamlet",
+    "wikipedia": "es:Bajo Jagüé"
+  }
+},
+{
+  "type": "node",
+  "id": 6533957838,
+  "lat": -28.7307834,
+  "lon": -69.1604792,
+  "tags": {
+    "name": "Majadita",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6533957839,
+  "lat": -28.6923334,
+  "lon": -69.1521676,
+  "tags": {
+    "name": "Alumbrera",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6533957840,
+  "lat": -28.6843781,
+  "lon": -69.1940506,
+  "tags": {
+    "name": "Cajón de la Brea",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 7539235750,
+  "lat": -28.3208865,
+  "lon": -68.3352774,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7539323311,
+  "lat": -28.6173751,
+  "lon": -68.0966239,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8860863025,
+  "lat": -28.6404420,
+  "lon": -68.4167455,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 13917650957,
+  "lat": -28.3821480,
+  "lon": -68.0002092,
+  "tags": {
+    "name": "Valle Hermoso",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "relation",
+  "id": 1572123,
+  "bounds": {
+    "minlat": -28.6426296,
+    "minlon": -70.3813292,
+    "maxlat": -27.1543022,
+    "maxlon": -68.9721511
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "dpachile:id": "03103",
+    "name": "Tierra Amarilla",
+    "type": "boundary",
+    "wikidata": "Q188142",
+    "wikipedia": "es:Tierra Amarilla"
+  }
+}
+
+  ]
+}

@@ -27,7 +27,8 @@ for archivo, zf in CELDAS:
     try:
         r = requests.get(REPO + archivo, timeout=120)
         r.raise_for_status()
-        res = ip.run_cell(r.text)
+        codigo = r.text
+        res = await ip.run_cell_async(codigo, transformed_cell=ip.transform_cell(codigo))   # admite celdas con await (REDATAM)
         ok = res.success and os.path.exists(zf)
     except Exception as e:
         print("  no se pudo correr:", type(e).__name__, str(e)[:200])

@@ -1,0 +1,643 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:37:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198406367,
+  "lat": -30.6784796,
+  "lon": -66.0048009,
+  "tags": {
+    "name": "Nepes",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198423019,
+  "lat": -30.5583891,
+  "lon": -66.0911436,
+  "tags": {
+    "name": "San Ramón",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428620,
+  "lat": -30.7103041,
+  "lon": -66.1852776,
+  "tags": {
+    "name": "Talva",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439897,
+  "lat": -30.5713598,
+  "lon": -66.1445927,
+  "tags": {
+    "name": "Bajo Grande",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198440707,
+  "lat": -30.5056958,
+  "lon": -66.2588337,
+  "tags": {
+    "fixme": "Poblacion estimada. Completar si se consigue el dato y borrar este fixme",
+    "name": "Bella Vista",
+    "place": "hamlet",
+    "population": "100",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikipedia": "es:Bella Vista (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198446486,
+  "lat": -30.5666670,
+  "lon": -66.2500000,
+  "tags": {
+    "name": "Cortaderas",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447769,
+  "lat": -30.7409316,
+  "lon": -66.2235805,
+  "tags": {
+    "name": "El Ciénago",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448365,
+  "lat": -30.4724829,
+  "lon": -66.2797120,
+  "tags": {
+    "name": "El Mollar",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448907,
+  "lat": -30.4917094,
+  "lon": -66.1802109,
+  "tags": {
+    "name": "El Quebrachal",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198449907,
+  "lat": -30.4169723,
+  "lon": -66.0810799,
+  "tags": {
+    "name": "Esquina",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647952,
+  "lat": -30.4645542,
+  "lon": -66.0921756,
+  "tags": {
+    "ele": "400.000",
+    "name": "La Llanura",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647953,
+  "lat": -30.5106846,
+  "lon": -66.3210701,
+  "tags": {
+    "ele": "599.23",
+    "name": "Santa Bárbara",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647954,
+  "lat": -30.4760132,
+  "lon": -66.3403067,
+  "tags": {
+    "ele": "624.535",
+    "name": "Santa Lucia",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647955,
+  "lat": -30.4070748,
+  "lon": -66.3690877,
+  "tags": {
+    "ele": "550",
+    "name": "La Aguadita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647956,
+  "lat": -30.3821535,
+  "lon": -66.3025152,
+  "tags": {
+    "ele": "485.444",
+    "name": "Los Talar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647957,
+  "lat": -30.4046703,
+  "lon": -66.3221572,
+  "tags": {
+    "ele": "500",
+    "name": "Balde de Arriba",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647958,
+  "lat": -30.4053045,
+  "lon": -66.2622165,
+  "tags": {
+    "ele": "474.413",
+    "name": "Chulo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647959,
+  "lat": -30.3827703,
+  "lon": -66.2583168,
+  "tags": {
+    "ele": "455.921",
+    "name": "Bajos de Lucas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647960,
+  "lat": -30.4149477,
+  "lon": -66.2812372,
+  "tags": {
+    "ele": "499.335",
+    "name": "San Nicolás",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647961,
+  "lat": -30.3864830,
+  "lon": -66.3595772,
+  "tags": {
+    "ele": "544.5359999999999",
+    "name": "Las Amoladeras",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648929,
+  "lat": -30.5394719,
+  "lon": -66.3989664,
+  "tags": {
+    "ele": "1327",
+    "name": "Puesto Santa Cruz",
+    "place": "hamlet",
+    "wikidata": "Q23759650",
+    "wikipedia": "es:Puesto Santa Cruz"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651505,
+  "lat": -30.7420202,
+  "lon": -66.1397338,
+  "tags": {
+    "name": "El Jarillal",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651509,
+  "lat": -30.6111265,
+  "lon": -66.2736471,
+  "tags": {
+    "ele": "549.481",
+    "name": "La Aguadita",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651510,
+  "lat": -30.6613978,
+  "lon": -66.1643619,
+  "tags": {
+    "name": "El Quebrachal",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651511,
+  "lat": -30.6714890,
+  "lon": -66.0957671,
+  "tags": {
+    "name": "Baldes Sur",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651512,
+  "lat": -30.6624845,
+  "lon": -66.0636530,
+  "tags": {
+    "ele": "400",
+    "name": "Baldes de Pacheco",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651513,
+  "lat": -30.5509984,
+  "lon": -66.0218228,
+  "tags": {
+    "ele": "372.532",
+    "name": "El Simbolar",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651514,
+  "lat": -30.5229133,
+  "lon": -66.0919707,
+  "tags": {
+    "ele": "400.000",
+    "name": "Loma Alta",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651515,
+  "lat": -30.5235041,
+  "lon": -66.1617646,
+  "tags": {
+    "ele": "426.711",
+    "name": "Tala Verde",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651516,
+  "lat": -30.5470857,
+  "lon": -66.1730630,
+  "tags": {
+    "name": "Loma Blanca",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651517,
+  "lat": -30.5854808,
+  "lon": -66.1919613,
+  "tags": {
+    "ele": "413.31",
+    "name": "Santa Cruz",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651518,
+  "lat": -30.5590297,
+  "lon": -66.1611362,
+  "tags": {
+    "ele": "425.5489999999999",
+    "name": "Agua Colorada",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651519,
+  "lat": -30.5357062,
+  "lon": -66.0682261,
+  "tags": {
+    "name": "El Mojoncito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651520,
+  "lat": -30.4709152,
+  "lon": -66.0077692,
+  "tags": {
+    "name": "La Jarilla",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5349762059,
+  "lat": -30.6291332,
+  "lon": -66.2643383,
+  "tags": {
+    "name": "Industria",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5768716652,
+  "lat": -30.5928351,
+  "lon": -65.9789246,
+  "tags": {
+    "name": "El Bordo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5768717953,
+  "lat": -30.5343571,
+  "lon": -65.8705902,
+  "tags": {
+    "name": "La FLorida",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5770727166,
+  "lat": -30.7248303,
+  "lon": -66.1774617,
+  "tags": {
+    "name": "Colonia EL Cisco",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5770799309,
+  "lat": -30.5586764,
+  "lon": -66.1609447,
+  "tags": {
+    "name": "Agua Colorada",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5770799310,
+  "lat": -30.5412691,
+  "lon": -66.1038137,
+  "tags": {
+    "name": "Loma Alta",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5770859650,
+  "lat": -30.4185075,
+  "lon": -66.3471142,
+  "tags": {
+    "name": "Polco",
+    "place": "hamlet",
+    "population": "80",
+    "wikidata": "Q7209221",
+    "wikipedia": "es:Polco"
+  }
+},
+{
+  "type": "node",
+  "id": 7641217104,
+  "lat": -30.7417193,
+  "lon": -66.4186164,
+  "tags": {
+    "name": "Tres Cruces",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8042987085,
+  "lat": -30.5350871,
+  "lon": -66.0339689,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071624959,
+  "lat": -30.4658178,
+  "lon": -66.2692899,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9333215857,
+  "lat": -30.6835724,
+  "lon": -66.3950372,
+  "tags": {
+    "alt_name": "Chimenea;Cheminea",
+    "name": "La Chimenea",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9834782013,
+  "lat": -30.5464358,
+  "lon": -66.2381580,
+  "tags": {
+    "name": "Cortaderas",
+    "place": "hamlet",
+    "source": "IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 11257348965,
+  "lat": -30.5969505,
+  "lon": -66.3913084,
+  "tags": {
+    "name": "Las Huertas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11257556569,
+  "lat": -30.5585517,
+  "lon": -66.4185172,
+  "tags": {
+    "name": "El Puestito",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13449262751,
+  "lat": -30.3993531,
+  "lon": -66.2537584,
+  "tags": {
+    "description": "Aquí se encuentra el paraje denominado \"Las Herreras\", también denominado por el Ejecutivo Riojano como \"El Chulito\" o \"La Tormenta\", conforme la señalización de Vialidad Nacional que se encuentra anterior al desvío de dicho paraje.",
+    "name": "El Chulito",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13449262752,
+  "lat": -30.4013149,
+  "lon": -66.2547240,
+  "tags": {
+    "description": "Aquí se encuentra el paraje denominado \"Las Herreras\", también denominado por el Ejecutivo Riojano como \"El Chulito\" o \"La Tormenta\", conforme la señalización de Vialidad Nacional que se encuentra anterior al desvío de dicho paraje. Por lo cual aquí se de",
+    "name": "La Tormenta",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13989018661,
+  "lat": -30.6074483,
+  "lon": -66.3619670,
+  "tags": {
+    "name": "Sierra de las Higueras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13989044734,
+  "lat": -30.4173314,
+  "lon": -65.8653682,
+  "tags": {
+    "name": "Paraje Bajo Hondo",
+    "place": "locality"
+  }
+},
+{
+  "type": "relation",
+  "id": 2280540,
+  "bounds": {
+    "minlat": -30.3843075,
+    "minlon": -66.3295247,
+    "maxlat": -30.3430253,
+    "maxlon": -66.3024833
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:state": "La Rioja",
+    "name": "Chamical",
+    "type": "boundary",
+    "wikidata": "Q2779417",
+    "wikipedia": "es:Chamical"
+  }
+},
+{
+  "type": "relation",
+  "id": 9380763,
+  "bounds": {
+    "minlat": -30.5083448,
+    "minlon": -66.2648106,
+    "maxlat": -30.5038292,
+    "maxlon": -66.2534058
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Bella Vista",
+    "type": "boundary",
+    "wikidata": "Q52162015"
+  }
+},
+{
+  "type": "relation",
+  "id": 9446970,
+  "bounds": {
+    "minlat": -30.5852386,
+    "minlon": -65.7306433,
+    "maxlat": -30.5777244,
+    "maxlon": -65.7211322
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Castro Barros",
+    "type": "boundary",
+    "wikidata": "Q5050786",
+    "wikipedia": "es:Castro Barros (La Rioja)"
+  }
+},
+{
+  "type": "relation",
+  "id": 12631828,
+  "bounds": {
+    "minlat": -30.6429334,
+    "minlon": -66.2761620,
+    "maxlat": -30.6160252,
+    "maxlon": -66.2405426
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Olta",
+    "type": "boundary",
+    "wikidata": "Q2287530",
+    "wikipedia": "es:Olta"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:30:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198398540,
+  "lat": -30.1333330,
+  "lon": -65.8833330,
+  "tags": {
+    "name": "Los Baldes",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198426544,
+  "lat": -29.8514889,
+  "lon": -65.7754095,
+  "tags": {
+    "name": "Sierra Brava",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198440707,
+  "lat": -30.5056958,
+  "lon": -66.2588337,
+  "tags": {
+    "fixme": "Poblacion estimada. Completar si se consigue el dato y borrar este fixme",
+    "name": "Bella Vista",
+    "place": "hamlet",
+    "population": "100",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikipedia": "es:Bella Vista (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198446393,
+  "lat": -29.8666670,
+  "lon": -65.8000000,
+  "tags": {
+    "name": "Corral Alforja",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448365,
+  "lat": -30.4724829,
+  "lon": -66.2797120,
+  "tags": {
+    "name": "El Mollar",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448907,
+  "lat": -30.4917094,
+  "lon": -66.1802109,
+  "tags": {
+    "name": "El Quebrachal",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198449907,
+  "lat": -30.4169723,
+  "lon": -66.0810799,
+  "tags": {
+    "name": "Esquina",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198455317,
+  "lat": -29.8616521,
+  "lon": -65.6479349,
+  "tags": {
+    "name": "La Esperanza",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437698,
+  "lat": -30.0064948,
+  "lon": -66.4563351,
+  "tags": {
+    "name": "Musitian",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437699,
+  "lat": -29.9768290,
+  "lon": -66.4788169,
+  "tags": {
+    "name": "San Javier",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647938,
+  "lat": -30.1394836,
+  "lon": -65.5815818,
+  "tags": {
+    "ele": "200",
+    "name": "Pozo Redondo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647939,
+  "lat": -30.2295600,
+  "lon": -65.6071887,
+  "tags": {
+    "ele": "200",
+    "name": "La Resistencia",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647940,
+  "lat": -30.2405033,
+  "lon": -65.8479884,
+  "tags": {
+    "ele": "305.825",
+    "name": "Santa Rita de La Zanja",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647941,
+  "lat": -30.1455772,
+  "lon": -65.8698937,
+  "tags": {
+    "ele": "350",
+    "name": "El Retamo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647942,
+  "lat": -30.3598975,
+  "lon": -65.9127305,
+  "tags": {
+    "name": "Los Montoneros",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647943,
+  "lat": -30.2904546,
+  "lon": -65.9609955,
+  "tags": {
+    "name": "Salado Sur",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647944,
+  "lat": -30.2844691,
+  "lon": -66.1396532,
+  "tags": {
+    "name": "El Garabato",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647945,
+  "lat": -30.2464668,
+  "lon": -66.0535342,
+  "tags": {
+    "name": "San Isidro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647946,
+  "lat": -30.3554852,
+  "lon": -65.9852002,
+  "tags": {
+    "name": "Nuevo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647947,
+  "lat": -30.2100855,
+  "lon": -66.1204023,
+  "tags": {
+    "name": "San Jose",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647948,
+  "lat": -30.1754775,
+  "lon": -66.1643216,
+  "tags": {
+    "name": "Pozo del Molle",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647949,
+  "lat": -30.3478176,
+  "lon": -65.8481049,
+  "tags": {
+    "name": "El Molino",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647950,
+  "lat": -30.3605119,
+  "lon": -66.1015377,
+  "tags": {
+    "ele": "366.744",
+    "name": "Yumial",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647951,
+  "lat": -30.3636525,
+  "lon": -66.1690264,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647952,
+  "lat": -30.4645542,
+  "lon": -66.0921756,
+  "tags": {
+    "ele": "400.000",
+    "name": "La Llanura",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647953,
+  "lat": -30.5106846,
+  "lon": -66.3210701,
+  "tags": {
+    "ele": "599.23",
+    "name": "Santa Bárbara",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647954,
+  "lat": -30.4760132,
+  "lon": -66.3403067,
+  "tags": {
+    "ele": "624.535",
+    "name": "Santa Lucia",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647955,
+  "lat": -30.4070748,
+  "lon": -66.3690877,
+  "tags": {
+    "ele": "550",
+    "name": "La Aguadita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647956,
+  "lat": -30.3821535,
+  "lon": -66.3025152,
+  "tags": {
+    "ele": "485.444",
+    "name": "Los Talar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647957,
+  "lat": -30.4046703,
+  "lon": -66.3221572,
+  "tags": {
+    "ele": "500",
+    "name": "Balde de Arriba",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647958,
+  "lat": -30.4053045,
+  "lon": -66.2622165,
+  "tags": {
+    "ele": "474.413",
+    "name": "Chulo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647959,
+  "lat": -30.3827703,
+  "lon": -66.2583168,
+  "tags": {
+    "ele": "455.921",
+    "name": "Bajos de Lucas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647960,
+  "lat": -30.4149477,
+  "lon": -66.2812372,
+  "tags": {
+    "ele": "499.335",
+    "name": "San Nicolás",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647961,
+  "lat": -30.3864830,
+  "lon": -66.3595772,
+  "tags": {
+    "ele": "544.5359999999999",
+    "name": "Las Amoladeras",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647962,
+  "lat": -30.3232580,
+  "lon": -66.3565950,
+  "tags": {
+    "ele": "482.762",
+    "name": "Los Bordos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647963,
+  "lat": -30.2504660,
+  "lon": -66.4275754,
+  "tags": {
+    "ele": "429.374",
+    "name": "La Cortada",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647964,
+  "lat": -30.2817820,
+  "lon": -66.4383874,
+  "tags": {
+    "name": "San Roque",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647965,
+  "lat": -30.2495844,
+  "lon": -66.2554832,
+  "tags": {
+    "name": "La Serena",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647966,
+  "lat": -30.3055803,
+  "lon": -66.1931873,
+  "tags": {
+    "name": "San Antonio",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647967,
+  "lat": -30.2222598,
+  "lon": -66.3270397,
+  "tags": {
+    "name": "San Nicolas de Bari",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647968,
+  "lat": -30.2403405,
+  "lon": -66.1880300,
+  "tags": {
+    "name": "San Rafael",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647969,
+  "lat": -30.3263521,
+  "lon": -66.4185738,
+  "tags": {
+    "name": "Rosillo Muerto",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647970,
+  "lat": -30.2322840,
+  "lon": -66.3946661,
+  "tags": {
+    "name": "El Retiro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647971,
+  "lat": -30.2958079,
+  "lon": -66.3026114,
+  "tags": {
+    "name": "San Bartolo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647972,
+  "lat": -30.0689020,
+  "lon": -66.4012356,
+  "tags": {
+    "name": "Flamenco",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651514,
+  "lat": -30.5229133,
+  "lon": -66.0919707,
+  "tags": {
+    "ele": "400.000",
+    "name": "Loma Alta",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651515,
+  "lat": -30.5235041,
+  "lon": -66.1617646,
+  "tags": {
+    "ele": "426.711",
+    "name": "Tala Verde",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651520,
+  "lat": -30.4709152,
+  "lon": -66.0077692,
+  "tags": {
+    "name": "La Jarilla",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5770859650,
+  "lat": -30.4185075,
+  "lon": -66.3471142,
+  "tags": {
+    "name": "Polco",
+    "place": "hamlet",
+    "population": "80",
+    "wikidata": "Q7209221",
+    "wikipedia": "es:Polco"
+  }
+},
+{
+  "type": "node",
+  "id": 8042971821,
+  "lat": -29.8265904,
+  "lon": -65.7699551,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071624959,
+  "lat": -30.4658178,
+  "lon": -66.2692899,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8734844126,
+  "lat": -29.9673964,
+  "lon": -65.8878288,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8734844139,
+  "lat": -29.9914243,
+  "lon": -65.8566926,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8734844140,
+  "lat": -30.0086682,
+  "lon": -65.8586726,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 13449262751,
+  "lat": -30.3993531,
+  "lon": -66.2537584,
+  "tags": {
+    "description": "Aquí se encuentra el paraje denominado \"Las Herreras\", también denominado por el Ejecutivo Riojano como \"El Chulito\" o \"La Tormenta\", conforme la señalización de Vialidad Nacional que se encuentra anterior al desvío de dicho paraje.",
+    "name": "El Chulito",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13449262752,
+  "lat": -30.4013149,
+  "lon": -66.2547240,
+  "tags": {
+    "description": "Aquí se encuentra el paraje denominado \"Las Herreras\", también denominado por el Ejecutivo Riojano como \"El Chulito\" o \"La Tormenta\", conforme la señalización de Vialidad Nacional que se encuentra anterior al desvío de dicho paraje. Por lo cual aquí se de",
+    "name": "La Tormenta",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13989044734,
+  "lat": -30.4173314,
+  "lon": -65.8653682,
+  "tags": {
+    "name": "Paraje Bajo Hondo",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 14343495896,
+  "lat": -30.3459655,
+  "lon": -66.4696664,
+  "tags": {
+    "name": "El Saltito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "relation",
+  "id": 2280540,
+  "bounds": {
+    "minlat": -30.3843075,
+    "minlon": -66.3295247,
+    "maxlat": -30.3430253,
+    "maxlon": -66.3024833
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:state": "La Rioja",
+    "name": "Chamical",
+    "type": "boundary",
+    "wikidata": "Q2779417",
+    "wikipedia": "es:Chamical"
+  }
+},
+{
+  "type": "relation",
+  "id": 9380763,
+  "bounds": {
+    "minlat": -30.5083448,
+    "minlon": -66.2648106,
+    "maxlat": -30.5038292,
+    "maxlon": -66.2534058
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Bella Vista",
+    "type": "boundary",
+    "wikidata": "Q52162015"
+  }
+}
+
+  ]
+}

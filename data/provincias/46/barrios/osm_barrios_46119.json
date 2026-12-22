@@ -1,0 +1,255 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:53:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198416785,
+  "lat": -28.2653299,
+  "lon": -67.3851945,
+  "tags": {
+    "name": "Río Colorado",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198423798,
+  "lat": -28.2864012,
+  "lon": -67.1982163,
+  "tags": {
+    "name": "Santa Cruz",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198443119,
+  "lat": -28.2601230,
+  "lon": -67.1373343,
+  "tags": {
+    "name": "Cerro Negro",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446176,
+  "lat": -28.3037407,
+  "lon": -67.2236997,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 1004512629,
+  "lat": -28.2662695,
+  "lon": -67.4271145,
+  "tags": {
+    "name": "Andaluca",
+    "place": "locality",
+    "source": "folleto dakar 2010"
+  }
+},
+{
+  "type": "node",
+  "id": 2796845670,
+  "lat": -28.2839427,
+  "lon": -67.1522520,
+  "tags": {
+    "name": "El Pueblito",
+    "place": "hamlet",
+    "population": "58",
+    "source": "GNS,bing",
+    "wikidata": "Q5351933",
+    "wikipedia": "es:El Pueblito (Catamarca)"
+  }
+},
+{
+  "type": "node",
+  "id": 5206923583,
+  "lat": -28.2825817,
+  "lon": -67.3396601,
+  "tags": {
+    "ele": "1411.043",
+    "name": "La Isla",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772196,
+  "lat": -28.7123515,
+  "lon": -67.3674305,
+  "tags": {
+    "ele": "1250",
+    "name": "Olcavil",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772197,
+  "lat": -28.6728236,
+  "lon": -67.3315301,
+  "tags": {
+    "ele": "1250",
+    "name": "Uyuvil",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214527194,
+  "lat": -28.5261292,
+  "lon": -66.9586183,
+  "tags": {
+    "name": "Allacan",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5487042737,
+  "lat": -28.3883009,
+  "lon": -67.0753450,
+  "tags": {
+    "name": "Monseñor Enrique Angelelli",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5792870732,
+  "lat": -28.3064730,
+  "lon": -67.2177350,
+  "tags": {
+    "name": "Cordobita",
+    "place": "hamlet",
+    "population": "61",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5170032",
+    "wikipedia": "es:Cordobita"
+  }
+},
+{
+  "type": "node",
+  "id": 5792872730,
+  "lat": -28.2730150,
+  "lon": -67.1143198,
+  "tags": {
+    "name": "Los Balverdis",
+    "place": "hamlet",
+    "wikidata": "Q6682482",
+    "wikipedia": "es:Los Balverdi"
+  }
+},
+{
+  "type": "node",
+  "id": 14205420059,
+  "lat": -28.6907425,
+  "lon": -67.2212105,
+  "tags": {
+    "name": "Huaico",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "way",
+  "id": 127346416,
+  "bounds": {
+    "minlat": -28.8146552,
+    "minlon": -66.9580441,
+    "maxlat": -28.7994987,
+    "maxlon": -66.9215770
+  },
+  "geometry": [
+    { "lat": -28.8009538, "lon": -66.9486849 },
+    { "lat": -28.7994987, "lon": -66.9361285 },
+    { "lat": -28.8005237, "lon": -66.9220708 },
+    { "lat": -28.8005597, "lon": -66.9215770 },
+    { "lat": -28.8033231, "lon": -66.9222558 },
+    { "lat": -28.8032734, "lon": -66.9266217 },
+    { "lat": -28.8139849, "lon": -66.9272944 },
+    { "lat": -28.8146552, "lon": -66.9333879 },
+    { "lat": -28.8133361, "lon": -66.9461974 },
+    { "lat": -28.8086620, "lon": -66.9524023 },
+    { "lat": -28.8071175, "lon": -66.9525441 },
+    { "lat": -28.8059748, "lon": -66.9580441 },
+    { "lat": -28.8043530, "lon": -66.9576722 },
+    { "lat": -28.8040868, "lon": -66.9517220 },
+    { "lat": -28.8009538, "lon": -66.9486849 }
+  ],
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Anillaco"
+  }
+},
+{
+  "type": "relation",
+  "id": 9377618,
+  "bounds": {
+    "minlat": -28.3074412,
+    "minlon": -67.2655535,
+    "maxlat": -28.2931581,
+    "maxlon": -67.2388387
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Salado",
+    "type": "boundary",
+    "wikidata": "Q5352066",
+    "wikipedia": "es:El Salado (Catamarca)"
+  }
+},
+{
+  "type": "relation",
+  "id": 9378857,
+  "bounds": {
+    "minlat": -28.4901269,
+    "minlon": -67.1343826,
+    "maxlat": -28.4740341,
+    "maxlon": -67.1248985
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Schaqui",
+    "type": "boundary",
+    "wikidata": "Q5673017",
+    "wikipedia": "es:Schaqui"
+  }
+},
+{
+  "type": "relation",
+  "id": 9459795,
+  "bounds": {
+    "minlat": -28.4708039,
+    "minlon": -67.1258855,
+    "maxlat": -28.4536564,
+    "maxlon": -67.1191049
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Cuipán",
+    "type": "boundary",
+    "wikidata": "Q5192751",
+    "wikipedia": "es:Cuipán"
+  }
+}
+
+  ]
+}

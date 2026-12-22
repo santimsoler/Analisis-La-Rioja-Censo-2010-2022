@@ -1,0 +1,945 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:35:00Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198398934,
+  "lat": -29.8944240,
+  "lon": -67.1493613,
+  "tags": {
+    "name": "Los Colorados",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198399414,
+  "lat": -30.0319111,
+  "lon": -67.0856058,
+  "tags": {
+    "name": "Los Mogotes Colorados",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198408062,
+  "lat": -30.2116307,
+  "lon": -67.2858860,
+  "tags": {
+    "name": "Paganzo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409853,
+  "lat": -30.1672776,
+  "lon": -66.9446785,
+  "tags": {
+    "name": "Patquía Viejo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198423031,
+  "lat": -30.6057335,
+  "lon": -66.9319159,
+  "tags": {
+    "name": "San Ramón",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198429023,
+  "lat": -30.6286740,
+  "lon": -66.5587025,
+  "tags": {
+    "name": "Tasquín",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198431673,
+  "lat": -30.4252244,
+  "lon": -66.5406294,
+  "tags": {
+    "name": "Tuizón",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198438128,
+  "lat": -30.3644789,
+  "lon": -66.5478637,
+  "tags": {
+    "name": "Alcázar",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q23757173",
+    "wikipedia": "es:Alcázar (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198439886,
+  "lat": -30.4017791,
+  "lon": -66.8662098,
+  "tags": {
+    "name": "Bajo del Gallo",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447396,
+  "lat": -30.3677686,
+  "lon": -66.5721857,
+  "tags": {
+    "name": "El Alto",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198451965,
+  "lat": -30.6878771,
+  "lon": -66.6807342,
+  "tags": {
+    "name": "Guajal",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454167,
+  "lat": -30.6083756,
+  "lon": -66.6651276,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198456877,
+  "lat": -30.2666670,
+  "lon": -66.5833330,
+  "tags": {
+    "name": "La Merced",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 534651134,
+  "lat": -30.6118859,
+  "lon": -67.2044543,
+  "tags": {
+    "name": "Estancia San Roque",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407525,
+  "lat": -30.5152850,
+  "lon": -67.2403804,
+  "tags": {
+    "name": "La Viuda Pancha",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407526,
+  "lat": -30.4329336,
+  "lon": -67.1952405,
+  "tags": {
+    "name": "El Chañar",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407527,
+  "lat": -30.5033197,
+  "lon": -67.0891841,
+  "tags": {
+    "name": "Los Morales",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407528,
+  "lat": -30.4940898,
+  "lon": -67.0006575,
+  "tags": {
+    "name": "Lomita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407529,
+  "lat": -30.4923086,
+  "lon": -66.9381664,
+  "tags": {
+    "ele": "579.395",
+    "name": "El Puerto",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407530,
+  "lat": -30.3548959,
+  "lon": -66.9906481,
+  "tags": {
+    "name": "San Vicente",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407531,
+  "lat": -30.2725506,
+  "lon": -67.0597239,
+  "tags": {
+    "ele": "645.852",
+    "name": "La Rentería",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407532,
+  "lat": -30.0026841,
+  "lon": -66.9924605,
+  "tags": {
+    "name": "El Barreal",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407533,
+  "lat": -29.9585552,
+  "lon": -66.8960295,
+  "tags": {
+    "name": "El Estanquito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407534,
+  "lat": -29.9009079,
+  "lon": -66.9719985,
+  "tags": {
+    "name": "Tudcun",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407536,
+  "lat": -30.2465280,
+  "lon": -67.2206904,
+  "tags": {
+    "name": "El Balde de Medanito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437698,
+  "lat": -30.0064948,
+  "lon": -66.4563351,
+  "tags": {
+    "name": "Musitian",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437699,
+  "lat": -29.9768290,
+  "lon": -66.4788169,
+  "tags": {
+    "name": "San Javier",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437700,
+  "lat": -29.9592207,
+  "lon": -66.5766075,
+  "tags": {
+    "ele": "342.03",
+    "name": "San Nicolás",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437702,
+  "lat": -29.8316803,
+  "lon": -66.5630686,
+  "tags": {
+    "name": "La Compañia",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437703,
+  "lat": -29.8685180,
+  "lon": -66.5525304,
+  "tags": {
+    "name": "La Chilca",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647963,
+  "lat": -30.2504660,
+  "lon": -66.4275754,
+  "tags": {
+    "ele": "429.374",
+    "name": "La Cortada",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647964,
+  "lat": -30.2817820,
+  "lon": -66.4383874,
+  "tags": {
+    "name": "San Roque",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647969,
+  "lat": -30.3263521,
+  "lon": -66.4185738,
+  "tags": {
+    "name": "Rosillo Muerto",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647970,
+  "lat": -30.2322840,
+  "lon": -66.3946661,
+  "tags": {
+    "name": "El Retiro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647972,
+  "lat": -30.0689020,
+  "lon": -66.4012356,
+  "tags": {
+    "name": "Flamenco",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648013,
+  "lat": -30.7091584,
+  "lon": -66.9724232,
+  "tags": {
+    "name": "Andareoya",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648015,
+  "lat": -30.6325558,
+  "lon": -67.1253557,
+  "tags": {
+    "name": "La Cueva",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648017,
+  "lat": -30.6930917,
+  "lon": -67.1520048,
+  "tags": {
+    "name": "San Isidro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648019,
+  "lat": -30.6915332,
+  "lon": -67.0537210,
+  "tags": {
+    "name": "La Esperanza",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648921,
+  "lat": -30.7089588,
+  "lon": -67.0909883,
+  "tags": {
+    "name": "San Pedro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648923,
+  "lat": -30.6883962,
+  "lon": -66.9005153,
+  "tags": {
+    "name": "El Zorro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648924,
+  "lat": -30.6122288,
+  "lon": -67.0245674,
+  "tags": {
+    "ele": "639.888",
+    "name": "Las Pampas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648925,
+  "lat": -30.6648233,
+  "lon": -67.2167660,
+  "tags": {
+    "ele": "695.335",
+    "name": "Los Barreales",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648926,
+  "lat": -30.6163371,
+  "lon": -67.2623465,
+  "tags": {
+    "name": "Andacoy",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648929,
+  "lat": -30.5394719,
+  "lon": -66.3989664,
+  "tags": {
+    "ele": "1327",
+    "name": "Puesto Santa Cruz",
+    "place": "hamlet",
+    "wikidata": "Q23759650",
+    "wikipedia": "es:Puesto Santa Cruz"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648930,
+  "lat": -30.6371353,
+  "lon": -66.4382310,
+  "tags": {
+    "ele": "1000",
+    "name": "Pacatala",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648931,
+  "lat": -30.6789966,
+  "lon": -66.5503386,
+  "tags": {
+    "name": "La Falda de Citan",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648932,
+  "lat": -30.4304481,
+  "lon": -66.7657020,
+  "tags": {
+    "name": "El Milagro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648933,
+  "lat": -30.5704352,
+  "lon": -66.7352682,
+  "tags": {
+    "name": "El Chañar",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648934,
+  "lat": -30.5430888,
+  "lon": -66.6297719,
+  "tags": {
+    "ele": "642.098",
+    "name": "Punta de Tama",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648935,
+  "lat": -30.5529893,
+  "lon": -66.5150912,
+  "tags": {
+    "name": "Colozacán",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648936,
+  "lat": -30.4787281,
+  "lon": -66.6977133,
+  "tags": {
+    "name": "Santa Teresa",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648937,
+  "lat": -30.5000782,
+  "lon": -66.7536555,
+  "tags": {
+    "name": "San Francisco",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648938,
+  "lat": -30.5176633,
+  "lon": -66.8664321,
+  "tags": {
+    "ele": "550",
+    "name": "Aguadita de Los Valdeces",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648939,
+  "lat": -30.4757981,
+  "lon": -66.6064475,
+  "tags": {
+    "ele": "603.077",
+    "name": "Represa Del Monte",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648941,
+  "lat": -30.4223388,
+  "lon": -66.6663024,
+  "tags": {
+    "name": "Santa Rosa",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648942,
+  "lat": -30.3483002,
+  "lon": -66.6646653,
+  "tags": {
+    "name": "Santo Domingo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648943,
+  "lat": -30.3774015,
+  "lon": -66.8487519,
+  "tags": {
+    "name": "La Pasion",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648944,
+  "lat": -30.3173157,
+  "lon": -66.8637293,
+  "tags": {
+    "name": "La Represita",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648945,
+  "lat": -30.2515839,
+  "lon": -66.8697491,
+  "tags": {
+    "name": "La Antigua",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648946,
+  "lat": -30.1786934,
+  "lon": -66.8356299,
+  "tags": {
+    "name": "La Lata",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648947,
+  "lat": -30.2752980,
+  "lon": -66.7449825,
+  "tags": {
+    "name": "Macho Muerto",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648948,
+  "lat": -30.3802974,
+  "lon": -66.5951636,
+  "tags": {
+    "ele": "538.735",
+    "name": "Bajo Verde",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648949,
+  "lat": -30.2938267,
+  "lon": -66.6131461,
+  "tags": {
+    "name": "La Nobleza",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648950,
+  "lat": -30.1046908,
+  "lon": -66.7575646,
+  "tags": {
+    "name": "Los Barriales",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648951,
+  "lat": -30.0639061,
+  "lon": -66.8006540,
+  "tags": {
+    "name": "Los Tatas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648952,
+  "lat": -29.9097619,
+  "lon": -66.8117084,
+  "tags": {
+    "name": "La Breita",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648953,
+  "lat": -29.9007168,
+  "lon": -66.8606365,
+  "tags": {
+    "name": "Santa Barbara",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648954,
+  "lat": -29.8558587,
+  "lon": -66.8205786,
+  "tags": {
+    "name": "Don Fidel",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6512033212,
+  "lat": -30.5980180,
+  "lon": -67.2775439,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6513144880,
+  "lat": -30.6208873,
+  "lon": -67.2402717,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6513160607,
+  "lat": -30.6509423,
+  "lon": -67.2303845,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6513160752,
+  "lat": -30.6662037,
+  "lon": -67.2970344,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6536328496,
+  "lat": -30.7107903,
+  "lon": -67.2029914,
+  "tags": {
+    "name": "El Retamo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653356,
+  "lat": -30.0421605,
+  "lon": -66.8997051,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653357,
+  "lat": -30.0417957,
+  "lon": -66.9013448,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653370,
+  "lat": -30.0492208,
+  "lon": -66.8956868,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653371,
+  "lat": -30.0471119,
+  "lon": -66.8930690,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653372,
+  "lat": -30.0482600,
+  "lon": -66.8912330,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653379,
+  "lat": -30.0443443,
+  "lon": -66.8903953,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653409,
+  "lat": -30.0532693,
+  "lon": -66.8896972,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576653413,
+  "lat": -30.0560221,
+  "lon": -66.8904898,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576740829,
+  "lat": -29.9528876,
+  "lon": -66.8971471,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576740839,
+  "lat": -29.9591955,
+  "lon": -66.8968420,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6576740840,
+  "lat": -29.9582703,
+  "lon": -66.8960208,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641217509,
+  "lat": -30.7239564,
+  "lon": -66.4597374,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8071572577,
+  "lat": -29.8339571,
+  "lon": -66.9321120,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9070402953,
+  "lat": -30.4918438,
+  "lon": -66.8752438,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9333215857,
+  "lat": -30.6835724,
+  "lon": -66.3950372,
+  "tags": {
+    "alt_name": "Chimenea;Cheminea",
+    "name": "La Chimenea",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11257348965,
+  "lat": -30.5969505,
+  "lon": -66.3913084,
+  "tags": {
+    "name": "Las Huertas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11257556569,
+  "lat": -30.5585517,
+  "lon": -66.4185172,
+  "tags": {
+    "name": "El Puestito",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 14343495896,
+  "lat": -30.3459655,
+  "lon": -66.4696664,
+  "tags": {
+    "name": "El Saltito",
+    "place": "isolated_dwelling"
+  }
+}
+
+  ]
+}

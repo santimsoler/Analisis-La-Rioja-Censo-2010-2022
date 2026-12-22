@@ -1,0 +1,349 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T02:00:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198418275,
+  "lat": -29.3365318,
+  "lon": -66.8847277,
+  "tags": {
+    "name": "Saladillo",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198437698,
+  "lat": -28.9639778,
+  "lon": -67.0001182,
+  "tags": {
+    "name": "Agua Blanca",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4694423",
+    "wikipedia": "es:Agua Blanca (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198444548,
+  "lat": -29.4043794,
+  "lon": -66.8991150,
+  "tags": {
+    "name": "Cochangasta",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448203,
+  "lat": -29.1705643,
+  "lon": -67.0471121,
+  "tags": {
+    "name": "El Huaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198453147,
+  "lat": -29.0522253,
+  "lon": -67.0131618,
+  "tags": {
+    "name": "Ismiango",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454157,
+  "lat": -29.3503912,
+  "lon": -66.9028120,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454740,
+  "lat": -29.0954439,
+  "lon": -67.0250897,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458485,
+  "lat": -29.4082401,
+  "lon": -66.9219544,
+  "tags": {
+    "name": "Las Padercitas",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 3287130660,
+  "lat": -29.2733693,
+  "lon": -67.1436401,
+  "tags": {
+    "name": "Pampa de la Viuda",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562345,
+  "lat": -29.0315950,
+  "lon": -66.8858439,
+  "tags": {
+    "name": "Puerta del Cura",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442229,
+  "lat": -29.0879655,
+  "lon": -67.0214763,
+  "tags": {
+    "ele": "1500",
+    "name": "Las Peñas",
+    "place": "hamlet",
+    "wikidata": "Q23542464",
+    "wikipedia": "es:Las Peñas (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 5792881017,
+  "lat": -29.0692941,
+  "lon": -67.0527604,
+  "tags": {
+    "name": "La Gredita",
+    "place": "isolated_dwelling",
+    "wikidata": "Q5963674",
+    "wikipedia": "es:La Gredita"
+  }
+},
+{
+  "type": "node",
+  "id": 6283688719,
+  "lat": -29.0386725,
+  "lon": -66.8866646,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8398018666,
+  "lat": -29.4233882,
+  "lon": -66.8708393,
+  "tags": {
+    "name": "Los Olmos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11105870894,
+  "lat": -29.4090352,
+  "lon": -66.8917769,
+  "tags": {
+    "name": "Los Cerros",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 244053218,
+  "bounds": {
+    "minlat": -29.4366746,
+    "minlon": -66.8863763,
+    "maxlat": -29.4287460,
+    "maxlon": -66.8782520
+  },
+  "geometry": [
+    { "lat": -29.4289755, "lon": -66.8782520 },
+    { "lat": -29.4288388, "lon": -66.8794480 },
+    { "lat": -29.4287460, "lon": -66.8802600 },
+    { "lat": -29.4290748, "lon": -66.8808274 },
+    { "lat": -29.4293666, "lon": -66.8808810 },
+    { "lat": -29.4292888, "lon": -66.8814059 },
+    { "lat": -29.4307493, "lon": -66.8815893 },
+    { "lat": -29.4307115, "lon": -66.8816835 },
+    { "lat": -29.4310675, "lon": -66.8817930 },
+    { "lat": -29.4307471, "lon": -66.8831010 },
+    { "lat": -29.4329766, "lon": -66.8836714 },
+    { "lat": -29.4323829, "lon": -66.8858014 },
+    { "lat": -29.4333018, "lon": -66.8863763 },
+    { "lat": -29.4352111, "lon": -66.8833185 },
+    { "lat": -29.4357778, "lon": -66.8835838 },
+    { "lat": -29.4366746, "lon": -66.8793446 },
+    { "lat": -29.4289755, "lon": -66.8782520 }
+  ],
+  "tags": {
+    "access": "private",
+    "barrier": "fence",
+    "landuse": "residential",
+    "name": "Country Olivos de la Quebrada"
+  }
+},
+{
+  "type": "way",
+  "id": 425795072,
+  "bounds": {
+    "minlat": -29.4337029,
+    "minlon": -66.8754992,
+    "maxlat": -29.4313997,
+    "maxlon": -66.8674304
+  },
+  "geometry": [
+    { "lat": -29.4337029, "lon": -66.8754992 },
+    { "lat": -29.4313997, "lon": -66.8754868 },
+    { "lat": -29.4324302, "lon": -66.8674304 },
+    { "lat": -29.4329170, "lon": -66.8674915 },
+    { "lat": -29.4329985, "lon": -66.8675008 },
+    { "lat": -29.4333265, "lon": -66.8712255 },
+    { "lat": -29.4337029, "lon": -66.8754992 }
+  ],
+  "tags": {
+    "name": "Luis Vernet",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 425795074,
+  "bounds": {
+    "minlat": -29.4384901,
+    "minlon": -66.8690485,
+    "maxlat": -29.4326201,
+    "maxlon": -66.8630697
+  },
+  "geometry": [
+    { "lat": -29.4331326, "lon": -66.8690485 },
+    { "lat": -29.4331200, "lon": -66.8689133 },
+    { "lat": -29.4329985, "lon": -66.8675008 },
+    { "lat": -29.4329978, "lon": -66.8674924 },
+    { "lat": -29.4329331, "lon": -66.8667413 },
+    { "lat": -29.4328679, "lon": -66.8664244 },
+    { "lat": -29.4327789, "lon": -66.8650097 },
+    { "lat": -29.4326999, "lon": -66.8641095 },
+    { "lat": -29.4326201, "lon": -66.8632524 },
+    { "lat": -29.4344553, "lon": -66.8630697 },
+    { "lat": -29.4345422, "lon": -66.8638436 },
+    { "lat": -29.4379261, "lon": -66.8634366 },
+    { "lat": -29.4379969, "lon": -66.8635158 },
+    { "lat": -29.4384901, "lon": -66.8684164 },
+    { "lat": -29.4354667, "lon": -66.8687731 },
+    { "lat": -29.4331326, "lon": -66.8690485 }
+  ],
+  "tags": {
+    "name": "San Cayetano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1221544687,
+  "bounds": {
+    "minlat": -29.4095288,
+    "minlon": -66.8815949,
+    "maxlat": -29.4085423,
+    "maxlon": -66.8790096
+  },
+  "geometry": [
+    { "lat": -29.4086233, "lon": -66.8815949 },
+    { "lat": -29.4092733, "lon": -66.8815397 },
+    { "lat": -29.4095194, "lon": -66.8810381 },
+    { "lat": -29.4095288, "lon": -66.8804910 },
+    { "lat": -29.4094914, "lon": -66.8797078 },
+    { "lat": -29.4094002, "lon": -66.8791843 },
+    { "lat": -29.4091019, "lon": -66.8791242 },
+    { "lat": -29.4085423, "lon": -66.8790096 },
+    { "lat": -29.4086233, "lon": -66.8815949 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Complejo Turistico Chaya",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1221552804,
+  "bounds": {
+    "minlat": -29.4092096,
+    "minlon": -66.8761364,
+    "maxlat": -29.4085013,
+    "maxlon": -66.8753439
+  },
+  "geometry": [
+    { "lat": -29.4085094, "lon": -66.8756520 },
+    { "lat": -29.4085013, "lon": -66.8753439 },
+    { "lat": -29.4092035, "lon": -66.8754563 },
+    { "lat": -29.4092096, "lon": -66.8761364 },
+    { "lat": -29.4085094, "lon": -66.8756520 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Cepar Oeste"
+  }
+},
+{
+  "type": "relation",
+  "id": 3302082,
+  "bounds": {
+    "minlat": -29.4803328,
+    "minlon": -66.9320473,
+    "maxlat": -29.3795581,
+    "maxlon": -66.7766151
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "La Rioja",
+    "name:el": "Λα Ριόχα",
+    "name:uk": "Ла-Ріоха",
+    "type": "boundary",
+    "wikidata": "Q44236",
+    "wikipedia": "es:La Rioja (Argentina)"
+  }
+},
+{
+  "type": "relation",
+  "id": 16187131,
+  "bounds": {
+    "minlat": -29.4113060,
+    "minlon": -66.8938404,
+    "maxlat": -29.4081723,
+    "maxlon": -66.8904658
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Los Cerros",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

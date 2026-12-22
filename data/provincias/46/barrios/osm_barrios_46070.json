@@ -1,0 +1,1155 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:37:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198397546,
+  "lat": -31.0318463,
+  "lon": -66.7754241,
+  "tags": {
+    "name": "Llisca",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198397764,
+  "lat": -30.7932602,
+  "lon": -66.5357941,
+  "tags": {
+    "name": "Loma Larga",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198404513,
+  "lat": -30.9756261,
+  "lon": -66.4152850,
+  "tags": {
+    "name": "Mollaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198416404,
+  "lat": -30.7684186,
+  "lon": -66.7997532,
+  "tags": {
+    "name": "Retamal",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198429023,
+  "lat": -30.6286740,
+  "lon": -66.5587025,
+  "tags": {
+    "name": "Tasquín",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439696,
+  "lat": -30.7586904,
+  "lon": -66.6708545,
+  "tags": {
+    "name": "Atiles",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q23675922",
+    "wikipedia": "es:Atiles"
+  }
+},
+{
+  "type": "node",
+  "id": 198451965,
+  "lat": -30.6878771,
+  "lon": -66.6807342,
+  "tags": {
+    "name": "Guajal",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454185,
+  "lat": -30.7923783,
+  "lon": -66.4223284,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 4378037246,
+  "lat": -30.8079658,
+  "lon": -66.5988520,
+  "tags": {
+    "name": "Hostería Los Caudillos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4378037255,
+  "lat": -30.8086780,
+  "lon": -66.5989531,
+  "tags": {
+    "name": "San Nicolás",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647992,
+  "lat": -30.9324361,
+  "lon": -66.5160622,
+  "tags": {
+    "alt_name": "Tuani",
+    "ele": "1410",
+    "name": "Tuaní",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647993,
+  "lat": -30.9754880,
+  "lon": -66.5647529,
+  "tags": {
+    "ele": "1374.02",
+    "name": "El Porongo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647994,
+  "lat": -30.9822829,
+  "lon": -66.6783499,
+  "tags": {
+    "ele": "1000",
+    "name": "Puluchan",
+    "place": "hamlet",
+    "source:name": "Mapa Educativo Nacional",
+    "wikidata": "Q140295380"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647995,
+  "lat": -31.0866653,
+  "lon": -66.6287319,
+  "tags": {
+    "ele": "1330",
+    "name": "Pampa de Espeche",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647997,
+  "lat": -31.0504669,
+  "lon": -66.8476970,
+  "tags": {
+    "ele": "675.769",
+    "name": "Tosquea",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647998,
+  "lat": -30.9033927,
+  "lon": -67.0554845,
+  "tags": {
+    "name": "La Piconina",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647999,
+  "lat": -31.0293103,
+  "lon": -66.6191758,
+  "tags": {
+    "name": "Salana",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648000,
+  "lat": -30.8910864,
+  "lon": -66.8495853,
+  "tags": {
+    "name": "Las Angosturas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648001,
+  "lat": -30.8752557,
+  "lon": -66.9365862,
+  "tags": {
+    "name": "La Union",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648002,
+  "lat": -30.8664355,
+  "lon": -66.7889435,
+  "tags": {
+    "name": "Algarrobo Largo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648003,
+  "lat": -30.8457867,
+  "lon": -66.8421057,
+  "tags": {
+    "name": "La Brea Marcada",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648004,
+  "lat": -30.9669378,
+  "lon": -66.8763884,
+  "tags": {
+    "name": "Las Barrancas",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648005,
+  "lat": -30.9197593,
+  "lon": -66.8121254,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648006,
+  "lat": -30.9580558,
+  "lon": -67.0666251,
+  "tags": {
+    "name": "El Chacon",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648007,
+  "lat": -30.9450349,
+  "lon": -66.9553730,
+  "tags": {
+    "name": "San Vicente",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648008,
+  "lat": -31.0820789,
+  "lon": -67.0338745,
+  "tags": {
+    "name": "Campo Blanco",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648009,
+  "lat": -30.8457737,
+  "lon": -67.1069648,
+  "tags": {
+    "name": "Estancia La Envidia",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648010,
+  "lat": -31.0040399,
+  "lon": -66.9268143,
+  "tags": {
+    "name": "Santa Cruz",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648011,
+  "lat": -31.0483808,
+  "lon": -67.0116340,
+  "tags": {
+    "name": "San Vicente",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648012,
+  "lat": -30.8887498,
+  "lon": -66.9681080,
+  "tags": {
+    "name": "San Isidro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648013,
+  "lat": -30.7091584,
+  "lon": -66.9724232,
+  "tags": {
+    "name": "Andareoya",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648014,
+  "lat": -30.7431608,
+  "lon": -66.9925616,
+  "tags": {
+    "name": "Corral de Palo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648015,
+  "lat": -30.6325558,
+  "lon": -67.1253557,
+  "tags": {
+    "name": "La Cueva",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648016,
+  "lat": -30.7831798,
+  "lon": -67.0212184,
+  "tags": {
+    "name": "La Plata",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648017,
+  "lat": -30.6930917,
+  "lon": -67.1520048,
+  "tags": {
+    "name": "San Isidro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648018,
+  "lat": -30.7870320,
+  "lon": -67.0983112,
+  "tags": {
+    "name": "Santa Domingo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648019,
+  "lat": -30.6915332,
+  "lon": -67.0537210,
+  "tags": {
+    "name": "La Esperanza",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648020,
+  "lat": -30.8466560,
+  "lon": -67.1472789,
+  "tags": {
+    "name": "Estancia El Naranjito",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648921,
+  "lat": -30.7089588,
+  "lon": -67.0909883,
+  "tags": {
+    "name": "San Pedro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648922,
+  "lat": -30.7703301,
+  "lon": -66.9585753,
+  "tags": {
+    "name": "Santa Lucia",
+    "note": "En Argemaps figura con el nombre de San Pedro. Desconozco donde desempatar.\n-30.770519, -66.958199",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648923,
+  "lat": -30.6883962,
+  "lon": -66.9005153,
+  "tags": {
+    "name": "El Zorro",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648930,
+  "lat": -30.6371353,
+  "lon": -66.4382310,
+  "tags": {
+    "ele": "1000",
+    "name": "Pacatala",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648931,
+  "lat": -30.6789966,
+  "lon": -66.5503386,
+  "tags": {
+    "name": "La Falda de Citan",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5539190499,
+  "lat": -30.7626189,
+  "lon": -66.4475559,
+  "tags": {
+    "name": "Solca",
+    "place": "hamlet",
+    "wikidata": "Q23675919",
+    "wikipedia": "es:Solca (Argentina)"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487408,
+  "lat": -31.0780531,
+  "lon": -66.5567054,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6536328496,
+  "lat": -30.7107903,
+  "lon": -67.2029914,
+  "tags": {
+    "name": "El Retamo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641211383,
+  "lat": -30.8530484,
+  "lon": -66.3913277,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641216000,
+  "lat": -30.8401366,
+  "lon": -66.4439124,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641216089,
+  "lat": -30.8516138,
+  "lon": -66.3943881,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641216090,
+  "lat": -30.8493111,
+  "lon": -66.3946590,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641216091,
+  "lat": -30.8487585,
+  "lon": -66.3960832,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7641217104,
+  "lat": -30.7417193,
+  "lon": -66.4186164,
+  "tags": {
+    "name": "Tres Cruces",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7641217509,
+  "lat": -30.7239564,
+  "lon": -66.4597374,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8451374670,
+  "lat": -30.9201368,
+  "lon": -66.6768461,
+  "tags": {
+    "ele": "939.559",
+    "name": "El Potrero",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8451374701,
+  "lat": -30.8426211,
+  "lon": -66.7084563,
+  "tags": {
+    "name": "Difunta Correa",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9333215857,
+  "lat": -30.6835724,
+  "lon": -66.3950372,
+  "tags": {
+    "alt_name": "Chimenea;Cheminea",
+    "name": "La Chimenea",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9695548060,
+  "lat": -30.8368151,
+  "lon": -66.6942019,
+  "tags": {
+    "name": "Barrio el Jardín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10760259938,
+  "lat": -30.7834235,
+  "lon": -67.1961864,
+  "tags": {
+    "name": "Represa del Norte",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 13915067462,
+  "lat": -30.9809554,
+  "lon": -66.3457029,
+  "tags": {
+    "name": "El Quemado",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13915691312,
+  "lat": -30.9425711,
+  "lon": -66.6261032,
+  "tags": {
+    "name": "Río de las Cañas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13917868643,
+  "lat": -31.0580727,
+  "lon": -66.3997156,
+  "tags": {
+    "name": "Río Grande",
+    "place": "hamlet",
+    "source:name": "Mapa Educativo Nacional"
+  }
+},
+{
+  "type": "node",
+  "id": 13917974239,
+  "lat": -30.9971910,
+  "lon": -66.4628914,
+  "tags": {
+    "name": "La Playa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918860510,
+  "lat": -31.0481101,
+  "lon": -66.4355308,
+  "tags": {
+    "name": "Las Cortaderas",
+    "place": "hamlet",
+    "source:name": "registro nacional de localidades/asentamientos;fuentes educativas/provinciales"
+  }
+},
+{
+  "type": "node",
+  "id": 13918882626,
+  "lat": -30.9407725,
+  "lon": -66.4515819,
+  "tags": {
+    "name": "Los Algarrobos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13956595068,
+  "lat": -30.8544820,
+  "lon": -66.4735274,
+  "tags": {
+    "name": "El Carrizalillo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 14365907251,
+  "lat": -30.9383659,
+  "lon": -66.5274658,
+  "tags": {
+    "name": "Puesto San Antonio",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "way",
+  "id": 910275937,
+  "bounds": {
+    "minlat": -30.8089727,
+    "minlon": -66.6002859,
+    "maxlat": -30.8081690,
+    "maxlon": -66.5979673
+  },
+  "geometry": [
+    { "lat": -30.8085632, "lon": -66.6002859 },
+    { "lat": -30.8081690, "lon": -66.6002442 },
+    { "lat": -30.8083123, "lon": -66.5996839 },
+    { "lat": -30.8083072, "lon": -66.5987124 },
+    { "lat": -30.8082356, "lon": -66.5980746 },
+    { "lat": -30.8086605, "lon": -66.5979673 },
+    { "lat": -30.8089219, "lon": -66.5985633 },
+    { "lat": -30.8089727, "lon": -66.5996780 },
+    { "lat": -30.8085632, "lon": -66.6002859 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio San Nicolas"
+  }
+},
+{
+  "type": "way",
+  "id": 910275940,
+  "bounds": {
+    "minlat": -30.8068161,
+    "minlon": -66.6050476,
+    "maxlat": -30.8057918,
+    "maxlon": -66.6030420
+  },
+  "geometry": [
+    { "lat": -30.8060867, "lon": -66.6049934 },
+    { "lat": -30.8057918, "lon": -66.6034937 },
+    { "lat": -30.8064708, "lon": -66.6030420 },
+    { "lat": -30.8066919, "lon": -66.6036744 },
+    { "lat": -30.8068161, "lon": -66.6041532 },
+    { "lat": -30.8067928, "lon": -66.6046456 },
+    { "lat": -30.8065018, "lon": -66.6050476 },
+    { "lat": -30.8060867, "lon": -66.6049934 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Virgen de Copacabana"
+  }
+},
+{
+  "type": "way",
+  "id": 910278552,
+  "bounds": {
+    "minlat": -30.8153632,
+    "minlon": -66.6107283,
+    "maxlat": -30.8141269,
+    "maxlon": -66.6079326
+  },
+  "geometry": [
+    { "lat": -30.8143836, "lon": -66.6107283 },
+    { "lat": -30.8141269, "lon": -66.6100992 },
+    { "lat": -30.8143235, "lon": -66.6079326 },
+    { "lat": -30.8153632, "lon": -66.6095904 },
+    { "lat": -30.8143836, "lon": -66.6107283 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio El Portal"
+  }
+},
+{
+  "type": "way",
+  "id": 910278553,
+  "bounds": {
+    "minlat": -30.8172641,
+    "minlon": -66.6107830,
+    "maxlat": -30.8162400,
+    "maxlon": -66.6093691
+  },
+  "geometry": [
+    { "lat": -30.8169189, "lon": -66.6107830 },
+    { "lat": -30.8172641, "lon": -66.6105074 },
+    { "lat": -30.8167055, "lon": -66.6093691 },
+    { "lat": -30.8162400, "lon": -66.6097079 },
+    { "lat": -30.8169189, "lon": -66.6107830 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio 16 Viviendas"
+  }
+},
+{
+  "type": "way",
+  "id": 1055132015,
+  "bounds": {
+    "minlat": -30.8352681,
+    "minlon": -66.6975528,
+    "maxlat": -30.8329788,
+    "maxlon": -66.6960387
+  },
+  "geometry": [
+    { "lat": -30.8338266, "lon": -66.6975528 },
+    { "lat": -30.8352681, "lon": -66.6971063 },
+    { "lat": -30.8350814, "lon": -66.6960387 },
+    { "lat": -30.8343400, "lon": -66.6962709 },
+    { "lat": -30.8335794, "lon": -66.6964934 },
+    { "lat": -30.8334328, "lon": -66.6965368 },
+    { "lat": -30.8329788, "lon": -66.6966714 },
+    { "lat": -30.8338266, "lon": -66.6975528 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Virgen de Itatí"
+  }
+},
+{
+  "type": "way",
+  "id": 1155674264,
+  "bounds": {
+    "minlat": -30.8457141,
+    "minlon": -66.7106128,
+    "maxlat": -30.8403523,
+    "maxlon": -66.7057816
+  },
+  "geometry": [
+    { "lat": -30.8414041, "lon": -66.7057816 },
+    { "lat": -30.8403523, "lon": -66.7102236 },
+    { "lat": -30.8427973, "lon": -66.7104149 },
+    { "lat": -30.8457141, "lon": -66.7106128 },
+    { "lat": -30.8442106, "lon": -66.7066428 },
+    { "lat": -30.8414041, "lon": -66.7057816 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Difunta Correa"
+  }
+},
+{
+  "type": "way",
+  "id": 1484676885,
+  "bounds": {
+    "minlat": -30.8381790,
+    "minlon": -66.6942658,
+    "maxlat": -30.8343006,
+    "maxlon": -66.6901901
+  },
+  "geometry": [
+    { "lat": -30.8347434, "lon": -66.6942658 },
+    { "lat": -30.8381128, "lon": -66.6933591 },
+    { "lat": -30.8381790, "lon": -66.6924407 },
+    { "lat": -30.8377992, "lon": -66.6901901 },
+    { "lat": -30.8343006, "lon": -66.6919634 },
+    { "lat": -30.8345337, "lon": -66.6930286 },
+    { "lat": -30.8347434, "lon": -66.6942658 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Sol Del Este"
+  }
+},
+{
+  "type": "way",
+  "id": 1484676899,
+  "bounds": {
+    "minlat": -30.8350334,
+    "minlon": -66.6966401,
+    "maxlat": -30.8304778,
+    "maxlon": -66.6915384
+  },
+  "geometry": [
+    { "lat": -30.8341557, "lon": -66.6916937 },
+    { "lat": -30.8350334, "lon": -66.6960128 },
+    { "lat": -30.8329503, "lon": -66.6966401 },
+    { "lat": -30.8304778, "lon": -66.6943045 },
+    { "lat": -30.8329612, "lon": -66.6925202 },
+    { "lat": -30.8339107, "lon": -66.6917227 },
+    { "lat": -30.8341314, "lon": -66.6915384 },
+    { "lat": -30.8341557, "lon": -66.6916937 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio El Triángulo"
+  }
+},
+{
+  "type": "way",
+  "id": 1484676900,
+  "bounds": {
+    "minlat": -30.8381128,
+    "minlon": -66.6976848,
+    "maxlat": -30.8347434,
+    "maxlon": -66.6933591
+  },
+  "geometry": [
+    { "lat": -30.8354668, "lon": -66.6976848 },
+    { "lat": -30.8376338, "lon": -66.6970929 },
+    { "lat": -30.8381128, "lon": -66.6933591 },
+    { "lat": -30.8347434, "lon": -66.6942658 },
+    { "lat": -30.8350814, "lon": -66.6960387 },
+    { "lat": -30.8354668, "lon": -66.6976848 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Jardín"
+  }
+},
+{
+  "type": "way",
+  "id": 1484676901,
+  "bounds": {
+    "minlat": -30.8485336,
+    "minlon": -66.7218934,
+    "maxlat": -30.8400143,
+    "maxlon": -66.7104623
+  },
+  "geometry": [
+    { "lat": -30.8403201, "lon": -66.7104623 },
+    { "lat": -30.8400143, "lon": -66.7140628 },
+    { "lat": -30.8410792, "lon": -66.7202496 },
+    { "lat": -30.8485336, "lon": -66.7218934 },
+    { "lat": -30.8482386, "lon": -66.7127925 },
+    { "lat": -30.8458178, "lon": -66.7110420 },
+    { "lat": -30.8403201, "lon": -66.7104623 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Las Flores"
+  }
+},
+{
+  "type": "way",
+  "id": 1484676902,
+  "bounds": {
+    "minlat": -30.8411917,
+    "minlon": -66.7047293,
+    "maxlat": -30.8387507,
+    "maxlon": -66.7014118
+  },
+  "geometry": [
+    { "lat": -30.8403192, "lon": -66.7047293 },
+    { "lat": -30.8410634, "lon": -66.7032872 },
+    { "lat": -30.8411917, "lon": -66.7018302 },
+    { "lat": -30.8404731, "lon": -66.7014118 },
+    { "lat": -30.8398765, "lon": -66.7029510 },
+    { "lat": -30.8394210, "lon": -66.7023612 },
+    { "lat": -30.8389179, "lon": -66.7025218 },
+    { "lat": -30.8390252, "lon": -66.7028377 },
+    { "lat": -30.8387507, "lon": -66.7030732 },
+    { "lat": -30.8389556, "lon": -66.7034659 },
+    { "lat": -30.8394963, "lon": -66.7040516 },
+    { "lat": -30.8403192, "lon": -66.7047293 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "San Nicolás"
+  }
+},
+{
+  "type": "way",
+  "id": 1485870486,
+  "bounds": {
+    "minlat": -30.8394382,
+    "minlon": -66.7163968,
+    "maxlat": -30.8373877,
+    "maxlon": -66.7093454
+  },
+  "geometry": [
+    { "lat": -30.8392434, "lon": -66.7095489 },
+    { "lat": -30.8381718, "lon": -66.7094154 },
+    { "lat": -30.8377424, "lon": -66.7093454 },
+    { "lat": -30.8373877, "lon": -66.7096623 },
+    { "lat": -30.8387629, "lon": -66.7163968 },
+    { "lat": -30.8393907, "lon": -66.7163511 },
+    { "lat": -30.8392362, "lon": -66.7137802 },
+    { "lat": -30.8392638, "lon": -66.7124069 },
+    { "lat": -30.8394382, "lon": -66.7115539 },
+    { "lat": -30.8392386, "lon": -66.7111842 },
+    { "lat": -30.8392804, "lon": -66.7103559 },
+    { "lat": -30.8392434, "lon": -66.7095489 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio El Alto"
+  }
+},
+{
+  "type": "way",
+  "id": 1485870487,
+  "bounds": {
+    "minlat": -30.8378923,
+    "minlon": -66.7066809,
+    "maxlat": -30.8361758,
+    "maxlon": -66.7044236
+  },
+  "geometry": [
+    { "lat": -30.8361758, "lon": -66.7062810 },
+    { "lat": -30.8373234, "lon": -66.7066809 },
+    { "lat": -30.8378923, "lon": -66.7047818 },
+    { "lat": -30.8368927, "lon": -66.7044236 },
+    { "lat": -30.8361758, "lon": -66.7062810 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1485870488,
+  "bounds": {
+    "minlat": -30.8373234,
+    "minlon": -66.7111777,
+    "maxlat": -30.8343056,
+    "maxlon": -66.7062810
+  },
+  "geometry": [
+    { "lat": -30.8361758, "lon": -66.7062810 },
+    { "lat": -30.8373234, "lon": -66.7066809 },
+    { "lat": -30.8365086, "lon": -66.7089587 },
+    { "lat": -30.8372875, "lon": -66.7093887 },
+    { "lat": -30.8372375, "lon": -66.7111777 },
+    { "lat": -30.8343056, "lon": -66.7111093 },
+    { "lat": -30.8361758, "lon": -66.7062810 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Chacho Peñaloza"
+  }
+},
+{
+  "type": "way",
+  "id": 1485870489,
+  "bounds": {
+    "minlat": -30.8401816,
+    "minlon": -66.7115003,
+    "maxlat": -30.8365086,
+    "maxlon": -66.7041735
+  },
+  "geometry": [
+    { "lat": -30.8365086, "lon": -66.7089587 },
+    { "lat": -30.8373234, "lon": -66.7066809 },
+    { "lat": -30.8378923, "lon": -66.7047818 },
+    { "lat": -30.8385868, "lon": -66.7041735 },
+    { "lat": -30.8392231, "lon": -66.7043856 },
+    { "lat": -30.8399032, "lon": -66.7053420 },
+    { "lat": -30.8401816, "lon": -66.7063332 },
+    { "lat": -30.8395834, "lon": -66.7115003 },
+    { "lat": -30.8394364, "lon": -66.7114363 },
+    { "lat": -30.8393493, "lon": -66.7108197 },
+    { "lat": -30.8393753, "lon": -66.7102374 },
+    { "lat": -30.8393718, "lon": -66.7097611 },
+    { "lat": -30.8393329, "lon": -66.7095880 },
+    { "lat": -30.8392513, "lon": -66.7094729 },
+    { "lat": -30.8382222, "lon": -66.7092595 },
+    { "lat": -30.8365086, "lon": -66.7089587 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Islas Malvinas"
+  }
+},
+{
+  "type": "way",
+  "id": 1485870490,
+  "bounds": {
+    "minlat": -30.8389937,
+    "minlon": -66.7051177,
+    "maxlat": -30.8351845,
+    "maxlon": -66.6970929
+  },
+  "geometry": [
+    { "lat": -30.8385868, "lon": -66.7041735 },
+    { "lat": -30.8388900, "lon": -66.7035381 },
+    { "lat": -30.8387022, "lon": -66.7030774 },
+    { "lat": -30.8389937, "lon": -66.7028398 },
+    { "lat": -30.8373781, "lon": -66.6992281 },
+    { "lat": -30.8376338, "lon": -66.6970929 },
+    { "lat": -30.8354350, "lon": -66.6977547 },
+    { "lat": -30.8356947, "lon": -66.6991093 },
+    { "lat": -30.8357622, "lon": -66.6993324 },
+    { "lat": -30.8358518, "lon": -66.6995361 },
+    { "lat": -30.8351845, "lon": -66.7007886 },
+    { "lat": -30.8356074, "lon": -66.7022993 },
+    { "lat": -30.8361268, "lon": -66.7030083 },
+    { "lat": -30.8355750, "lon": -66.7045926 },
+    { "lat": -30.8366022, "lon": -66.7051177 },
+    { "lat": -30.8368916, "lon": -66.7044008 },
+    { "lat": -30.8378923, "lon": -66.7047818 },
+    { "lat": -30.8385868, "lon": -66.7041735 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Centro"
+  }
+},
+{
+  "type": "way",
+  "id": 1485870491,
+  "bounds": {
+    "minlat": -30.8478378,
+    "minlon": -66.6924407,
+    "maxlat": -30.8376005,
+    "maxlon": -66.6828939
+  },
+  "geometry": [
+    { "lat": -30.8381790, "lon": -66.6924407 },
+    { "lat": -30.8468441, "lon": -66.6844115 },
+    { "lat": -30.8478378, "lon": -66.6833122 },
+    { "lat": -30.8467566, "lon": -66.6828939 },
+    { "lat": -30.8426205, "lon": -66.6852063 },
+    { "lat": -30.8395917, "lon": -66.6872422 },
+    { "lat": -30.8376005, "lon": -66.6890052 },
+    { "lat": -30.8381790, "lon": -66.6924407 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio San Expedito"
+  }
+},
+{
+  "type": "way",
+  "id": 1485870492,
+  "bounds": {
+    "minlat": -30.8443665,
+    "minlon": -66.7059777,
+    "maxlat": -30.8410953,
+    "maxlon": -66.7013515
+  },
+  "geometry": [
+    { "lat": -30.8414949, "lon": -66.7055944 },
+    { "lat": -30.8423768, "lon": -66.7059777 },
+    { "lat": -30.8437254, "lon": -66.7059520 },
+    { "lat": -30.8443665, "lon": -66.7057803 },
+    { "lat": -30.8437401, "lon": -66.7015317 },
+    { "lat": -30.8423842, "lon": -66.7013515 },
+    { "lat": -30.8413411, "lon": -66.7015909 },
+    { "lat": -30.8413667, "lon": -66.7034738 },
+    { "lat": -30.8410953, "lon": -66.7053613 },
+    { "lat": -30.8414949, "lon": -66.7055944 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Chacho Romero"
+  }
+},
+{
+  "type": "relation",
+  "id": 11909161,
+  "bounds": {
+    "minlat": -30.8116872,
+    "minlon": -66.6211392,
+    "maxlat": -30.8008015,
+    "maxlon": -66.5824120
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Malanzán",
+    "type": "boundary",
+    "wikidata": "Q2287520",
+    "wikipedia": "es:Malanzán"
+  }
+}
+
+  ]
+}

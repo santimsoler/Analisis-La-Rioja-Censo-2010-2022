@@ -1,0 +1,284 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:33:57Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198446427,
+  "lat": -28.8346411,
+  "lon": -67.6374277,
+  "tags": {
+    "name": "Los corrales",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447205,
+  "lat": -28.6000000,
+  "lon": -67.8500000,
+  "tags": {
+    "name": "Durazno",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447334,
+  "lat": -28.6793469,
+  "lon": -67.6590229,
+  "tags": {
+    "name": "El Abra",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448779,
+  "lat": -28.3959742,
+  "lon": -67.7018993,
+  "tags": {
+    "name": "El Potrerillo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198452019,
+  "lat": -29.0009384,
+  "lon": -67.4992275,
+  "tags": {
+    "name": "Guandacol",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198453898,
+  "lat": -28.9536814,
+  "lon": -67.5156314,
+  "tags": {
+    "name": "Jumeal",
+    "place": "neighbourhood",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198455161,
+  "lat": -28.9500000,
+  "lon": -67.7000000,
+  "tags": {
+    "name": "La Encrucijada",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198456886,
+  "lat": -28.8643683,
+  "lon": -67.5649792,
+  "tags": {
+    "name": "La Mesada",
+    "place": "neighbourhood",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6463861",
+    "wikipedia": "en:La Mesada, Catamarca"
+  }
+},
+{
+  "type": "node",
+  "id": 3702578642,
+  "lat": -28.9035882,
+  "lon": -67.5379248,
+  "tags": {
+    "name": "Barrio Gali",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3708719484,
+  "lat": -28.9976659,
+  "lon": -67.7333795,
+  "tags": {
+    "name": "Cueva de Pérez",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772194,
+  "lat": -28.9256903,
+  "lon": -67.6746357,
+  "tags": {
+    "ele": "2827",
+    "name": "Las Cuevas",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772195,
+  "lat": -28.9435963,
+  "lon": -67.5671065,
+  "tags": {
+    "name": "El Totoral",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772196,
+  "lat": -28.7123515,
+  "lon": -67.3674305,
+  "tags": {
+    "ele": "1250",
+    "name": "Olcavil",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772197,
+  "lat": -28.6728236,
+  "lon": -67.3315301,
+  "tags": {
+    "ele": "1250",
+    "name": "Uyuvil",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772198,
+  "lat": -28.7172018,
+  "lon": -67.7006726,
+  "tags": {
+    "ele": "2200",
+    "name": "Corral Colorado",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772199,
+  "lat": -28.3989744,
+  "lon": -67.6114007,
+  "tags": {
+    "ele": "1400",
+    "name": "Los Cazadores",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6146042073,
+  "lat": -28.8442194,
+  "lon": -67.7831628,
+  "tags": {
+    "name": "Tres Piedras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6146043410,
+  "lat": -28.8187884,
+  "lon": -67.7206566,
+  "tags": {
+    "name": "El Agencal",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6146043411,
+  "lat": -28.8450394,
+  "lon": -67.7709748,
+  "tags": {
+    "name": "La Junta",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6146043412,
+  "lat": -28.8219092,
+  "lon": -67.7592697,
+  "tags": {
+    "name": "Corral Colorado",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6146108895,
+  "lat": -28.8874781,
+  "lon": -67.6947568,
+  "tags": {
+    "name": "Los Berros",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6146552181,
+  "lat": -28.9188136,
+  "lon": -67.6773794,
+  "tags": {
+    "name": "Unión de Aguas",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 7557076352,
+  "lat": -28.4127525,
+  "lon": -67.7079517,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 14205420059,
+  "lat": -28.6907425,
+  "lon": -67.2212105,
+  "tags": {
+    "name": "Huaico",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "relation",
+  "id": 9377618,
+  "bounds": {
+    "minlat": -28.3074412,
+    "minlon": -67.2655535,
+    "maxlat": -28.2931581,
+    "maxlon": -67.2388387
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Salado",
+    "type": "boundary",
+    "wikidata": "Q5352066",
+    "wikipedia": "es:El Salado (Catamarca)"
+  }
+}
+
+  ]
+}

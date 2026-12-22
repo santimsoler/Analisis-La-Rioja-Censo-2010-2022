@@ -1,0 +1,1502 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T01:53:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198402798,
+  "lat": -31.3906882,
+  "lon": -66.9765712,
+  "tags": {
+    "name": "Mascasín",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198406701,
+  "lat": -31.2050837,
+  "lon": -66.7512949,
+  "tags": {
+    "name": "Ñoqueve",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428312,
+  "lat": -31.6137616,
+  "lon": -66.4253788,
+  "tags": {
+    "name": "El Tala",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198430349,
+  "lat": -31.7102691,
+  "lon": -66.4048599,
+  "tags": {
+    "name": "Totoral",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198443672,
+  "lat": -31.2600635,
+  "lon": -66.5851924,
+  "tags": {
+    "alt_name": "Villa Chepes;Chepes Norte",
+    "name": "Chepes Viejo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 198447359,
+  "lat": -31.4886807,
+  "lon": -66.2636939,
+  "tags": {
+    "name": "El Abra",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198449042,
+  "lat": -31.2601867,
+  "lon": -66.7175152,
+  "tags": {
+    "name": "El Rodeo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454198,
+  "lat": -31.1028011,
+  "lon": -66.3389025,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454749,
+  "lat": -31.2309163,
+  "lon": -66.5575359,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198456288,
+  "lat": -31.4845749,
+  "lon": -66.3940833,
+  "tags": {
+    "name": "La Jarilla",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198459158,
+  "lat": -31.7500000,
+  "lon": -66.7500000,
+  "tags": {
+    "name": "Las Toscas",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760641,
+  "lat": -31.3418989,
+  "lon": -66.5806569,
+  "tags": {
+    "name": "Aero Club",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760642,
+  "lat": -31.3429069,
+  "lon": -66.5904523,
+  "tags": {
+    "name": "Comercio",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760644,
+  "lat": -31.3417065,
+  "lon": -66.5854849,
+  "tags": {
+    "name": "Facundo Quiroga",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760645,
+  "lat": -31.3438656,
+  "lon": -66.5969755,
+  "tags": {
+    "name": "Jardín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760646,
+  "lat": -31.3456100,
+  "lon": -66.5834249,
+  "tags": {
+    "name": "Kolping",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760647,
+  "lat": -31.3451484,
+  "lon": -66.5926732,
+  "tags": {
+    "name": "La Bascula",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760648,
+  "lat": -31.3480347,
+  "lon": -66.5898515,
+  "tags": {
+    "name": "Las Toscas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760649,
+  "lat": -31.3451851,
+  "lon": -66.5862681,
+  "tags": {
+    "name": "Virgen de la Merced",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4717532529,
+  "lat": -31.8095999,
+  "lon": -66.5307457,
+  "tags": {
+    "name": "La Represita",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647973,
+  "lat": -31.1434890,
+  "lon": -66.4412449,
+  "tags": {
+    "name": "El Potrerillo de Los Flores",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647974,
+  "lat": -31.5472255,
+  "lon": -66.5790125,
+  "tags": {
+    "ele": "494.289",
+    "name": "La Puerta",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647975,
+  "lat": -31.6424858,
+  "lon": -66.8027992,
+  "tags": {
+    "ele": "418.586",
+    "name": "Abra Linda",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647976,
+  "lat": -31.4054638,
+  "lon": -66.5313575,
+  "tags": {
+    "name": "San Carlos",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647977,
+  "lat": -31.4937432,
+  "lon": -66.5140458,
+  "tags": {
+    "name": "Don Felipe",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647978,
+  "lat": -31.3385972,
+  "lon": -66.5250497,
+  "tags": {
+    "name": "Los Oros",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647980,
+  "lat": -31.3164268,
+  "lon": -66.4718128,
+  "tags": {
+    "alt_name": "Santa Cruz Chepes",
+    "name": "Santa Cruz",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647981,
+  "lat": -31.2750117,
+  "lon": -66.5017245,
+  "tags": {
+    "name": "Villa Maria",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647982,
+  "lat": -31.3011650,
+  "lon": -66.6533842,
+  "tags": {
+    "name": "Pampa Chica",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647983,
+  "lat": -31.3559493,
+  "lon": -66.8098953,
+  "tags": {
+    "ele": "535.164",
+    "name": "Real Del Caclillo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647984,
+  "lat": -31.2495092,
+  "lon": -66.9142544,
+  "tags": {
+    "name": "El Quebrachito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647985,
+  "lat": -31.1551230,
+  "lon": -66.8713099,
+  "tags": {
+    "name": "Esquina",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647986,
+  "lat": -31.1951596,
+  "lon": -66.8981058,
+  "tags": {
+    "name": "La Chupina",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647987,
+  "lat": -31.2044566,
+  "lon": -66.9839756,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647988,
+  "lat": -31.1348325,
+  "lon": -66.8098479,
+  "tags": {
+    "name": "Bayo Muerto",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647989,
+  "lat": -31.2480865,
+  "lon": -67.0306711,
+  "tags": {
+    "name": "El Gitano",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647990,
+  "lat": -31.1525688,
+  "lon": -67.0560603,
+  "tags": {
+    "name": "La Morena",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647991,
+  "lat": -31.2071047,
+  "lon": -67.0496897,
+  "tags": {
+    "name": "Barreal de Mascasin",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647995,
+  "lat": -31.0866653,
+  "lon": -66.6287319,
+  "tags": {
+    "ele": "1330",
+    "name": "Pampa de Espeche",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6173833539,
+  "lat": -31.3339729,
+  "lon": -66.6011167,
+  "tags": {
+    "name": "Barrio El Alto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225885,
+  "lat": -31.4886622,
+  "lon": -66.2642600,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225886,
+  "lat": -31.4890553,
+  "lon": -66.2640141,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225887,
+  "lat": -31.4891514,
+  "lon": -66.2633585,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225888,
+  "lat": -31.4892912,
+  "lon": -66.2631023,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225889,
+  "lat": -31.4901997,
+  "lon": -66.2639116,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225890,
+  "lat": -31.4907413,
+  "lon": -66.2643726,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225891,
+  "lat": -31.4918770,
+  "lon": -66.2653766,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225892,
+  "lat": -31.4880857,
+  "lon": -66.2626209,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225893,
+  "lat": -31.4878323,
+  "lon": -66.2643419,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225894,
+  "lat": -31.4868626,
+  "lon": -66.2638707,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225895,
+  "lat": -31.4870286,
+  "lon": -66.2625799,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225896,
+  "lat": -31.4861725,
+  "lon": -66.2646083,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225897,
+  "lat": -31.4857794,
+  "lon": -66.2647927,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225898,
+  "lat": -31.4911519,
+  "lon": -66.2642292,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225899,
+  "lat": -31.4866268,
+  "lon": -66.2636043,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452225946,
+  "lat": -31.4700179,
+  "lon": -66.2679592,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452226004,
+  "lat": -31.4495606,
+  "lon": -66.2808819,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452226005,
+  "lat": -31.4498051,
+  "lon": -66.2788888,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452226006,
+  "lat": -31.4509831,
+  "lon": -66.2817547,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6452226040,
+  "lat": -31.4392973,
+  "lon": -66.2723839,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509468333,
+  "lat": -31.1100102,
+  "lon": -66.5561534,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509468334,
+  "lat": -31.1115164,
+  "lon": -66.5543007,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487297,
+  "lat": -31.1210298,
+  "lon": -66.5334513,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487447,
+  "lat": -31.1273646,
+  "lon": -66.5511803,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487448,
+  "lat": -31.1266666,
+  "lon": -66.5508585,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487449,
+  "lat": -31.1349045,
+  "lon": -66.5543453,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487450,
+  "lat": -31.1339861,
+  "lon": -66.5541522,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487470,
+  "lat": -31.1456765,
+  "lon": -66.5602780,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487471,
+  "lat": -31.1452339,
+  "lon": -66.5586985,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487544,
+  "lat": -31.1492012,
+  "lon": -66.5582429,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487545,
+  "lat": -31.1495860,
+  "lon": -66.5580615,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487567,
+  "lat": -31.1572733,
+  "lon": -66.5671822,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487568,
+  "lat": -31.1622152,
+  "lon": -66.5699374,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487569,
+  "lat": -31.1618792,
+  "lon": -66.5699032,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487774,
+  "lat": -31.2214897,
+  "lon": -66.5691289,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487834,
+  "lat": -31.2090570,
+  "lon": -66.5716206,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487904,
+  "lat": -31.1501513,
+  "lon": -66.5695577,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509487993,
+  "lat": -31.2483198,
+  "lon": -66.5565428,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509488073,
+  "lat": -31.2703887,
+  "lon": -66.5431305,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509488192,
+  "lat": -31.2604485,
+  "lon": -66.5823748,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509488193,
+  "lat": -31.2618428,
+  "lon": -66.5869798,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509488194,
+  "lat": -31.2658115,
+  "lon": -66.5900599,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509488272,
+  "lat": -31.2890399,
+  "lon": -66.5885678,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509488273,
+  "lat": -31.2903693,
+  "lon": -66.5834794,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509488553,
+  "lat": -31.2436707,
+  "lon": -66.6486430,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509488565,
+  "lat": -31.2428691,
+  "lon": -66.6600540,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6509488668,
+  "lat": -31.2746856,
+  "lon": -66.6817776,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775371,
+  "lat": -31.7950667,
+  "lon": -66.5214608,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775372,
+  "lat": -31.7956463,
+  "lon": -66.5201729,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775373,
+  "lat": -31.7961453,
+  "lon": -66.5197846,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775374,
+  "lat": -31.7961534,
+  "lon": -66.5217734,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775375,
+  "lat": -31.7974654,
+  "lon": -66.5228814,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775376,
+  "lat": -31.7974010,
+  "lon": -66.5225499,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775434,
+  "lat": -31.7531130,
+  "lon": -66.5123717,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775435,
+  "lat": -31.7530228,
+  "lon": -66.5127323,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775465,
+  "lat": -31.7219102,
+  "lon": -66.4789748,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775466,
+  "lat": -31.7175479,
+  "lon": -66.4831162,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775467,
+  "lat": -31.7172558,
+  "lon": -66.4812493,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775487,
+  "lat": -31.6985628,
+  "lon": -66.4848757,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775488,
+  "lat": -31.6994574,
+  "lon": -66.4815927,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775501,
+  "lat": -31.6781131,
+  "lon": -66.4878154,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775502,
+  "lat": -31.6785878,
+  "lon": -66.4888024,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775548,
+  "lat": -31.7062960,
+  "lon": -66.4349673,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775549,
+  "lat": -31.7064295,
+  "lon": -66.4348496,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775569,
+  "lat": -31.7017244,
+  "lon": -66.4550506,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775651,
+  "lat": -31.6925234,
+  "lon": -66.3808277,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6581775652,
+  "lat": -31.6925790,
+  "lon": -66.3800525,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6956771389,
+  "lat": -31.7874772,
+  "lon": -66.9131541,
+  "tags": {
+    "name": "Estancia Puerto Alegre",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6961313386,
+  "lat": -31.7056588,
+  "lon": -66.9092676,
+  "tags": {
+    "name": "Puesto",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6961313588,
+  "lat": -31.7492992,
+  "lon": -66.8001795,
+  "tags": {
+    "name": "Estancia San Antonio",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6961313883,
+  "lat": -31.8208580,
+  "lon": -66.9132721,
+  "tags": {
+    "name": "Puesto",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6961317921,
+  "lat": -31.7800763,
+  "lon": -67.0742208,
+  "tags": {
+    "name": "Puesto",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9054786369,
+  "lat": -31.7878362,
+  "lon": -66.3245076,
+  "tags": {
+    "fixme": "Revisar si el conjunto de casas tiene nombre oficial",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9773869524,
+  "lat": -31.3367166,
+  "lon": -66.5938546,
+  "tags": {
+    "name": "Barrio Hospital",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9773869526,
+  "lat": -31.3394771,
+  "lon": -66.5864294,
+  "tags": {
+    "name": "Barrio El Triangulo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9773869527,
+  "lat": -31.3488069,
+  "lon": -66.5975409,
+  "tags": {
+    "name": "Barrio 3 de Junio",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9773869528,
+  "lat": -31.3520312,
+  "lon": -66.5893471,
+  "tags": {
+    "name": "Barrio Nueva Esperanza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13897856389,
+  "lat": -31.1041085,
+  "lon": -66.4321226,
+  "tags": {
+    "name": "El Cerco",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918120016,
+  "lat": -31.2103355,
+  "lon": -66.4638428,
+  "tags": {
+    "alt_name": "El Totoral",
+    "name": "El Totoral de las Sierras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918194162,
+  "lat": -31.2168540,
+  "lon": -66.3887328,
+  "tags": {
+    "name": "Chelcos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 14338853132,
+  "lat": -31.1394002,
+  "lon": -66.6189364,
+  "tags": {
+    "name": "Agua de Aguirre",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 14436826058,
+  "lat": -31.6238412,
+  "lon": -66.4626396,
+  "tags": {
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14436915731,
+  "lat": -31.5700621,
+  "lon": -66.4827883,
+  "tags": {
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14436915732,
+  "lat": -31.5779276,
+  "lon": -66.5095460,
+  "tags": {
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14436915733,
+  "lat": -31.5888541,
+  "lon": -66.5343404,
+  "tags": {
+    "name": "La Paz",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "way",
+  "id": 418974566,
+  "bounds": {
+    "minlat": -31.3425028,
+    "minlon": -66.5790879,
+    "maxlat": -31.3395302,
+    "maxlon": -66.5766788
+  },
+  "geometry": [
+    { "lat": -31.3395302, "lon": -66.5771081 },
+    { "lat": -31.3423436, "lon": -66.5766788 },
+    { "lat": -31.3425028, "lon": -66.5790879 }
+  ],
+  "tags": {
+    "name": "Aero Club",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 418974596,
+  "bounds": {
+    "minlat": -31.3407215,
+    "minlon": -66.5837130,
+    "maxlat": -31.3402743,
+    "maxlon": -66.5836231
+  },
+  "geometry": [
+    { "lat": -31.3402743, "lon": -66.5837130 },
+    { "lat": -31.3407215, "lon": -66.5836231 }
+  ],
+  "tags": {
+    "name": "Facundo Quiroga",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 698322998,
+  "bounds": {
+    "minlat": -31.3352112,
+    "minlon": -66.6026899,
+    "maxlat": -31.3345584,
+    "maxlon": -66.6013834
+  },
+  "geometry": [
+    { "lat": -31.3347809, "lon": -66.6026899 },
+    { "lat": -31.3345584, "lon": -66.6014931 },
+    { "lat": -31.3349887, "lon": -66.6013834 },
+    { "lat": -31.3352112, "lon": -66.6025802 },
+    { "lat": -31.3347809, "lon": -66.6026899 }
+  ],
+  "tags": {
+    "name": "Manzana D",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 698322999,
+  "bounds": {
+    "minlat": -31.3342256,
+    "minlon": -66.6013774,
+    "maxlat": -31.3335600,
+    "maxlon": -66.6000378
+  },
+  "geometry": [
+    { "lat": -31.3338267, "lon": -66.6013774 },
+    { "lat": -31.3335600, "lon": -66.6001573 },
+    { "lat": -31.3339588, "lon": -66.6000378 },
+    { "lat": -31.3342256, "lon": -66.6012579 },
+    { "lat": -31.3338267, "lon": -66.6013774 }
+  ],
+  "tags": {
+    "name": "Manzana G",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 698323000,
+  "bounds": {
+    "minlat": -31.3345855,
+    "minlon": -66.6028819,
+    "maxlat": -31.3338988,
+    "maxlon": -66.6015348
+  },
+  "geometry": [
+    { "lat": -31.3341305, "lon": -66.6028819 },
+    { "lat": -31.3338988, "lon": -66.6016523 },
+    { "lat": -31.3343538, "lon": -66.6015348 },
+    { "lat": -31.3345855, "lon": -66.6027643 },
+    { "lat": -31.3341305, "lon": -66.6028819 }
+  ],
+  "tags": {
+    "name": "Manzana F",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 698323001,
+  "bounds": {
+    "minlat": -31.3336369,
+    "minlon": -66.6016214,
+    "maxlat": -31.3328886,
+    "maxlon": -66.6001854
+  },
+  "geometry": [
+    { "lat": -31.3331518, "lon": -66.6016214 },
+    { "lat": -31.3328886, "lon": -66.6003199 },
+    { "lat": -31.3333737, "lon": -66.6001854 },
+    { "lat": -31.3336369, "lon": -66.6014870 },
+    { "lat": -31.3331518, "lon": -66.6016214 }
+  ],
+  "tags": {
+    "name": "Manzana I",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 698323002,
+  "bounds": {
+    "minlat": -31.3339348,
+    "minlon": -66.6030992,
+    "maxlat": -31.3331794,
+    "maxlon": -66.6016930
+  },
+  "geometry": [
+    { "lat": -31.3334350, "lon": -66.6030992 },
+    { "lat": -31.3331794, "lon": -66.6018310 },
+    { "lat": -31.3336793, "lon": -66.6016930 },
+    { "lat": -31.3339348, "lon": -66.6029612 },
+    { "lat": -31.3334350, "lon": -66.6030992 }
+  ],
+  "tags": {
+    "name": "Manzana H",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "relation",
+  "id": 2873245,
+  "bounds": {
+    "minlat": -31.3614043,
+    "minlon": -66.6104762,
+    "maxlat": -31.3199858,
+    "maxlon": -66.5739062
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Chepes",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 6228774,
+  "bounds": {
+    "minlat": -31.3429998,
+    "minlon": -66.5837130,
+    "maxlat": -31.3395302,
+    "maxlon": -66.5766788
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Aero Club",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 6228775,
+  "bounds": {
+    "minlat": -31.3470117,
+    "minlon": -66.5939137,
+    "maxlat": -31.3408455,
+    "maxlon": -66.5878400
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Comercio",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 6228776,
+  "bounds": {
+    "minlat": -31.3434242,
+    "minlon": -66.5886749,
+    "maxlat": -31.3402743,
+    "maxlon": -66.5832636
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Facundo Quiroga",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 6228777,
+  "bounds": {
+    "minlat": -31.3458857,
+    "minlon": -66.6010424,
+    "maxlat": -31.3414692,
+    "maxlon": -66.5933624
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Jardín",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 6228778,
+  "bounds": {
+    "minlat": -31.3503878,
+    "minlon": -66.5857582,
+    "maxlat": -31.3428517,
+    "maxlon": -66.5805910
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Kolping",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 6228779,
+  "bounds": {
+    "minlat": -31.3471843,
+    "minlon": -66.5936887,
+    "maxlat": -31.3428506,
+    "maxlon": -66.5916234
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "La Bascula",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 6228780,
+  "bounds": {
+    "minlat": -31.3507145,
+    "minlon": -66.5930407,
+    "maxlat": -31.3465717,
+    "maxlon": -66.5872846
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Las Toscas",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 6228781,
+  "bounds": {
+    "minlat": -31.3504839,
+    "minlon": -66.5883519,
+    "maxlat": -31.3430571,
+    "maxlon": -66.5847025
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Virgen de la Merced",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+}
+
+  ]
+}
