@@ -1,0 +1,278 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T11:27:59Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198403764,
+  "tags": {
+    "name": "Milagro",
+    "place": "village",
+    "population": "3494",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q939930",
+    "wikimedia_commons": "Category:Milagro, La Rioja",
+    "wikipedia": "es:Milagro (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198404513,
+  "tags": {
+    "name": "Mollaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198405488,
+  "tags": {
+    "name": "Nácate",
+    "place": "village",
+    "population": "359",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7071364",
+    "wikipedia": "es:Nácate"
+  }
+},
+{
+  "type": "node",
+  "id": 198407588,
+  "tags": {
+    "name": "Olpas",
+    "place": "village",
+    "population": "178",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7088537",
+    "wikipedia": "es:Olpas"
+  }
+},
+{
+  "type": "node",
+  "id": 198438882,
+  "tags": {
+    "name": "Ambil",
+    "place": "village",
+    "population": "214",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4741487",
+    "wikipedia": "es:Ambil"
+  }
+},
+{
+  "type": "node",
+  "id": 198439290,
+  "tags": {
+    "name": "Anzulón",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446891,
+  "tags": {
+    "name": "Desiderio Tello",
+    "place": "village",
+    "population": "733",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5264227",
+    "wikipedia": "es:Desiderio Tello"
+  }
+},
+{
+  "type": "node",
+  "id": 198447712,
+  "tags": {
+    "name": "El Chacho",
+    "place": "village",
+    "population": "154",
+    "postal_code": "X5272",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q10271123",
+    "wikipedia": "es:El Chacho"
+  }
+},
+{
+  "type": "node",
+  "id": 198454185,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 4892315456,
+  "tags": {
+    "name": "Villa Santa Rita de Catuna",
+    "place": "village",
+    "population": "1695",
+    "wikidata": "Q2287638",
+    "wikipedia": "es:Villa Santa Rita de Catuna"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647973,
+  "tags": {
+    "name": "El Potrerillo de Los Flores",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647980,
+  "tags": {
+    "alt_name": "Santa Cruz Chepes",
+    "name": "Santa Cruz",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651507,
+  "tags": {
+    "name": "El Consuelo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651508,
+  "tags": {
+    "ele": "673",
+    "name": "Los Mistoles",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5539190499,
+  "tags": {
+    "name": "Solca",
+    "place": "hamlet",
+    "wikidata": "Q23675919",
+    "wikipedia": "es:Solca (Argentina)"
+  }
+},
+{
+  "type": "node",
+  "id": 5770486290,
+  "tags": {
+    "name": "Colonia Ortiz de Ocampo",
+    "place": "hamlet",
+    "population": "152",
+    "wikidata": "Q596399",
+    "wikipedia": "es:Colonia Ortiz de Ocampo"
+  }
+},
+{
+  "type": "node",
+  "id": 9063273517,
+  "tags": {
+    "fixme": "Corroborar si tiene nombre y si le corresponde la etiqueta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9063416870,
+  "tags": {
+    "fixme": "Corroborar si tiene nombre y si le corresponde la etiqueta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9063416871,
+  "tags": {
+    "fixme": "Corroborar si tiene nombre y si le corresponde la etiqueta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13897856389,
+  "tags": {
+    "name": "El Cerco",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13915067462,
+  "tags": {
+    "name": "El Quemado",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13917868643,
+  "tags": {
+    "name": "Río Grande",
+    "place": "hamlet",
+    "source:name": "Mapa Educativo Nacional"
+  }
+},
+{
+  "type": "node",
+  "id": 13917974239,
+  "tags": {
+    "name": "La Playa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918120016,
+  "tags": {
+    "alt_name": "El Totoral",
+    "name": "El Totoral de las Sierras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918194162,
+  "tags": {
+    "name": "Chelcos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918860510,
+  "tags": {
+    "name": "Las Cortaderas",
+    "place": "hamlet",
+    "source:name": "registro nacional de localidades/asentamientos;fuentes educativas/provinciales"
+  }
+},
+{
+  "type": "node",
+  "id": 13918882626,
+  "tags": {
+    "name": "Los Algarrobos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13956595068,
+  "tags": {
+    "name": "El Carrizalillo",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

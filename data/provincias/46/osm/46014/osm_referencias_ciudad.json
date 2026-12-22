@@ -1,0 +1,5019 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T09:16:53Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2507561712,
+  "lat": -29.4116416,
+  "lon": -66.8536427,
+  "tags": {
+    "amenity": "place_of_worship",
+    "check_date": "2025-03-10",
+    "denomination": "catholic",
+    "name": "Convento Santo Domingo",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 2507561714,
+  "lat": -29.4145955,
+  "lon": -66.8546078,
+  "tags": {
+    "amenity": "place_of_worship",
+    "denomination": "catholic",
+    "name": "Iglesia La Merced",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 2507561715,
+  "lat": -29.4108484,
+  "lon": -66.8572541,
+  "tags": {
+    "amenity": "place_of_worship",
+    "check_date": "2025-03-10",
+    "denomination": "catholic",
+    "name": "Iglesia San Francisco",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 2507561716,
+  "lat": -29.4173995,
+  "lon": -66.8609531,
+  "tags": {
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "Municipalidad de La Rioja"
+  }
+},
+{
+  "type": "node",
+  "id": 2507561723,
+  "lat": -29.4148244,
+  "lon": -66.8598253,
+  "tags": {
+    "amenity": "police",
+    "name": "Comisaría 1ra"
+  }
+},
+{
+  "type": "node",
+  "id": 3029507709,
+  "lat": -29.3936225,
+  "lon": -66.8310135,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Base Matienzo",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 365 Provincia de Misiones",
+    "operator:type": "public",
+    "ref:cue": "460004700"
+  }
+},
+{
+  "type": "node",
+  "id": 3029540898,
+  "lat": -29.4331178,
+  "lon": -66.8431405,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Avenida Monseñor Angelelli",
+    "amenity": "school",
+    "name": "Escuela de Formación Labora",
+    "phone": "+54 380 446 8436"
+  }
+},
+{
+  "type": "node",
+  "id": 3452488614,
+  "lat": -29.4106757,
+  "lon": -66.8548769,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "449",
+    "addr:postcode": "5300",
+    "addr:street": "Bazán y Bustos",
+    "amenity": "school",
+    "name": "Colegio Parroquial Pío XII 263",
+    "official_name": "Colegio Parroquial Pío XII Nº 263",
+    "operator:type": "private",
+    "phone": "+54 9 380 4423341",
+    "ref:cue": "460018500"
+  }
+},
+{
+  "type": "node",
+  "id": 3452488615,
+  "lat": -29.4250782,
+  "lon": -66.8484699,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "301",
+    "addr:postcode": "5300",
+    "addr:street": "Nápoles",
+    "amenity": "school",
+    "building": "school",
+    "building:levels": "1",
+    "name": "Escuela Capital Federal N° 127",
+    "phone": "+549 380 4424812",
+    "source": "Marcela Peralta"
+  }
+},
+{
+  "type": "node",
+  "id": 3592103505,
+  "lat": -29.4048869,
+  "lon": -66.8537291,
+  "tags": {
+    "amenity": "police",
+    "name": "Comisaría 2º"
+  }
+},
+{
+  "type": "node",
+  "id": 3626067139,
+  "lat": -29.4109279,
+  "lon": -66.8576390,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "661",
+    "addr:postcode": "5300",
+    "addr:street": "Bazán y Bustos",
+    "amenity": "school",
+    "name": "Escuela 247 San Francisco De Asis",
+    "official_name": "Escuela Nº 247 San Francisco De Asis",
+    "phone": "+54 3822 4423820",
+    "ref:cue": "460021900",
+    "website": "http://guia-la-rioja.escuelasyjardines.com.ar/ESCUELA-N-247-SAN-FRANCISCO-DE-ASIS--la-rioja-capital-la-rioja-i35273.htm"
+  }
+},
+{
+  "type": "node",
+  "id": 3626136356,
+  "lat": -29.4081938,
+  "lon": -66.8421093,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Nicolás Dávila s/n",
+    "amenity": "school",
+    "building": "school",
+    "name": "Escuela Primaria Municipal N° 1 \"Juan Manuel Fangio\""
+  }
+},
+{
+  "type": "node",
+  "id": 3733261821,
+  "lat": -29.4087910,
+  "lon": -66.9281481,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Ruta Nacional 75 km 8 1/2",
+    "amenity": "school",
+    "building": "school",
+    "building:levels": "1",
+    "name": "Escuela Primaria N° 164 \"Juana Loreto Vergara de Arguello\""
+  }
+},
+{
+  "type": "node",
+  "id": 3736738293,
+  "lat": -29.4341249,
+  "lon": -66.8762581,
+  "tags": {
+    "addr:city": "La Rioja Capital",
+    "addr:postcode": "5300",
+    "addr:street": "Avenida Gobernador Vernet",
+    "amenity": "school",
+    "name": "Escuela Cecilia Bolocco"
+  }
+},
+{
+  "type": "node",
+  "id": 3741944162,
+  "lat": -29.4163518,
+  "lon": -66.8461858,
+  "tags": {
+    "addr:postcode": "5300",
+    "addr:street": "Avenida Facundo Quiroga y santa fe",
+    "amenity": "school",
+    "name": "escuela sarmiento"
+  }
+},
+{
+  "type": "node",
+  "id": 3744869578,
+  "lat": -29.4254647,
+  "lon": -66.8538055,
+  "tags": {
+    "addr:city": "La Rioja Capital",
+    "addr:postcode": "5300",
+    "addr:street": "Pueyrredón esquina Artigas",
+    "amenity": "school",
+    "building": "school",
+    "building:levels": "3",
+    "name": "Escuela N° 392 Dante Alighieri"
+  }
+},
+{
+  "type": "node",
+  "id": 3756719330,
+  "lat": -29.4153516,
+  "lon": -66.8621545,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "135",
+    "addr:postcode": "5300",
+    "addr:street": "Avenida Juan Domingo Perón",
+    "amenity": "school",
+    "building": "school",
+    "name": "Santo Tómas de Aquino"
+  }
+},
+{
+  "type": "node",
+  "id": 3825670777,
+  "lat": -29.4070118,
+  "lon": -66.8580239,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Los Caudillos",
+    "amenity": "school",
+    "building": "school",
+    "name": "Escuela N° 177 Doctor Mariano Moreno"
+  }
+},
+{
+  "type": "node",
+  "id": 3827455798,
+  "lat": -29.4266119,
+  "lon": -66.8543711,
+  "tags": {
+    "addr:city": "La Rioja Capital",
+    "addr:postcode": "5300",
+    "addr:street": "Grassi",
+    "amenity": "place_of_worship",
+    "name": "Parroquia Nuestro Señor del Milagro"
+  }
+},
+{
+  "type": "node",
+  "id": 3840230239,
+  "lat": -29.4109172,
+  "lon": -66.8419584,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "50",
+    "addr:postcode": "5300",
+    "addr:street": "Francisco Zelada",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 249 General Manuel Belgrano",
+    "official_name": "Escuela Nº 249 Genral Manuel Belgrano",
+    "operator:type": "public",
+    "ref:cue": "460001600"
+  }
+},
+{
+  "type": "node",
+  "id": 4033071026,
+  "lat": -29.4196595,
+  "lon": -66.8872038,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5305",
+    "addr:street": "30 de Septiembre",
+    "amenity": "place_of_worship",
+    "denomination": "catholic",
+    "name": "Tinkunako",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 4033071027,
+  "lat": -29.4200236,
+  "lon": -66.8854503,
+  "tags": {
+    "addr:street": "Avenida San Francisco",
+    "amenity": "school",
+    "name": "Escuela La Rioja Española"
+  }
+},
+{
+  "type": "node",
+  "id": 4166631889,
+  "lat": -29.3936966,
+  "lon": -66.8464554,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Base de Emergencias V-Facundo Quiroga"
+  }
+},
+{
+  "type": "node",
+  "id": 4166632177,
+  "lat": -29.4126349,
+  "lon": -66.8864125,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Base de Emergencias III - Rucci"
+  }
+},
+{
+  "type": "node",
+  "id": 4190997545,
+  "lat": -29.4104647,
+  "lon": -66.8526324,
+  "tags": {
+    "amenity": "marketplace",
+    "check_date": "2025-03-10",
+    "name": "Boot Mini market"
+  }
+},
+{
+  "type": "node",
+  "id": 4218418964,
+  "lat": -29.4206162,
+  "lon": -66.8471556,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "52",
+    "addr:postcode": "5300",
+    "addr:street": "Carlos Quiroga",
+    "amenity": "place_of_worship",
+    "denomination": "catholic",
+    "description": "Parroco Actual: David Escalzo",
+    "name": "Iglesia cristiana Espiritu Santo",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 4220534908,
+  "lat": -29.4076349,
+  "lon": -66.8576160,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "25 de Mayo",
+    "amenity": "fire_station",
+    "description": "brindan asistencia a la comunidad en caso de incendios, inundaciones, desastres naturales",
+    "name": "Bomberos",
+    "operator": "Aguilas de acero"
+  }
+},
+{
+  "type": "node",
+  "id": 4367211610,
+  "lat": -29.4098480,
+  "lon": -66.8581214,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Juan Bautista Alberdi",
+    "amenity": "school",
+    "description": "Institución escolar de 130 años de antigüedad",
+    "isced:level": "1",
+    "name": "Escuela Primaria 250 Bartolomé Mitre"
+  }
+},
+{
+  "type": "node",
+  "id": 4394699254,
+  "lat": -29.3911830,
+  "lon": -66.8413745,
+  "tags": {
+    "addr:housenumber": "1136",
+    "addr:postcode": "5300",
+    "addr:street": "Guaraníes",
+    "amenity": "school",
+    "name": "Escuela nro 361: Expedicion Auxiliar ZELADA Y DAVILA"
+  }
+},
+{
+  "type": "node",
+  "id": 4404973889,
+  "lat": -29.4207249,
+  "lon": -66.8446469,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "casa del Pastor",
+    "name:es": "casa del Pastor"
+  }
+},
+{
+  "type": "node",
+  "id": 4421265489,
+  "lat": -29.4118995,
+  "lon": -66.8491811,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "50",
+    "addr:street": "Baltazar Jaramillo",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 190 San Martín",
+    "name:es": "Esc. San Martín",
+    "operator:type": "public",
+    "ref:cue": "460008200"
+  }
+},
+{
+  "type": "node",
+  "id": 4434446173,
+  "lat": -29.4463675,
+  "lon": -66.8658696,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 4470603944,
+  "lat": -29.4437607,
+  "lon": -66.8605419,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Avenida Ramon Navarro",
+    "amenity": "school",
+    "name": "Colegio Secundario Provincial 13",
+    "official_name": "Colegio Secundario Provincial Nº 13",
+    "operator": "Colegio público de nivel medio",
+    "operator:type": "public",
+    "ref:cue": "460082000"
+  }
+},
+{
+  "type": "node",
+  "id": 4481040356,
+  "lat": -29.4179227,
+  "lon": -66.8641607,
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela de Karate Miyazato La Rioja"
+  }
+},
+{
+  "type": "node",
+  "id": 4489397596,
+  "lat": -29.4154322,
+  "lon": -66.8848494,
+  "tags": {
+    "addr:city": "La Rioja Capital",
+    "addr:postcode": "5300",
+    "addr:street": "30 de Septiembre",
+    "amenity": "school",
+    "description": "Es un colegio secundario",
+    "isced:level": "2",
+    "name": "Colegio N° 3"
+  }
+},
+{
+  "type": "node",
+  "id": 4503430636,
+  "lat": -29.3984009,
+  "lon": -66.8504188,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 4907799067,
+  "lat": -29.4444142,
+  "lon": -66.8702814,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Avenida Ramon Navarro",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 412 Papa Francisco",
+    "operator:type": "public",
+    "ref:cue": "460084300"
+  }
+},
+{
+  "type": "node",
+  "id": 4974175721,
+  "lat": -29.4317715,
+  "lon": -66.8503875,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Córdoba",
+    "amenity": "school",
+    "name": "Colegio Secundario Provincial 4",
+    "name:es": "Colegio Provincial N° 4",
+    "operator:type": "public",
+    "phone": "+54 380 443 9577",
+    "ref:cue": "460015600"
+  }
+},
+{
+  "type": "node",
+  "id": 5062936250,
+  "lat": -29.4154091,
+  "lon": -66.8664877,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 5764015055,
+  "lat": -29.3967424,
+  "lon": -66.8423123,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "550",
+    "addr:street": "Benavídez",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "ERI"
+  }
+},
+{
+  "type": "node",
+  "id": 6171124003,
+  "lat": -29.4106824,
+  "lon": -66.8496180,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "124",
+    "addr:street": "Bazán y Bustos",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "INCOR Instituto Nacional del Corazón"
+  }
+},
+{
+  "type": "node",
+  "id": 6171124007,
+  "lat": -29.4087104,
+  "lon": -66.8544593,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "ERI Emergecia Riojana Inmediata"
+  }
+},
+{
+  "type": "node",
+  "id": 6171124008,
+  "lat": -29.4082536,
+  "lon": -66.8535890,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Osecac"
+  }
+},
+{
+  "type": "node",
+  "id": 7015622412,
+  "lat": -29.4189959,
+  "lon": -66.8615892,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "907",
+    "addr:postcode": "F5300ALQ",
+    "addr:street": "Avenida Juan Domingo Perón",
+    "air_conditioning": "yes",
+    "amenity": "place_of_worship",
+    "denomination": "baptist",
+    "email": "iglesiabautistalr@gmail.com",
+    "name": "Iglesia Cristiana Evangélica Bautista",
+    "name:en": "First Baptist Church",
+    "name:pt": "Igreja Cristã Batista Evangélica",
+    "phone": "+54 380 4118482",
+    "religion": "christian",
+    "service_times": "Su 20:00",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7653680875,
+  "lat": -29.3961482,
+  "lon": -66.8043771,
+  "tags": {
+    "amenity": "police",
+    "name": "Gendarmería"
+  }
+},
+{
+  "type": "node",
+  "id": 9659562400,
+  "lat": -29.4528675,
+  "lon": -66.8692267,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "IMAGEN DE CRISTO"
+  }
+},
+{
+  "type": "node",
+  "id": 9659613226,
+  "lat": -29.4086268,
+  "lon": -66.8711028,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Cristo de la Hermandad"
+  }
+},
+{
+  "type": "node",
+  "id": 12235078569,
+  "lat": -29.3929744,
+  "lon": -66.8317865,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Base Primavera",
+    "amenity": "place_of_worship",
+    "name": "Capilla Virgen Morenita",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 12650257187,
+  "lat": -29.4060095,
+  "lon": -66.9280856,
+  "tags": {
+    "amenity": "place_of_worship",
+    "check_date": "2025-03-10",
+    "denomination": "roman_catholic",
+    "historic": "wayside_shrine",
+    "name": "Estación 14",
+    "panoramax": "f42390b8-1103-4160-bffb-3131636cb325",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 12654062825,
+  "lat": -29.4072061,
+  "lon": -66.9011909,
+  "tags": {
+    "amenity": "place_of_worship",
+    "check_date": "2025-03-11",
+    "denomination": "jehovahs_witness",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 13788632876,
+  "lat": -29.4137161,
+  "lon": -66.8562139,
+  "tags": {
+    "amenity": "place_of_worship",
+    "basilica": "minor",
+    "check_date": "2025-03-08",
+    "denomination": "catholic",
+    "description": "Tumba del Beato Enrique Angelelli, Obispo mártir de La Rioja",
+    "name": "Iglesia Catedral",
+    "religion": "christian",
+    "wikidata": "Q75998071"
+  }
+},
+{
+  "type": "node",
+  "id": 13812640147,
+  "lat": -29.4081416,
+  "lon": -66.8543234,
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "401",
+    "addr:postcode": "5300",
+    "addr:street": "Lamadrid",
+    "amenity": "marketplace",
+    "name": "El Gato Negro"
+  }
+},
+{
+  "type": "node",
+  "id": 14134521901,
+  "lat": -29.4158552,
+  "lon": -66.8480558,
+  "tags": {
+    "addr:housenumber": "250",
+    "addr:postcode": "5300",
+    "addr:street": "Av. Facundo Quiroga",
+    "amenity": "college",
+    "education": "college",
+    "name": "Instituto Superior de Formación Docente Albino Sánchez Barros",
+    "website": "http://www.albinosanchezbarros.edu.ar/"
+  }
+},
+{
+  "type": "node",
+  "id": 14182006801,
+  "lat": -29.4172650,
+  "lon": -66.8551708,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Club Atlético Riojano"
+  }
+},
+{
+  "type": "way",
+  "id": 49393419,
+  "bounds": {
+    "minlat": -29.4323877,
+    "minlon": -66.8739818,
+    "maxlat": -29.4282127,
+    "maxlon": -66.8670121
+  },
+  "geometry": [
+    { "lat": -29.4289002, "lon": -66.8670121 },
+    { "lat": -29.4290897, "lon": -66.8670322 },
+    { "lat": -29.4291452, "lon": -66.8671160 },
+    { "lat": -29.4291636, "lon": -66.8671184 },
+    { "lat": -29.4292515, "lon": -66.8671298 },
+    { "lat": -29.4293368, "lon": -66.8671408 },
+    { "lat": -29.4294489, "lon": -66.8670309 },
+    { "lat": -29.4297643, "lon": -66.8670738 },
+    { "lat": -29.4313364, "lon": -66.8673098 },
+    { "lat": -29.4314264, "lon": -66.8673742 },
+    { "lat": -29.4314883, "lon": -66.8674774 },
+    { "lat": -29.4315890, "lon": -66.8674937 },
+    { "lat": -29.4316717, "lon": -66.8675070 },
+    { "lat": -29.4317242, "lon": -66.8674158 },
+    { "lat": -29.4323514, "lon": -66.8675096 },
+    { "lat": -29.4323877, "lon": -66.8675673 },
+    { "lat": -29.4319251, "lon": -66.8709657 },
+    { "lat": -29.4318434, "lon": -66.8717328 },
+    { "lat": -29.4317242, "lon": -66.8717784 },
+    { "lat": -29.4317153, "lon": -66.8718380 },
+    { "lat": -29.4316999, "lon": -66.8719543 },
+    { "lat": -29.4316915, "lon": -66.8720238 },
+    { "lat": -29.4317850, "lon": -66.8721257 },
+    { "lat": -29.4315327, "lon": -66.8739818 },
+    { "lat": -29.4295754, "lon": -66.8737408 },
+    { "lat": -29.4282127, "lon": -66.8735382 },
+    { "lat": -29.4285017, "lon": -66.8709327 },
+    { "lat": -29.4289002, "lon": -66.8670121 }
+  ],
+  "tags": {
+    "amenity": "university",
+    "name": "Universidad Nacional de La Rioja",
+    "wikidata": "Q6979253",
+    "wikipedia": "es:Universidad Nacional de La Rioja"
+  }
+},
+{
+  "type": "way",
+  "id": 49416750,
+  "bounds": {
+    "minlat": -29.4133143,
+    "minlon": -66.8565801,
+    "maxlat": -29.4121417,
+    "maxlon": -66.8552677
+  },
+  "geometry": [
+    { "lat": -29.4122758, "lon": -66.8565801 },
+    { "lat": -29.4127862, "lon": -66.8565019 },
+    { "lat": -29.4133143, "lon": -66.8564210 },
+    { "lat": -29.4132493, "lon": -66.8558622 },
+    { "lat": -29.4131802, "lon": -66.8552677 },
+    { "lat": -29.4126480, "lon": -66.8553492 },
+    { "lat": -29.4121417, "lon": -66.8554268 },
+    { "lat": -29.4122074, "lon": -66.8559922 },
+    { "lat": -29.4122758, "lon": -66.8565801 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza 25 de Mayo"
+  }
+},
+{
+  "type": "way",
+  "id": 49417120,
+  "bounds": {
+    "minlat": -29.4331516,
+    "minlon": -66.8601763,
+    "maxlat": -29.4295978,
+    "maxlon": -66.8575620
+  },
+  "geometry": [
+    { "lat": -29.4329844, "lon": -66.8575620 },
+    { "lat": -29.4295978, "lon": -66.8579363 },
+    { "lat": -29.4296284, "lon": -66.8601763 },
+    { "lat": -29.4331516, "lon": -66.8596948 },
+    { "lat": -29.4329844, "lon": -66.8575620 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Centro Administrativo Provincial"
+  }
+},
+{
+  "type": "way",
+  "id": 49419882,
+  "bounds": {
+    "minlat": -29.4331232,
+    "minlon": -66.8573490,
+    "maxlat": -29.4324657,
+    "maxlon": -66.8569395
+  },
+  "geometry": [
+    { "lat": -29.4329249, "lon": -66.8572905 },
+    { "lat": -29.4330164, "lon": -66.8572519 },
+    { "lat": -29.4330740, "lon": -66.8571587 },
+    { "lat": -29.4331232, "lon": -66.8569395 },
+    { "lat": -29.4324657, "lon": -66.8569605 },
+    { "lat": -29.4324711, "lon": -66.8573490 },
+    { "lat": -29.4329249, "lon": -66.8572905 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "El Chacho"
+  }
+},
+{
+  "type": "way",
+  "id": 87240556,
+  "bounds": {
+    "minlat": -29.4127320,
+    "minlon": -66.8507838,
+    "maxlat": -29.4114808,
+    "maxlon": -66.8492959
+  },
+  "geometry": [
+    { "lat": -29.4116260, "lon": -66.8507838 },
+    { "lat": -29.4127320, "lon": -66.8506245 },
+    { "lat": -29.4125868, "lon": -66.8492959 },
+    { "lat": -29.4114808, "lon": -66.8494552 },
+    { "lat": -29.4116260, "lon": -66.8507838 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Juan Facundo Quiroga"
+  }
+},
+{
+  "type": "way",
+  "id": 87257829,
+  "bounds": {
+    "minlat": -29.4062739,
+    "minlon": -66.8552970,
+    "maxlat": -29.4057692,
+    "maxlon": -66.8548073
+  },
+  "geometry": [
+    { "lat": -29.4058209, "lon": -66.8552970 },
+    { "lat": -29.4062739, "lon": -66.8552416 },
+    { "lat": -29.4062398, "lon": -66.8549677 },
+    { "lat": -29.4062105, "lon": -66.8549179 },
+    { "lat": -29.4059722, "lon": -66.8548194 },
+    { "lat": -29.4059048, "lon": -66.8548073 },
+    { "lat": -29.4058441, "lon": -66.8548279 },
+    { "lat": -29.4057692, "lon": -66.8548770 },
+    { "lat": -29.4058209, "lon": -66.8552970 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 87298362,
+  "bounds": {
+    "minlat": -29.4121333,
+    "minlon": -66.8393874,
+    "maxlat": -29.4118423,
+    "maxlon": -66.8389683
+  },
+  "geometry": [
+    { "lat": -29.4118853, "lon": -66.8393874 },
+    { "lat": -29.4121333, "lon": -66.8393506 },
+    { "lat": -29.4120902, "lon": -66.8389683 },
+    { "lat": -29.4118423, "lon": -66.8390050 },
+    { "lat": -29.4118853, "lon": -66.8393874 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 87298369,
+  "bounds": {
+    "minlat": -29.4131506,
+    "minlon": -66.8392218,
+    "maxlat": -29.4128684,
+    "maxlon": -66.8388316
+  },
+  "geometry": [
+    { "lat": -29.4129063, "lon": -66.8392218 },
+    { "lat": -29.4131506, "lon": -66.8391876 },
+    { "lat": -29.4131127, "lon": -66.8388316 },
+    { "lat": -29.4128684, "lon": -66.8388659 },
+    { "lat": -29.4129063, "lon": -66.8392218 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 87312000,
+  "bounds": {
+    "minlat": -29.4007321,
+    "minlon": -66.8372101,
+    "maxlat": -29.3999349,
+    "maxlon": -66.8366300
+  },
+  "geometry": [
+    { "lat": -29.3999349, "lon": -66.8367606 },
+    { "lat": -29.4006391, "lon": -66.8366300 },
+    { "lat": -29.4007321, "lon": -66.8370833 },
+    { "lat": -29.4006748, "lon": -66.8370936 },
+    { "lat": -29.4005179, "lon": -66.8371218 },
+    { "lat": -29.4004295, "lon": -66.8371377 },
+    { "lat": -29.4003747, "lon": -66.8371476 },
+    { "lat": -29.4002839, "lon": -66.8371603 },
+    { "lat": -29.3999987, "lon": -66.8372101 },
+    { "lat": -29.3999349, "lon": -66.8367606 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 87365554,
+  "bounds": {
+    "minlat": -29.3902785,
+    "minlon": -66.8295865,
+    "maxlat": -29.3896399,
+    "maxlon": -66.8287378
+  },
+  "geometry": [
+    { "lat": -29.3897331, "lon": -66.8295865 },
+    { "lat": -29.3902785, "lon": -66.8295001 },
+    { "lat": -29.3901760, "lon": -66.8287378 },
+    { "lat": -29.3896399, "lon": -66.8288269 },
+    { "lat": -29.3897331, "lon": -66.8295865 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 87371009,
+  "bounds": {
+    "minlat": -29.3964951,
+    "minlon": -66.8509020,
+    "maxlat": -29.3957773,
+    "maxlon": -66.8502644
+  },
+  "geometry": [
+    { "lat": -29.3959363, "lon": -66.8509020 },
+    { "lat": -29.3957773, "lon": -66.8502644 },
+    { "lat": -29.3961436, "lon": -66.8503366 },
+    { "lat": -29.3962620, "lon": -66.8504215 },
+    { "lat": -29.3964951, "lon": -66.8506848 },
+    { "lat": -29.3959363, "lon": -66.8509020 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 113479065,
+  "bounds": {
+    "minlat": -29.4267459,
+    "minlon": -66.8542493,
+    "maxlat": -29.4255870,
+    "maxlon": -66.8535544
+  },
+  "geometry": [
+    { "lat": -29.4256275, "lon": -66.8542493 },
+    { "lat": -29.4267340, "lon": -66.8541555 },
+    { "lat": -29.4267459, "lon": -66.8535544 },
+    { "lat": -29.4255870, "lon": -66.8536816 },
+    { "lat": -29.4256275, "lon": -66.8542493 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Manuel Belgrano"
+  }
+},
+{
+  "type": "way",
+  "id": 121251162,
+  "bounds": {
+    "minlat": -29.4251005,
+    "minlon": -66.8775439,
+    "maxlat": -29.4247745,
+    "maxlon": -66.8765700
+  },
+  "geometry": [
+    { "lat": -29.4250386, "lon": -66.8775439 },
+    { "lat": -29.4251005, "lon": -66.8765927 },
+    { "lat": -29.4248364, "lon": -66.8765700 },
+    { "lat": -29.4247745, "lon": -66.8775212 },
+    { "lat": -29.4250386, "lon": -66.8775439 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 121252413,
+  "bounds": {
+    "minlat": -29.4476605,
+    "minlon": -66.8571153,
+    "maxlat": -29.4467903,
+    "maxlon": -66.8559763
+  },
+  "geometry": [
+    { "lat": -29.4476605, "lon": -66.8562724 },
+    { "lat": -29.4472341, "lon": -66.8559763 },
+    { "lat": -29.4467903, "lon": -66.8568192 },
+    { "lat": -29.4472167, "lon": -66.8571153 },
+    { "lat": -29.4476605, "lon": -66.8562724 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 127541277,
+  "bounds": {
+    "minlat": -29.3970122,
+    "minlon": -66.8134690,
+    "maxlat": -29.3962836,
+    "maxlon": -66.8126339
+  },
+  "geometry": [
+    { "lat": -29.3967997, "lon": -66.8134339 },
+    { "lat": -29.3968833, "lon": -66.8133730 },
+    { "lat": -29.3969495, "lon": -66.8132885 },
+    { "lat": -29.3969936, "lon": -66.8131868 },
+    { "lat": -29.3970122, "lon": -66.8130752 },
+    { "lat": -29.3970040, "lon": -66.8129620 },
+    { "lat": -29.3969696, "lon": -66.8128554 },
+    { "lat": -29.3969115, "lon": -66.8127634 },
+    { "lat": -29.3968341, "lon": -66.8126927 },
+    { "lat": -29.3967429, "lon": -66.8126484 },
+    { "lat": -29.3966447, "lon": -66.8126339 },
+    { "lat": -29.3965468, "lon": -66.8126501 },
+    { "lat": -29.3964555, "lon": -66.8126965 },
+    { "lat": -29.3963786, "lon": -66.8127696 },
+    { "lat": -29.3963217, "lon": -66.8128638 },
+    { "lat": -29.3962893, "lon": -66.8129722 },
+    { "lat": -29.3962836, "lon": -66.8130866 },
+    { "lat": -29.3963052, "lon": -66.8131985 },
+    { "lat": -29.3963524, "lon": -66.8132995 },
+    { "lat": -29.3964216, "lon": -66.8133821 },
+    { "lat": -29.3965077, "lon": -66.8134400 },
+    { "lat": -29.3966043, "lon": -66.8134690 },
+    { "lat": -29.3967041, "lon": -66.8134669 },
+    { "lat": -29.3967997, "lon": -66.8134339 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 132414397,
+  "bounds": {
+    "minlat": -29.4420061,
+    "minlon": -66.8572292,
+    "maxlat": -29.4406941,
+    "maxlon": -66.8563855
+  },
+  "geometry": [
+    { "lat": -29.4420061, "lon": -66.8571575 },
+    { "lat": -29.4420027, "lon": -66.8564389 },
+    { "lat": -29.4419473, "lon": -66.8563855 },
+    { "lat": -29.4407458, "lon": -66.8564197 },
+    { "lat": -29.4406941, "lon": -66.8564969 },
+    { "lat": -29.4406956, "lon": -66.8571524 },
+    { "lat": -29.4407856, "lon": -66.8572292 },
+    { "lat": -29.4419691, "lon": -66.8571992 },
+    { "lat": -29.4420061, "lon": -66.8571575 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 162295105,
+  "bounds": {
+    "minlat": -29.4112376,
+    "minlon": -66.8072085,
+    "maxlat": -29.4108277,
+    "maxlon": -66.8060551
+  },
+  "geometry": [
+    { "lat": -29.4109604, "lon": -66.8072085 },
+    { "lat": -29.4112376, "lon": -66.8071649 },
+    { "lat": -29.4111048, "lon": -66.8060551 },
+    { "lat": -29.4108277, "lon": -66.8060988 },
+    { "lat": -29.4109604, "lon": -66.8072085 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 162295149,
+  "bounds": {
+    "minlat": -29.4085274,
+    "minlon": -66.8162306,
+    "maxlat": -29.4082972,
+    "maxlon": -66.8158875
+  },
+  "geometry": [
+    { "lat": -29.4083418, "lon": -66.8162306 },
+    { "lat": -29.4082972, "lon": -66.8159230 },
+    { "lat": -29.4084827, "lon": -66.8158875 },
+    { "lat": -29.4085274, "lon": -66.8161951 },
+    { "lat": -29.4083418, "lon": -66.8162306 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 162295431,
+  "bounds": {
+    "minlat": -29.4099803,
+    "minlon": -66.8074063,
+    "maxlat": -29.4096469,
+    "maxlon": -66.8062553
+  },
+  "geometry": [
+    { "lat": -29.4097999, "lon": -66.8074063 },
+    { "lat": -29.4096469, "lon": -66.8062878 },
+    { "lat": -29.4098273, "lon": -66.8062553 },
+    { "lat": -29.4099803, "lon": -66.8073738 },
+    { "lat": -29.4097999, "lon": -66.8074063 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 211142061,
+  "bounds": {
+    "minlat": -29.3889210,
+    "minlon": -66.8434342,
+    "maxlat": -29.3885724,
+    "maxlon": -66.8429192
+  },
+  "geometry": [
+    { "lat": -29.3889210, "lon": -66.8434342 },
+    { "lat": -29.3888265, "lon": -66.8429192 },
+    { "lat": -29.3886651, "lon": -66.8429745 },
+    { "lat": -29.3885724, "lon": -66.8430937 },
+    { "lat": -29.3885817, "lon": -66.8432001 },
+    { "lat": -29.3887356, "lon": -66.8434108 },
+    { "lat": -29.3889210, "lon": -66.8434342 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 215404014,
+  "bounds": {
+    "minlat": -29.4128394,
+    "minlon": -66.8840934,
+    "maxlat": -29.4126710,
+    "maxlon": -66.8836415
+  },
+  "geometry": [
+    { "lat": -29.4128252, "lon": -66.8840934 },
+    { "lat": -29.4128394, "lon": -66.8836633 },
+    { "lat": -29.4126710, "lon": -66.8836415 },
+    { "lat": -29.4126710, "lon": -66.8840716 },
+    { "lat": -29.4128252, "lon": -66.8840934 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plazoleta Americo Torralba"
+  }
+},
+{
+  "type": "way",
+  "id": 215409983,
+  "bounds": {
+    "minlat": -29.4116735,
+    "minlon": -66.8898367,
+    "maxlat": -29.4112706,
+    "maxlon": -66.8891314
+  },
+  "geometry": [
+    { "lat": -29.4115231, "lon": -66.8898367 },
+    { "lat": -29.4112706, "lon": -66.8897524 },
+    { "lat": -29.4114251, "lon": -66.8891314 },
+    { "lat": -29.4116735, "lon": -66.8892181 },
+    { "lat": -29.4115231, "lon": -66.8898367 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plazoleta B° Los Cerros"
+  }
+},
+{
+  "type": "way",
+  "id": 215439576,
+  "bounds": {
+    "minlat": -29.4047127,
+    "minlon": -66.9048519,
+    "maxlat": -29.4040916,
+    "maxlon": -66.9040390
+  },
+  "geometry": [
+    { "lat": -29.4047127, "lon": -66.9041718 },
+    { "lat": -29.4045941, "lon": -66.9048519 },
+    { "lat": -29.4040916, "lon": -66.9044892 },
+    { "lat": -29.4041503, "lon": -66.9040390 },
+    { "lat": -29.4047127, "lon": -66.9041718 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 215568202,
+  "bounds": {
+    "minlat": -29.4071115,
+    "minlon": -66.8961661,
+    "maxlat": -29.4060183,
+    "maxlon": -66.8952386
+  },
+  "geometry": [
+    { "lat": -29.4060908, "lon": -66.8961661 },
+    { "lat": -29.4060183, "lon": -66.8953635 },
+    { "lat": -29.4070356, "lon": -66.8952386 },
+    { "lat": -29.4071115, "lon": -66.8960563 },
+    { "lat": -29.4060908, "lon": -66.8961661 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 215617889,
+  "bounds": {
+    "minlat": -29.4252282,
+    "minlon": -66.8756908,
+    "maxlat": -29.4242502,
+    "maxlon": -66.8750772
+  },
+  "geometry": [
+    { "lat": -29.4242502, "lon": -66.8756483 },
+    { "lat": -29.4242679, "lon": -66.8751070 },
+    { "lat": -29.4252282, "lon": -66.8750772 },
+    { "lat": -29.4252127, "lon": -66.8756908 },
+    { "lat": -29.4242502, "lon": -66.8756483 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 215618164,
+  "bounds": {
+    "minlat": -29.4294516,
+    "minlon": -66.8667600,
+    "maxlat": -29.4273008,
+    "maxlon": -66.8620807
+  },
+  "geometry": [
+    { "lat": -29.4291577, "lon": -66.8666147 },
+    { "lat": -29.4290356, "lon": -66.8667600 },
+    { "lat": -29.4288020, "lon": -66.8667228 },
+    { "lat": -29.4287627, "lon": -66.8666617 },
+    { "lat": -29.4275113, "lon": -66.8664812 },
+    { "lat": -29.4274651, "lon": -66.8665396 },
+    { "lat": -29.4273008, "lon": -66.8665137 },
+    { "lat": -29.4273556, "lon": -66.8647602 },
+    { "lat": -29.4274366, "lon": -66.8645608 },
+    { "lat": -29.4274435, "lon": -66.8643090 },
+    { "lat": -29.4273769, "lon": -66.8640803 },
+    { "lat": -29.4274005, "lon": -66.8633263 },
+    { "lat": -29.4287231, "lon": -66.8631370 },
+    { "lat": -29.4288082, "lon": -66.8630519 },
+    { "lat": -29.4288438, "lon": -66.8622239 },
+    { "lat": -29.4289409, "lon": -66.8621230 },
+    { "lat": -29.4293988, "lon": -66.8620807 },
+    { "lat": -29.4294381, "lon": -66.8621312 },
+    { "lat": -29.4294516, "lon": -66.8644655 },
+    { "lat": -29.4291577, "lon": -66.8666147 }
+  ],
+  "tags": {
+    "alt_name": "Predio Ferial",
+    "leisure": "park",
+    "name": "Parque de las Juventudes"
+  }
+},
+{
+  "type": "way",
+  "id": 216481754,
+  "bounds": {
+    "minlat": -29.4529884,
+    "minlon": -66.8606596,
+    "maxlat": -29.4522109,
+    "maxlon": -66.8599040
+  },
+  "geometry": [
+    { "lat": -29.4527372, "lon": -66.8606596 },
+    { "lat": -29.4522109, "lon": -66.8604226 },
+    { "lat": -29.4524980, "lon": -66.8599040 },
+    { "lat": -29.4529884, "lon": -66.8602269 },
+    { "lat": -29.4527372, "lon": -66.8606596 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 216787936,
+  "bounds": {
+    "minlat": -29.4024045,
+    "minlon": -66.8626653,
+    "maxlat": -29.4012035,
+    "maxlon": -66.8612227
+  },
+  "geometry": [
+    { "lat": -29.4019306, "lon": -66.8626653 },
+    { "lat": -29.4014424, "lon": -66.8620675 },
+    { "lat": -29.4012035, "lon": -66.8617687 },
+    { "lat": -29.4017220, "lon": -66.8612227 },
+    { "lat": -29.4019529, "lon": -66.8615116 },
+    { "lat": -29.4024045, "lon": -66.8620766 },
+    { "lat": -29.4019306, "lon": -66.8626653 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 216819470,
+  "bounds": {
+    "minlat": -29.3922025,
+    "minlon": -66.8410926,
+    "maxlat": -29.3909583,
+    "maxlon": -66.8399426
+  },
+  "geometry": [
+    { "lat": -29.3922025, "lon": -66.8409184 },
+    { "lat": -29.3920883, "lon": -66.8399426 },
+    { "lat": -29.3909583, "lon": -66.8401168 },
+    { "lat": -29.3910725, "lon": -66.8410926 },
+    { "lat": -29.3922025, "lon": -66.8409184 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de la Amistad"
+  }
+},
+{
+  "type": "way",
+  "id": 216944993,
+  "bounds": {
+    "minlat": -29.3903039,
+    "minlon": -66.8361099,
+    "maxlat": -29.3898267,
+    "maxlon": -66.8356174
+  },
+  "geometry": [
+    { "lat": -29.3902902, "lon": -66.8358892 },
+    { "lat": -29.3898267, "lon": -66.8356174 },
+    { "lat": -29.3898782, "lon": -66.8361099 },
+    { "lat": -29.3903039, "lon": -66.8360311 },
+    { "lat": -29.3902902, "lon": -66.8358892 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 216946430,
+  "bounds": {
+    "minlat": -29.4371501,
+    "minlon": -66.8517471,
+    "maxlat": -29.4366668,
+    "maxlon": -66.8513882
+  },
+  "geometry": [
+    { "lat": -29.4371501, "lon": -66.8517062 },
+    { "lat": -29.4371288, "lon": -66.8513882 },
+    { "lat": -29.4366668, "lon": -66.8514291 },
+    { "lat": -29.4366882, "lon": -66.8517471 },
+    { "lat": -29.4371501, "lon": -66.8517062 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 216950328,
+  "bounds": {
+    "minlat": -29.4022746,
+    "minlon": -66.8492497,
+    "maxlat": -29.4015936,
+    "maxlon": -66.8482605
+  },
+  "geometry": [
+    { "lat": -29.4016940, "lon": -66.8492497 },
+    { "lat": -29.4015936, "lon": -66.8483454 },
+    { "lat": -29.4021743, "lon": -66.8482605 },
+    { "lat": -29.4022746, "lon": -66.8491647 },
+    { "lat": -29.4016940, "lon": -66.8492497 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 216950329,
+  "bounds": {
+    "minlat": -29.4070972,
+    "minlon": -66.8500587,
+    "maxlat": -29.4067788,
+    "maxlon": -66.8495872
+  },
+  "geometry": [
+    { "lat": -29.4067792, "lon": -66.8500587 },
+    { "lat": -29.4067788, "lon": -66.8495890 },
+    { "lat": -29.4070972, "lon": -66.8495872 },
+    { "lat": -29.4070929, "lon": -66.8498934 },
+    { "lat": -29.4067792, "lon": -66.8500587 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plazoleta Barrio Los Olivares"
+  }
+},
+{
+  "type": "way",
+  "id": 216952032,
+  "bounds": {
+    "minlat": -29.4096017,
+    "minlon": -66.8363041,
+    "maxlat": -29.4088792,
+    "maxlon": -66.8346807
+  },
+  "geometry": [
+    { "lat": -29.4096017, "lon": -66.8362208 },
+    { "lat": -29.4094255, "lon": -66.8346807 },
+    { "lat": -29.4088792, "lon": -66.8347591 },
+    { "lat": -29.4090596, "lon": -66.8363041 },
+    { "lat": -29.4096017, "lon": -66.8362208 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 216954209,
+  "bounds": {
+    "minlat": -29.4385785,
+    "minlon": -66.8492693,
+    "maxlat": -29.4373367,
+    "maxlon": -66.8484087
+  },
+  "geometry": [
+    { "lat": -29.4373367, "lon": -66.8492693 },
+    { "lat": -29.4375234, "lon": -66.8484087 },
+    { "lat": -29.4385392, "lon": -66.8487193 },
+    { "lat": -29.4385785, "lon": -66.8492111 },
+    { "lat": -29.4373367, "lon": -66.8492693 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 216954210,
+  "bounds": {
+    "minlat": -29.4347586,
+    "minlon": -66.8494886,
+    "maxlat": -29.4339180,
+    "maxlon": -66.8482516
+  },
+  "geometry": [
+    { "lat": -29.4345260, "lon": -66.8494886 },
+    { "lat": -29.4344454, "lon": -66.8494656 },
+    { "lat": -29.4339180, "lon": -66.8493149 },
+    { "lat": -29.4340801, "lon": -66.8486214 },
+    { "lat": -29.4341665, "lon": -66.8482516 },
+    { "lat": -29.4343092, "lon": -66.8482903 },
+    { "lat": -29.4347586, "lon": -66.8484120 },
+    { "lat": -29.4345260, "lon": -66.8494886 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 216955536,
+  "bounds": {
+    "minlat": -29.4205909,
+    "minlon": -66.8317465,
+    "maxlat": -29.4197775,
+    "maxlon": -66.8307535
+  },
+  "geometry": [
+    { "lat": -29.4201688, "lon": -66.8317465 },
+    { "lat": -29.4197775, "lon": -66.8313721 },
+    { "lat": -29.4202031, "lon": -66.8307535 },
+    { "lat": -29.4205909, "lon": -66.8311397 },
+    { "lat": -29.4201688, "lon": -66.8317465 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 216956636,
+  "bounds": {
+    "minlat": -29.4185839,
+    "minlon": -66.8666778,
+    "maxlat": -29.4182460,
+    "maxlon": -66.8663547
+  },
+  "geometry": [
+    { "lat": -29.4182837, "lon": -66.8666778 },
+    { "lat": -29.4185839, "lon": -66.8666396 },
+    { "lat": -29.4185068, "lon": -66.8663547 },
+    { "lat": -29.4182460, "lon": -66.8663823 },
+    { "lat": -29.4182837, "lon": -66.8666778 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 218998239,
+  "bounds": {
+    "minlat": -29.4198576,
+    "minlon": -66.8423431,
+    "maxlat": -29.4170200,
+    "maxlon": -66.8408183
+  },
+  "geometry": [
+    { "lat": -29.4170200, "lon": -66.8423431 },
+    { "lat": -29.4170529, "lon": -66.8410319 },
+    { "lat": -29.4197211, "lon": -66.8408183 },
+    { "lat": -29.4198576, "lon": -66.8421187 },
+    { "lat": -29.4170200, "lon": -66.8423431 }
+  ],
+  "tags": {
+    "barrier": "wall",
+    "landuse": "cemetery",
+    "name": "Cementerio El Salvador"
+  }
+},
+{
+  "type": "way",
+  "id": 243182240,
+  "bounds": {
+    "minlat": -29.4325260,
+    "minlon": -66.8636125,
+    "maxlat": -29.4296569,
+    "maxlon": -66.8599609
+  },
+  "geometry": [
+    { "lat": -29.4297048, "lon": -66.8636125 },
+    { "lat": -29.4296569, "lon": -66.8603436 },
+    { "lat": -29.4323547, "lon": -66.8599609 },
+    { "lat": -29.4325260, "lon": -66.8619950 },
+    { "lat": -29.4323860, "lon": -66.8625891 },
+    { "lat": -29.4324597, "lon": -66.8632192 },
+    { "lat": -29.4297048, "lon": -66.8636125 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "C.E.F. N° 5 Centro de Educacion Fisica"
+  }
+},
+{
+  "type": "way",
+  "id": 243185135,
+  "bounds": {
+    "minlat": -29.4351847,
+    "minlon": -66.8597023,
+    "maxlat": -29.4333202,
+    "maxlon": -66.8585423
+  },
+  "geometry": [
+    { "lat": -29.4333949, "lon": -66.8597023 },
+    { "lat": -29.4333202, "lon": -66.8587176 },
+    { "lat": -29.4351360, "lon": -66.8585423 },
+    { "lat": -29.4351847, "lon": -66.8594623 },
+    { "lat": -29.4333949, "lon": -66.8597023 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243185136,
+  "bounds": {
+    "minlat": -29.4161396,
+    "minlon": -66.8603628,
+    "maxlat": -29.4149854,
+    "maxlon": -66.8590525
+  },
+  "geometry": [
+    { "lat": -29.4151026, "lon": -66.8603628 },
+    { "lat": -29.4150395, "lon": -66.8597502 },
+    { "lat": -29.4149854, "lon": -66.8591835 },
+    { "lat": -29.4155124, "lon": -66.8591171 },
+    { "lat": -29.4160256, "lon": -66.8590525 },
+    { "lat": -29.4160831, "lon": -66.8596538 },
+    { "lat": -29.4161396, "lon": -66.8602450 },
+    { "lat": -29.4156104, "lon": -66.8603116 },
+    { "lat": -29.4151026, "lon": -66.8603628 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza 9 de Julio"
+  }
+},
+{
+  "type": "way",
+  "id": 243210130,
+  "bounds": {
+    "minlat": -29.4495346,
+    "minlon": -66.8632407,
+    "maxlat": -29.4486631,
+    "maxlon": -66.8620066
+  },
+  "geometry": [
+    { "lat": -29.4486631, "lon": -66.8630063 },
+    { "lat": -29.4489887, "lon": -66.8620066 },
+    { "lat": -29.4495346, "lon": -66.8622411 },
+    { "lat": -29.4492091, "lon": -66.8632407 },
+    { "lat": -29.4486631, "lon": -66.8630063 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243224493,
+  "bounds": {
+    "minlat": -29.4086648,
+    "minlon": -66.8910376,
+    "maxlat": -29.4026136,
+    "maxlon": -66.8725837
+  },
+  "geometry": [
+    { "lat": -29.4083333, "lon": -66.8772010 },
+    { "lat": -29.4079316, "lon": -66.8772067 },
+    { "lat": -29.4077056, "lon": -66.8732466 },
+    { "lat": -29.4031409, "lon": -66.8725837 },
+    { "lat": -29.4029751, "lon": -66.8733042 },
+    { "lat": -29.4028589, "lon": -66.8735023 },
+    { "lat": -29.4026136, "lon": -66.8761173 },
+    { "lat": -29.4029099, "lon": -66.8767629 },
+    { "lat": -29.4030706, "lon": -66.8780656 },
+    { "lat": -29.4034020, "lon": -66.8787285 },
+    { "lat": -29.4038791, "lon": -66.8793107 },
+    { "lat": -29.4048885, "lon": -66.8860147 },
+    { "lat": -29.4046876, "lon": -66.8867929 },
+    { "lat": -29.4046976, "lon": -66.8881591 },
+    { "lat": -29.4047698, "lon": -66.8890393 },
+    { "lat": -29.4049277, "lon": -66.8910376 },
+    { "lat": -29.4077659, "lon": -66.8907588 },
+    { "lat": -29.4078513, "lon": -66.8903841 },
+    { "lat": -29.4080823, "lon": -66.8899345 },
+    { "lat": -29.4084488, "lon": -66.8891390 },
+    { "lat": -29.4086648, "lon": -66.8882456 },
+    { "lat": -29.4085405, "lon": -66.8846556 },
+    { "lat": -29.4083808, "lon": -66.8845089 },
+    { "lat": -29.4082991, "lon": -66.8843091 },
+    { "lat": -29.4082813, "lon": -66.8840768 },
+    { "lat": -29.4083523, "lon": -66.8839505 },
+    { "lat": -29.4085086, "lon": -66.8838241 },
+    { "lat": -29.4083333, "lon": -66.8772010 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Autódromo de La Rioja",
+    "sport": "motor"
+  }
+},
+{
+  "type": "way",
+  "id": 243226919,
+  "bounds": {
+    "minlat": -29.4130355,
+    "minlon": -66.8689046,
+    "maxlat": -29.4104379,
+    "maxlon": -66.8651622
+  },
+  "geometry": [
+    { "lat": -29.4123039, "lon": -66.8685827 },
+    { "lat": -29.4113439, "lon": -66.8689046 },
+    { "lat": -29.4111552, "lon": -66.8688922 },
+    { "lat": -29.4109799, "lon": -66.8687498 },
+    { "lat": -29.4104595, "lon": -66.8680007 },
+    { "lat": -29.4104379, "lon": -66.8677779 },
+    { "lat": -29.4105431, "lon": -66.8675457 },
+    { "lat": -29.4111875, "lon": -66.8665737 },
+    { "lat": -29.4112684, "lon": -66.8660289 },
+    { "lat": -29.4115596, "lon": -66.8651622 },
+    { "lat": -29.4126988, "lon": -66.8657300 },
+    { "lat": -29.4130355, "lon": -66.8659742 },
+    { "lat": -29.4130211, "lon": -66.8660630 },
+    { "lat": -29.4120720, "lon": -66.8675333 },
+    { "lat": -29.4120558, "lon": -66.8678800 },
+    { "lat": -29.4123039, "lon": -66.8685827 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Polideportivi Evita"
+  }
+},
+{
+  "type": "way",
+  "id": 243231450,
+  "bounds": {
+    "minlat": -29.4289002,
+    "minlon": -66.8749329,
+    "maxlat": -29.4245972,
+    "maxlon": -66.8664335
+  },
+  "geometry": [
+    { "lat": -29.4248824, "lon": -66.8664335 },
+    { "lat": -29.4289002, "lon": -66.8670121 },
+    { "lat": -29.4285017, "lon": -66.8709327 },
+    { "lat": -29.4282127, "lon": -66.8735382 },
+    { "lat": -29.4275371, "lon": -66.8734945 },
+    { "lat": -29.4273834, "lon": -66.8749329 },
+    { "lat": -29.4251084, "lon": -66.8746203 },
+    { "lat": -29.4254762, "lon": -66.8704907 },
+    { "lat": -29.4245972, "lon": -66.8703871 },
+    { "lat": -29.4247314, "lon": -66.8688362 },
+    { "lat": -29.4246689, "lon": -66.8687141 },
+    { "lat": -29.4248824, "lon": -66.8664335 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Vivero Nacional Los Olivos"
+  }
+},
+{
+  "type": "way",
+  "id": 243231466,
+  "bounds": {
+    "minlat": -29.4246185,
+    "minlon": -66.8702522,
+    "maxlat": -29.4231334,
+    "maxlon": -66.8685020
+  },
+  "geometry": [
+    { "lat": -29.4244844, "lon": -66.8702522 },
+    { "lat": -29.4231334, "lon": -66.8698353 },
+    { "lat": -29.4234409, "lon": -66.8685020 },
+    { "lat": -29.4246185, "lon": -66.8688738 },
+    { "lat": -29.4244844, "lon": -66.8702522 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 243231471,
+  "bounds": {
+    "minlat": -29.4234192,
+    "minlon": -66.8711847,
+    "maxlat": -29.4222040,
+    "maxlon": -66.8697594
+  },
+  "geometry": [
+    { "lat": -29.4231344, "lon": -66.8711847 },
+    { "lat": -29.4222040, "lon": -66.8708703 },
+    { "lat": -29.4224888, "lon": -66.8697594 },
+    { "lat": -29.4234192, "lon": -66.8700738 },
+    { "lat": -29.4231344, "lon": -66.8711847 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Granadero Baigorria",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 248 Francisca Geronima Barros",
+    "official_name": "Escuela Nº 248 Francisca Geronima Barros",
+    "operator:type": "public",
+    "ref:cue": "860101200"
+  }
+},
+{
+  "type": "way",
+  "id": 243232710,
+  "bounds": {
+    "minlat": -29.4379261,
+    "minlon": -66.8638436,
+    "maxlat": -29.4341409,
+    "maxlon": -66.8594001
+  },
+  "geometry": [
+    { "lat": -29.4345422, "lon": -66.8638436 },
+    { "lat": -29.4344587, "lon": -66.8629925 },
+    { "lat": -29.4342083, "lon": -66.8605012 },
+    { "lat": -29.4341668, "lon": -66.8599579 },
+    { "lat": -29.4341409, "lon": -66.8597546 },
+    { "lat": -29.4375395, "lon": -66.8594001 },
+    { "lat": -29.4379261, "lon": -66.8634366 },
+    { "lat": -29.4345422, "lon": -66.8638436 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela de Policía"
+  }
+},
+{
+  "type": "way",
+  "id": 243232741,
+  "bounds": {
+    "minlat": -29.4344587,
+    "minlon": -66.8631717,
+    "maxlat": -29.4324623,
+    "maxlon": -66.8597546
+  },
+  "geometry": [
+    { "lat": -29.4344587, "lon": -66.8629925 },
+    { "lat": -29.4326462, "lon": -66.8631717 },
+    { "lat": -29.4325626, "lon": -66.8622579 },
+    { "lat": -29.4326429, "lon": -66.8619623 },
+    { "lat": -29.4324623, "lon": -66.8599658 },
+    { "lat": -29.4341409, "lon": -66.8597546 },
+    { "lat": -29.4341668, "lon": -66.8599579 },
+    { "lat": -29.4342083, "lon": -66.8605012 },
+    { "lat": -29.4344587, "lon": -66.8629925 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:full": "Avda. Luis Vernet Esq. Av. Ortiz De Ocampo",
+    "addr:place": "Capital",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Escuela Maria De Fatima",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460142155022",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)"
+  }
+},
+{
+  "type": "way",
+  "id": 243241315,
+  "bounds": {
+    "minlat": -29.4307355,
+    "minlon": -66.8652364,
+    "maxlat": -29.4296247,
+    "maxlon": -66.8636950
+  },
+  "geometry": [
+    { "lat": -29.4307355, "lon": -66.8652364 },
+    { "lat": -29.4306285, "lon": -66.8636950 },
+    { "lat": -29.4296900, "lon": -66.8638382 },
+    { "lat": -29.4296841, "lon": -66.8645100 },
+    { "lat": -29.4296247, "lon": -66.8650659 },
+    { "lat": -29.4307355, "lon": -66.8652364 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "Centro Policial de Educación Física"
+  }
+},
+{
+  "type": "way",
+  "id": 243241317,
+  "bounds": {
+    "minlat": -29.4411656,
+    "minlon": -66.8616727,
+    "maxlat": -29.4405930,
+    "maxlon": -66.8602619
+  },
+  "geometry": [
+    { "lat": -29.4408486, "lon": -66.8615746 },
+    { "lat": -29.4407517, "lon": -66.8615764 },
+    { "lat": -29.4407613, "lon": -66.8610737 },
+    { "lat": -29.4406538, "lon": -66.8605656 },
+    { "lat": -29.4407665, "lon": -66.8605099 },
+    { "lat": -29.4407462, "lon": -66.8604621 },
+    { "lat": -29.4406588, "lon": -66.8605254 },
+    { "lat": -29.4405930, "lon": -66.8603832 },
+    { "lat": -29.4407581, "lon": -66.8602619 },
+    { "lat": -29.4408238, "lon": -66.8604044 },
+    { "lat": -29.4408434, "lon": -66.8604731 },
+    { "lat": -29.4409199, "lon": -66.8604259 },
+    { "lat": -29.4409318, "lon": -66.8604587 },
+    { "lat": -29.4410584, "lon": -66.8603811 },
+    { "lat": -29.4410735, "lon": -66.8605855 },
+    { "lat": -29.4410434, "lon": -66.8605897 },
+    { "lat": -29.4410343, "lon": -66.8604372 },
+    { "lat": -29.4409447, "lon": -66.8604906 },
+    { "lat": -29.4409638, "lon": -66.8605349 },
+    { "lat": -29.4409276, "lon": -66.8605604 },
+    { "lat": -29.4410008, "lon": -66.8609288 },
+    { "lat": -29.4410276, "lon": -66.8609231 },
+    { "lat": -29.4410540, "lon": -66.8610333 },
+    { "lat": -29.4410548, "lon": -66.8611630 },
+    { "lat": -29.4410227, "lon": -66.8611687 },
+    { "lat": -29.4410160, "lon": -66.8615063 },
+    { "lat": -29.4410542, "lon": -66.8615109 },
+    { "lat": -29.4410490, "lon": -66.8615357 },
+    { "lat": -29.4411336, "lon": -66.8615492 },
+    { "lat": -29.4411300, "lon": -66.8614385 },
+    { "lat": -29.4411568, "lon": -66.8614383 },
+    { "lat": -29.4411656, "lon": -66.8616013 },
+    { "lat": -29.4410407, "lon": -66.8615752 },
+    { "lat": -29.4410280, "lon": -66.8616269 },
+    { "lat": -29.4409626, "lon": -66.8616068 },
+    { "lat": -29.4409477, "lon": -66.8616727 },
+    { "lat": -29.4408327, "lon": -66.8616416 },
+    { "lat": -29.4408486, "lon": -66.8615746 }
+  ],
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "Terminal de Ómnibus",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 243241383,
+  "bounds": {
+    "minlat": -29.4315327,
+    "minlon": -66.8754510,
+    "maxlat": -29.4294156,
+    "maxlon": -66.8737408
+  },
+  "geometry": [
+    { "lat": -29.4315327, "lon": -66.8739818 },
+    { "lat": -29.4313325, "lon": -66.8754510 },
+    { "lat": -29.4294156, "lon": -66.8752009 },
+    { "lat": -29.4295754, "lon": -66.8737408 },
+    { "lat": -29.4315327, "lon": -66.8739818 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 243243015,
+  "bounds": {
+    "minlat": -29.4380873,
+    "minlon": -66.8400404,
+    "maxlat": -29.4363597,
+    "maxlon": -66.8375936
+  },
+  "geometry": [
+    { "lat": -29.4363597, "lon": -66.8386328 },
+    { "lat": -29.4374108, "lon": -66.8375936 },
+    { "lat": -29.4379729, "lon": -66.8376009 },
+    { "lat": -29.4380873, "lon": -66.8399164 },
+    { "lat": -29.4365026, "lon": -66.8400404 },
+    { "lat": -29.4363597, "lon": -66.8386328 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 243243016,
+  "bounds": {
+    "minlat": -29.4420780,
+    "minlon": -66.8586832,
+    "maxlat": -29.4414226,
+    "maxlon": -66.8572864
+  },
+  "geometry": [
+    { "lat": -29.4415048, "lon": -66.8586832 },
+    { "lat": -29.4420780, "lon": -66.8586050 },
+    { "lat": -29.4420340, "lon": -66.8573115 },
+    { "lat": -29.4419968, "lon": -66.8572864 },
+    { "lat": -29.4414597, "lon": -66.8572989 },
+    { "lat": -29.4414226, "lon": -66.8573722 },
+    { "lat": -29.4414346, "lon": -66.8586176 },
+    { "lat": -29.4415048, "lon": -66.8586832 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243244768,
+  "bounds": {
+    "minlat": -29.4445997,
+    "minlon": -66.9018722,
+    "maxlat": -29.4356515,
+    "maxlon": -66.8919093
+  },
+  "geometry": [
+    { "lat": -29.4445997, "lon": -66.8929489 },
+    { "lat": -29.4444073, "lon": -66.8927597 },
+    { "lat": -29.4357025, "lon": -66.8919093 },
+    { "lat": -29.4356515, "lon": -66.8919821 },
+    { "lat": -29.4362548, "lon": -66.8946316 },
+    { "lat": -29.4368901, "lon": -66.8975309 },
+    { "lat": -29.4369253, "lon": -66.8976820 },
+    { "lat": -29.4377754, "lon": -66.9013437 },
+    { "lat": -29.4378886, "lon": -66.9016121 },
+    { "lat": -29.4380621, "lon": -66.9018722 },
+    { "lat": -29.4395756, "lon": -66.8998181 },
+    { "lat": -29.4399573, "lon": -66.8994268 },
+    { "lat": -29.4420665, "lon": -66.8973882 },
+    { "lat": -29.4438186, "lon": -66.8955494 },
+    { "lat": -29.4442186, "lon": -66.8950181 },
+    { "lat": -29.4444884, "lon": -66.8943375 },
+    { "lat": -29.4445511, "lon": -66.8939889 },
+    { "lat": -29.4445997, "lon": -66.8929489 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Parque de la Ciudad"
+  }
+},
+{
+  "type": "way",
+  "id": 243245055,
+  "bounds": {
+    "minlat": -29.4105260,
+    "minlon": -66.8331882,
+    "maxlat": -29.4070190,
+    "maxlon": -66.8303728
+  },
+  "geometry": [
+    { "lat": -29.4073839, "lon": -66.8331882 },
+    { "lat": -29.4070190, "lon": -66.8303728 },
+    { "lat": -29.4103202, "lon": -66.8309914 },
+    { "lat": -29.4105260, "lon": -66.8327230 },
+    { "lat": -29.4073839, "lon": -66.8331882 }
+  ],
+  "tags": {
+    "amenity": "university",
+    "name": "Universidad Tecnológica Nacional"
+  }
+},
+{
+  "type": "way",
+  "id": 243306866,
+  "bounds": {
+    "minlat": -29.4151782,
+    "minlon": -66.8374741,
+    "maxlat": -29.4119710,
+    "maxlon": -66.8325120
+  },
+  "geometry": [
+    { "lat": -29.4151782, "lon": -66.8370981 },
+    { "lat": -29.4146294, "lon": -66.8325120 },
+    { "lat": -29.4119710, "lon": -66.8329354 },
+    { "lat": -29.4125552, "lon": -66.8374741 },
+    { "lat": -29.4151782, "lon": -66.8370981 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:full": "Olta Y Madre Teresa De Calcuta",
+    "addr:postcode": "5300",
+    "addr:street": "Madre Teresa de Calcuta",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Regional Enrique Vera Barros - Capital",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460142155023",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133205"
+  }
+},
+{
+  "type": "way",
+  "id": 243306867,
+  "bounds": {
+    "minlat": -29.4324065,
+    "minlon": -66.8444455,
+    "maxlat": -29.4292831,
+    "maxlon": -66.8400372
+  },
+  "geometry": [
+    { "lat": -29.4293489, "lon": -66.8444455 },
+    { "lat": -29.4292831, "lon": -66.8404954 },
+    { "lat": -29.4323566, "lon": -66.8400372 },
+    { "lat": -29.4324065, "lon": -66.8400740 },
+    { "lat": -29.4323880, "lon": -66.8419349 },
+    { "lat": -29.4323726, "lon": -66.8439494 },
+    { "lat": -29.4323420, "lon": -66.8439899 },
+    { "lat": -29.4293489, "lon": -66.8444455 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:full": "Calle 1 De Marzo Entre Publica Y Chile",
+    "addr:postcode": "5300",
+    "addr:street": "1 de Marzo",
+    "amenity": "hospital",
+    "check_date": "2026-03-30",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital de la madre y el niño",
+    "operator:type": "public",
+    "ref:sisa_codigo": "12460142955303",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)"
+  }
+},
+{
+  "type": "way",
+  "id": 243306868,
+  "bounds": {
+    "minlat": -29.4231215,
+    "minlon": -66.8543468,
+    "maxlat": -29.4227302,
+    "maxlon": -66.8539237
+  },
+  "geometry": [
+    { "lat": -29.4227832, "lon": -66.8543468 },
+    { "lat": -29.4227798, "lon": -66.8543039 },
+    { "lat": -29.4227554, "lon": -66.8543065 },
+    { "lat": -29.4227302, "lon": -66.8539920 },
+    { "lat": -29.4228321, "lon": -66.8539812 },
+    { "lat": -29.4228281, "lon": -66.8539316 },
+    { "lat": -29.4229031, "lon": -66.8539237 },
+    { "lat": -29.4229074, "lon": -66.8539777 },
+    { "lat": -29.4230606, "lon": -66.8539615 },
+    { "lat": -29.4230627, "lon": -66.8539874 },
+    { "lat": -29.4231022, "lon": -66.8539832 },
+    { "lat": -29.4231215, "lon": -66.8542236 },
+    { "lat": -29.4230869, "lon": -66.8542272 },
+    { "lat": -29.4230938, "lon": -66.8543140 },
+    { "lat": -29.4227832, "lon": -66.8543468 }
+  ],
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "Terminal de Combis",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 243306913,
+  "bounds": {
+    "minlat": -29.4156175,
+    "minlon": -66.8449221,
+    "maxlat": -29.4117936,
+    "maxlon": -66.8401038
+  },
+  "geometry": [
+    { "lat": -29.4136406, "lon": -66.8401890 },
+    { "lat": -29.4135049, "lon": -66.8401991 },
+    { "lat": -29.4132187, "lon": -66.8403279 },
+    { "lat": -29.4120886, "lon": -66.8417233 },
+    { "lat": -29.4117936, "lon": -66.8417606 },
+    { "lat": -29.4119086, "lon": -66.8427395 },
+    { "lat": -29.4129089, "lon": -66.8426040 },
+    { "lat": -29.4131366, "lon": -66.8428825 },
+    { "lat": -29.4131547, "lon": -66.8432244 },
+    { "lat": -29.4132096, "lon": -66.8434993 },
+    { "lat": -29.4133217, "lon": -66.8440819 },
+    { "lat": -29.4133985, "lon": -66.8442784 },
+    { "lat": -29.4134482, "lon": -66.8443353 },
+    { "lat": -29.4137378, "lon": -66.8445087 },
+    { "lat": -29.4139902, "lon": -66.8446717 },
+    { "lat": -29.4141654, "lon": -66.8446885 },
+    { "lat": -29.4141866, "lon": -66.8449221 },
+    { "lat": -29.4145698, "lon": -66.8448982 },
+    { "lat": -29.4149327, "lon": -66.8444105 },
+    { "lat": -29.4151599, "lon": -66.8440243 },
+    { "lat": -29.4153133, "lon": -66.8437296 },
+    { "lat": -29.4152784, "lon": -66.8424718 },
+    { "lat": -29.4155173, "lon": -66.8418967 },
+    { "lat": -29.4156175, "lon": -66.8417147 },
+    { "lat": -29.4155847, "lon": -66.8411415 },
+    { "lat": -29.4155118, "lon": -66.8409929 },
+    { "lat": -29.4148303, "lon": -66.8403110 },
+    { "lat": -29.4143802, "lon": -66.8401038 },
+    { "lat": -29.4136406, "lon": -66.8401890 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 243306924,
+  "bounds": {
+    "minlat": -29.4213794,
+    "minlon": -66.8420726,
+    "maxlat": -29.4198689,
+    "maxlon": -66.8406738
+  },
+  "geometry": [
+    { "lat": -29.4213794, "lon": -66.8419710 },
+    { "lat": -29.4213204, "lon": -66.8406738 },
+    { "lat": -29.4198689, "lon": -66.8408059 },
+    { "lat": -29.4199928, "lon": -66.8420726 },
+    { "lat": -29.4213794, "lon": -66.8419710 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 243306939,
+  "bounds": {
+    "minlat": -29.4321642,
+    "minlon": -66.8489291,
+    "maxlat": -29.4313465,
+    "maxlon": -66.8479650
+  },
+  "geometry": [
+    { "lat": -29.4313742, "lon": -66.8489291 },
+    { "lat": -29.4313487, "lon": -66.8489067 },
+    { "lat": -29.4313465, "lon": -66.8482244 },
+    { "lat": -29.4313605, "lon": -66.8481746 },
+    { "lat": -29.4314043, "lon": -66.8481315 },
+    { "lat": -29.4321373, "lon": -66.8479650 },
+    { "lat": -29.4321598, "lon": -66.8479987 },
+    { "lat": -29.4321642, "lon": -66.8481347 },
+    { "lat": -29.4321239, "lon": -66.8482752 },
+    { "lat": -29.4320498, "lon": -66.8484365 },
+    { "lat": -29.4319758, "lon": -66.8485602 },
+    { "lat": -29.4318926, "lon": -66.8486673 },
+    { "lat": -29.4318048, "lon": -66.8487422 },
+    { "lat": -29.4316184, "lon": -66.8488355 },
+    { "lat": -29.4313742, "lon": -66.8489291 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243309609,
+  "bounds": {
+    "minlat": -29.4125109,
+    "minlon": -66.8382167,
+    "maxlat": -29.4113947,
+    "maxlon": -66.8376252
+  },
+  "geometry": [
+    { "lat": -29.4114510, "lon": -66.8382167 },
+    { "lat": -29.4125109, "lon": -66.8380658 },
+    { "lat": -29.4124608, "lon": -66.8376252 },
+    { "lat": -29.4113947, "lon": -66.8378048 },
+    { "lat": -29.4114802, "lon": -66.8379078 },
+    { "lat": -29.4114844, "lon": -66.8379988 },
+    { "lat": -29.4114886, "lon": -66.8381066 },
+    { "lat": -29.4114510, "lon": -66.8382167 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243320993,
+  "bounds": {
+    "minlat": -29.3961555,
+    "minlon": -66.8433218,
+    "maxlat": -29.3944765,
+    "maxlon": -66.8417144
+  },
+  "geometry": [
+    { "lat": -29.3945736, "lon": -66.8432341 },
+    { "lat": -29.3944765, "lon": -66.8418617 },
+    { "lat": -29.3960584, "lon": -66.8417144 },
+    { "lat": -29.3961555, "lon": -66.8430882 },
+    { "lat": -29.3958695, "lon": -66.8431148 },
+    { "lat": -29.3958759, "lon": -66.8431957 },
+    { "lat": -29.3955552, "lon": -66.8432289 },
+    { "lat": -29.3955600, "lon": -66.8432910 },
+    { "lat": -29.3952628, "lon": -66.8433218 },
+    { "lat": -29.3952570, "lon": -66.8432478 },
+    { "lat": -29.3948900, "lon": -66.8432858 },
+    { "lat": -29.3948837, "lon": -66.8432052 },
+    { "lat": -29.3945736, "lon": -66.8432341 }
+  ],
+  "tags": {
+    "leisure": "stadium",
+    "name": "Estadio Carlos Augusto Mercado Luna",
+    "wikidata": "Q112124147",
+    "wikipedia": "es:Estadio Carlos Augusto Mercado Luna"
+  }
+},
+{
+  "type": "way",
+  "id": 243320994,
+  "bounds": {
+    "minlat": -29.3961996,
+    "minlon": -66.8486732,
+    "maxlat": -29.3950404,
+    "maxlon": -66.8442392
+  },
+  "geometry": [
+    { "lat": -29.3961046, "lon": -66.8486732 },
+    { "lat": -29.3952765, "lon": -66.8480454 },
+    { "lat": -29.3950404, "lon": -66.8447573 },
+    { "lat": -29.3950448, "lon": -66.8446340 },
+    { "lat": -29.3950932, "lon": -66.8444743 },
+    { "lat": -29.3951846, "lon": -66.8443554 },
+    { "lat": -29.3953077, "lon": -66.8442739 },
+    { "lat": -29.3954419, "lon": -66.8442392 },
+    { "lat": -29.3955908, "lon": -66.8442710 },
+    { "lat": -29.3957373, "lon": -66.8443451 },
+    { "lat": -29.3958252, "lon": -66.8444710 },
+    { "lat": -29.3958881, "lon": -66.8446092 },
+    { "lat": -29.3959232, "lon": -66.8447372 },
+    { "lat": -29.3961996, "lon": -66.8485061 },
+    { "lat": -29.3961819, "lon": -66.8486706 },
+    { "lat": -29.3961046, "lon": -66.8486732 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Polideportivo Juan Domingo Perón"
+  }
+},
+{
+  "type": "way",
+  "id": 243321013,
+  "bounds": {
+    "minlat": -29.3837185,
+    "minlon": -66.8167127,
+    "maxlat": -29.3828861,
+    "maxlon": -66.8151722
+  },
+  "geometry": [
+    { "lat": -29.3831384, "lon": -66.8167127 },
+    { "lat": -29.3828861, "lon": -66.8153074 },
+    { "lat": -29.3834644, "lon": -66.8151722 },
+    { "lat": -29.3837185, "lon": -66.8165760 },
+    { "lat": -29.3831384, "lon": -66.8167127 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Jorge Pascual Fernández"
+  }
+},
+{
+  "type": "way",
+  "id": 243321014,
+  "bounds": {
+    "minlat": -29.3891460,
+    "minlon": -66.8312312,
+    "maxlat": -29.3884202,
+    "maxlon": -66.8298522
+  },
+  "geometry": [
+    { "lat": -29.3891460, "lon": -66.8311345 },
+    { "lat": -29.3889770, "lon": -66.8298522 },
+    { "lat": -29.3884202, "lon": -66.8299488 },
+    { "lat": -29.3885892, "lon": -66.8312312 },
+    { "lat": -29.3891460, "lon": -66.8311345 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243321019,
+  "bounds": {
+    "minlat": -29.3947200,
+    "minlon": -66.8323844,
+    "maxlat": -29.3931416,
+    "maxlon": -66.8311275
+  },
+  "geometry": [
+    { "lat": -29.3932703, "lon": -66.8323844 },
+    { "lat": -29.3931416, "lon": -66.8313697 },
+    { "lat": -29.3945913, "lon": -66.8311275 },
+    { "lat": -29.3947200, "lon": -66.8321422 },
+    { "lat": -29.3932703, "lon": -66.8323844 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243328422,
+  "bounds": {
+    "minlat": -29.4092181,
+    "minlon": -66.8678593,
+    "maxlat": -29.4081823,
+    "maxlon": -66.8670335
+  },
+  "geometry": [
+    { "lat": -29.4082688, "lon": -66.8678593 },
+    { "lat": -29.4081823, "lon": -66.8676413 },
+    { "lat": -29.4082160, "lon": -66.8673968 },
+    { "lat": -29.4082540, "lon": -66.8672442 },
+    { "lat": -29.4081907, "lon": -66.8670335 },
+    { "lat": -29.4089860, "lon": -66.8671715 },
+    { "lat": -29.4092181, "lon": -66.8677430 },
+    { "lat": -29.4090831, "lon": -66.8678012 },
+    { "lat": -29.4089417, "lon": -66.8677406 },
+    { "lat": -29.4086949, "lon": -66.8676704 },
+    { "lat": -29.4084966, "lon": -66.8677309 },
+    { "lat": -29.4082688, "lon": -66.8678593 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243450116,
+  "bounds": {
+    "minlat": -29.4337226,
+    "minlon": -66.8703939,
+    "maxlat": -29.4332262,
+    "maxlon": -66.8697017
+  },
+  "geometry": [
+    { "lat": -29.4332763, "lon": -66.8703939 },
+    { "lat": -29.4332262, "lon": -66.8697424 },
+    { "lat": -29.4336705, "lon": -66.8697017 },
+    { "lat": -29.4337226, "lon": -66.8703484 },
+    { "lat": -29.4334203, "lon": -66.8703792 },
+    { "lat": -29.4332763, "lon": -66.8703939 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243498362,
+  "bounds": {
+    "minlat": -29.4318538,
+    "minlon": -66.8516962,
+    "maxlat": -29.4314845,
+    "maxlon": -66.8508914
+  },
+  "geometry": [
+    { "lat": -29.4314845, "lon": -66.8516962 },
+    { "lat": -29.4318538, "lon": -66.8516626 },
+    { "lat": -29.4318016, "lon": -66.8508914 },
+    { "lat": -29.4316681, "lon": -66.8509082 },
+    { "lat": -29.4314845, "lon": -66.8516962 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243500066,
+  "bounds": {
+    "minlat": -29.4279415,
+    "minlon": -66.8401899,
+    "maxlat": -29.4253015,
+    "maxlon": -66.8281445
+  },
+  "geometry": [
+    { "lat": -29.4254461, "lon": -66.8388994 },
+    { "lat": -29.4253015, "lon": -66.8281445 },
+    { "lat": -29.4278278, "lon": -66.8297870 },
+    { "lat": -29.4279415, "lon": -66.8399068 },
+    { "lat": -29.4253950, "lon": -66.8401899 },
+    { "lat": -29.4254461, "lon": -66.8388994 }
+  ],
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Cementerio Parque"
+  }
+},
+{
+  "type": "way",
+  "id": 243500136,
+  "bounds": {
+    "minlat": -29.4242290,
+    "minlon": -66.8305687,
+    "maxlat": -29.4235932,
+    "maxlon": -66.8298192
+  },
+  "geometry": [
+    { "lat": -29.4236244, "lon": -66.8305687 },
+    { "lat": -29.4235932, "lon": -66.8298844 },
+    { "lat": -29.4242290, "lon": -66.8298192 },
+    { "lat": -29.4242290, "lon": -66.8305199 },
+    { "lat": -29.4236244, "lon": -66.8305687 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243987398,
+  "bounds": {
+    "minlat": -29.4047802,
+    "minlon": -66.8280423,
+    "maxlat": -29.4022168,
+    "maxlon": -66.8247373
+  },
+  "geometry": [
+    { "lat": -29.4025354, "lon": -66.8280423 },
+    { "lat": -29.4025236, "lon": -66.8277302 },
+    { "lat": -29.4023879, "lon": -66.8275410 },
+    { "lat": -29.4022769, "lon": -66.8256988 },
+    { "lat": -29.4022168, "lon": -66.8248717 },
+    { "lat": -29.4027103, "lon": -66.8247373 },
+    { "lat": -29.4039854, "lon": -66.8265309 },
+    { "lat": -29.4046744, "lon": -66.8274793 },
+    { "lat": -29.4047802, "lon": -66.8276736 },
+    { "lat": -29.4045866, "lon": -66.8278418 },
+    { "lat": -29.4025354, "lon": -66.8280423 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Club Andino"
+  }
+},
+{
+  "type": "way",
+  "id": 243990537,
+  "bounds": {
+    "minlat": -29.4090011,
+    "minlon": -66.8640672,
+    "maxlat": -29.4079271,
+    "maxlon": -66.8629868
+  },
+  "geometry": [
+    { "lat": -29.4089391, "lon": -66.8640672 },
+    { "lat": -29.4090011, "lon": -66.8640131 },
+    { "lat": -29.4089391, "lon": -66.8631460 },
+    { "lat": -29.4084434, "lon": -66.8629868 },
+    { "lat": -29.4080658, "lon": -66.8631053 },
+    { "lat": -29.4079271, "lon": -66.8637793 },
+    { "lat": -29.4089391, "lon": -66.8640672 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 243991618,
+  "bounds": {
+    "minlat": -29.3939544,
+    "minlon": -66.8532627,
+    "maxlat": -29.3932543,
+    "maxlon": -66.8524420
+  },
+  "geometry": [
+    { "lat": -29.3932543, "lon": -66.8530278 },
+    { "lat": -29.3934698, "lon": -66.8524420 },
+    { "lat": -29.3939544, "lon": -66.8526769 },
+    { "lat": -29.3937389, "lon": -66.8532627 },
+    { "lat": -29.3932543, "lon": -66.8530278 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243991619,
+  "bounds": {
+    "minlat": -29.3985682,
+    "minlon": -66.8569216,
+    "maxlat": -29.3980037,
+    "maxlon": -66.8562145
+  },
+  "geometry": [
+    { "lat": -29.3980037, "lon": -66.8564601 },
+    { "lat": -29.3981017, "lon": -66.8562145 },
+    { "lat": -29.3985682, "lon": -66.8564483 },
+    { "lat": -29.3983775, "lon": -66.8569216 },
+    { "lat": -29.3980037, "lon": -66.8564601 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 243991620,
+  "bounds": {
+    "minlat": -29.3996456,
+    "minlon": -66.8556672,
+    "maxlat": -29.3986687,
+    "maxlon": -66.8545637
+  },
+  "geometry": [
+    { "lat": -29.3986687, "lon": -66.8549512 },
+    { "lat": -29.3988157, "lon": -66.8545637 },
+    { "lat": -29.3996456, "lon": -66.8555577 },
+    { "lat": -29.3996121, "lon": -66.8556672 },
+    { "lat": -29.3993518, "lon": -66.8553418 },
+    { "lat": -29.3986687, "lon": -66.8549512 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 303939649,
+  "bounds": {
+    "minlat": -29.4333096,
+    "minlon": -66.8433760,
+    "maxlat": -29.4325227,
+    "maxlon": -66.8428320
+  },
+  "geometry": [
+    { "lat": -29.4332140, "lon": -66.8433760 },
+    { "lat": -29.4333096, "lon": -66.8429066 },
+    { "lat": -29.4325227, "lon": -66.8428320 },
+    { "lat": -29.4325297, "lon": -66.8432750 },
+    { "lat": -29.4332140, "lon": -66.8433760 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 334630771,
+  "bounds": {
+    "minlat": -29.3974453,
+    "minlon": -66.8248152,
+    "maxlat": -29.3966939,
+    "maxlon": -66.8236120
+  },
+  "geometry": [
+    { "lat": -29.3968438, "lon": -66.8248152 },
+    { "lat": -29.3967729, "lon": -66.8242713 },
+    { "lat": -29.3966999, "lon": -66.8237273 },
+    { "lat": -29.3966939, "lon": -66.8236120 },
+    { "lat": -29.3967784, "lon": -66.8236531 },
+    { "lat": -29.3969044, "lon": -66.8237683 },
+    { "lat": -29.3971711, "lon": -66.8239918 },
+    { "lat": -29.3973054, "lon": -66.8241846 },
+    { "lat": -29.3973979, "lon": -66.8244092 },
+    { "lat": -29.3974453, "lon": -66.8247185 },
+    { "lat": -29.3968438, "lon": -66.8248152 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 340754172,
+  "bounds": {
+    "minlat": -29.4159639,
+    "minlon": -66.8533199,
+    "maxlat": -29.4155189,
+    "maxlon": -66.8523654
+  },
+  "geometry": [
+    { "lat": -29.4155957, "lon": -66.8533199 },
+    { "lat": -29.4159639, "lon": -66.8532786 },
+    { "lat": -29.4158959, "lon": -66.8523654 },
+    { "lat": -29.4155189, "lon": -66.8524170 },
+    { "lat": -29.4155225, "lon": -66.8524594 },
+    { "lat": -29.4155267, "lon": -66.8525087 },
+    { "lat": -29.4155957, "lon": -66.8533199 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:street": "Vélez Sarsfield",
+    "amenity": "school",
+    "name": "Escuela Castro Barros",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 415474596,
+  "bounds": {
+    "minlat": -29.4230209,
+    "minlon": -66.8596609,
+    "maxlat": -29.4227873,
+    "maxlon": -66.8595080
+  },
+  "geometry": [
+    { "lat": -29.4230209, "lon": -66.8596341 },
+    { "lat": -29.4228083, "lon": -66.8596609 },
+    { "lat": -29.4227873, "lon": -66.8595322 },
+    { "lat": -29.4229719, "lon": -66.8595080 },
+    { "lat": -29.4230209, "lon": -66.8596341 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "1117",
+    "addr:postcode": "5300",
+    "addr:street": "Avenida Facundo Quiroga",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sanatorio Rioja"
+  }
+},
+{
+  "type": "way",
+  "id": 415667106,
+  "bounds": {
+    "minlat": -29.4167838,
+    "minlon": -66.8595282,
+    "maxlat": -29.4161637,
+    "maxlon": -66.8588869
+  },
+  "geometry": [
+    { "lat": -29.4162252, "lon": -66.8595282 },
+    { "lat": -29.4167095, "lon": -66.8594664 },
+    { "lat": -29.4166762, "lon": -66.8591369 },
+    { "lat": -29.4167838, "lon": -66.8591075 },
+    { "lat": -29.4167505, "lon": -66.8588869 },
+    { "lat": -29.4161637, "lon": -66.8589987 },
+    { "lat": -29.4162252, "lon": -66.8595282 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "842",
+    "addr:postcode": "5300",
+    "addr:street": "Vélez Sarsfield",
+    "amenity": "school",
+    "building": "yes",
+    "name": "Escuela Francisco Telechea"
+  }
+},
+{
+  "type": "way",
+  "id": 415668319,
+  "bounds": {
+    "minlat": -29.4196627,
+    "minlon": -66.8560297,
+    "maxlat": -29.4194787,
+    "maxlon": -66.8557850
+  },
+  "geometry": [
+    { "lat": -29.4196627, "lon": -66.8557850 },
+    { "lat": -29.4194787, "lon": -66.8557961 },
+    { "lat": -29.4194787, "lon": -66.8560297 },
+    { "lat": -29.4195852, "lon": -66.8560130 },
+    { "lat": -29.4195836, "lon": -66.8559111 },
+    { "lat": -29.4196627, "lon": -66.8559018 },
+    { "lat": -29.4196627, "lon": -66.8557850 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Drogueria Salud Publica"
+  }
+},
+{
+  "type": "way",
+  "id": 415669195,
+  "bounds": {
+    "minlat": -29.4193192,
+    "minlon": -66.8504209,
+    "maxlat": -29.4181365,
+    "maxlon": -66.8485663
+  },
+  "geometry": [
+    { "lat": -29.4181365, "lon": -66.8496366 },
+    { "lat": -29.4190304, "lon": -66.8504209 },
+    { "lat": -29.4190617, "lon": -66.8504071 },
+    { "lat": -29.4193192, "lon": -66.8494841 },
+    { "lat": -29.4193077, "lon": -66.8494471 },
+    { "lat": -29.4183044, "lon": -66.8485663 },
+    { "lat": -29.4181365, "lon": -66.8496366 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sanatorio Colegio Medico"
+  }
+},
+{
+  "type": "way",
+  "id": 417132646,
+  "bounds": {
+    "minlat": -29.4100344,
+    "minlon": -66.8597501,
+    "maxlat": -29.4097020,
+    "maxlon": -66.8593859
+  },
+  "geometry": [
+    { "lat": -29.4100344, "lon": -66.8597156 },
+    { "lat": -29.4098740, "lon": -66.8597338 },
+    { "lat": -29.4097303, "lon": -66.8597501 },
+    { "lat": -29.4097020, "lon": -66.8594203 },
+    { "lat": -29.4100060, "lon": -66.8593859 },
+    { "lat": -29.4100216, "lon": -66.8595674 },
+    { "lat": -29.4100344, "lon": -66.8597156 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "781",
+    "addr:postcode": "5300",
+    "addr:street": "Juan Bautista Alberdi",
+    "alt_name": "Instituto Médico Quirúrgico",
+    "amenity": "hospital",
+    "description": "El Instituto Medico Quirúrgico Mercado Luna tiene una trayectoria de mas de 40 años en la ciudad de La Rioja. El Instituto Medico Quirúrgico Mercado Luna tiene una trayectoria de mas de 40 años en la ciudad de La Rioja.",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Mercado Luna Instituto Medico Quirurgico",
+    "operator": "Renata Pereira",
+    "wikidata": "Q105133240"
+  }
+},
+{
+  "type": "way",
+  "id": 422114776,
+  "bounds": {
+    "minlat": -29.4206788,
+    "minlon": -66.8472188,
+    "maxlat": -29.4205178,
+    "maxlon": -66.8471003
+  },
+  "geometry": [
+    { "lat": -29.4206788, "lon": -66.8472019 },
+    { "lat": -29.4206702, "lon": -66.8471003 },
+    { "lat": -29.4205178, "lon": -66.8471172 },
+    { "lat": -29.4205263, "lon": -66.8472188 },
+    { "lat": -29.4206788, "lon": -66.8472019 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 484616431,
+  "bounds": {
+    "minlat": -29.4485336,
+    "minlon": -66.8627684,
+    "maxlat": -29.4474488,
+    "maxlon": -66.8614969
+  },
+  "geometry": [
+    { "lat": -29.4474488, "lon": -66.8624191 },
+    { "lat": -29.4477677, "lon": -66.8614969 },
+    { "lat": -29.4485336, "lon": -66.8618462 },
+    { "lat": -29.4482147, "lon": -66.8627684 },
+    { "lat": -29.4474488, "lon": -66.8624191 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Cardón",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 408 Faldeo del Velasco Sur",
+    "official_name": "Escuela Nº 408 Faldeo del V. Sur",
+    "operator:type": "public",
+    "ref:cue": "460082200"
+  }
+},
+{
+  "type": "way",
+  "id": 484741208,
+  "bounds": {
+    "minlat": -29.4481090,
+    "minlon": -66.8621090,
+    "maxlat": -29.4479071,
+    "maxlon": -66.8620057
+  },
+  "geometry": [
+    { "lat": -29.4479071, "lon": -66.8620996 },
+    { "lat": -29.4479104, "lon": -66.8620057 },
+    { "lat": -29.4481090, "lon": -66.8620151 },
+    { "lat": -29.4481056, "lon": -66.8621090 },
+    { "lat": -29.4479071, "lon": -66.8620996 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "isced:level": "1",
+    "max_age": "13",
+    "min_age": "6",
+    "name": "Escuela Primaria Nº 408"
+  }
+},
+{
+  "type": "way",
+  "id": 498128089,
+  "bounds": {
+    "minlat": -29.4158176,
+    "minlon": -66.8519269,
+    "maxlat": -29.4154791,
+    "maxlon": -66.8511802
+  },
+  "geometry": [
+    { "lat": -29.4155573, "lon": -66.8519269 },
+    { "lat": -29.4154791, "lon": -66.8512312 },
+    { "lat": -29.4157384, "lon": -66.8511802 },
+    { "lat": -29.4158176, "lon": -66.8518788 },
+    { "lat": -29.4155573, "lon": -66.8519269 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "226",
+    "addr:postcode": "5300",
+    "addr:street": "Benjamín De La Vega",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Colegio Privado William Morris"
+  }
+},
+{
+  "type": "way",
+  "id": 547173022,
+  "bounds": {
+    "minlat": -29.4062115,
+    "minlon": -66.8449740,
+    "maxlat": -29.4055856,
+    "maxlon": -66.8442241
+  },
+  "geometry": [
+    { "lat": -29.4059185, "lon": -66.8449417 },
+    { "lat": -29.4056675, "lon": -66.8447908 },
+    { "lat": -29.4056206, "lon": -66.8447067 },
+    { "lat": -29.4055856, "lon": -66.8446058 },
+    { "lat": -29.4055959, "lon": -66.8445376 },
+    { "lat": -29.4056154, "lon": -66.8444694 },
+    { "lat": -29.4056691, "lon": -66.8443882 },
+    { "lat": -29.4057297, "lon": -66.8443354 },
+    { "lat": -29.4057862, "lon": -66.8442879 },
+    { "lat": -29.4058689, "lon": -66.8442448 },
+    { "lat": -29.4059219, "lon": -66.8442241 },
+    { "lat": -29.4059887, "lon": -66.8442387 },
+    { "lat": -29.4060425, "lon": -66.8442627 },
+    { "lat": -29.4060993, "lon": -66.8443204 },
+    { "lat": -29.4061435, "lon": -66.8444135 },
+    { "lat": -29.4061922, "lon": -66.8445653 },
+    { "lat": -29.4062115, "lon": -66.8447400 },
+    { "lat": -29.4061903, "lon": -66.8448328 },
+    { "lat": -29.4061328, "lon": -66.8449199 },
+    { "lat": -29.4060553, "lon": -66.8449682 },
+    { "lat": -29.4059842, "lon": -66.8449740 },
+    { "lat": -29.4059185, "lon": -66.8449417 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de las Americas"
+  }
+},
+{
+  "type": "way",
+  "id": 547173031,
+  "bounds": {
+    "minlat": -29.4201852,
+    "minlon": -66.8265867,
+    "maxlat": -29.4188354,
+    "maxlon": -66.8251762
+  },
+  "geometry": [
+    { "lat": -29.4189767, "lon": -66.8265867 },
+    { "lat": -29.4188354, "lon": -66.8251762 },
+    { "lat": -29.4201112, "lon": -66.8257597 },
+    { "lat": -29.4201852, "lon": -66.8264012 },
+    { "lat": -29.4189767, "lon": -66.8265867 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 547173034,
+  "bounds": {
+    "minlat": -29.4384503,
+    "minlon": -66.8364192,
+    "maxlat": -29.4378037,
+    "maxlon": -66.8356760
+  },
+  "geometry": [
+    { "lat": -29.4384004, "lon": -66.8358476 },
+    { "lat": -29.4383263, "lon": -66.8357546 },
+    { "lat": -29.4382295, "lon": -66.8356951 },
+    { "lat": -29.4381209, "lon": -66.8356760 },
+    { "lat": -29.4380130, "lon": -66.8356995 },
+    { "lat": -29.4379181, "lon": -66.8357628 },
+    { "lat": -29.4378468, "lon": -66.8358588 },
+    { "lat": -29.4378075, "lon": -66.8359765 },
+    { "lat": -29.4378037, "lon": -66.8360967 },
+    { "lat": -29.4378334, "lon": -66.8362120 },
+    { "lat": -29.4378935, "lon": -66.8363105 },
+    { "lat": -29.4379777, "lon": -66.8363821 },
+    { "lat": -29.4380774, "lon": -66.8364192 },
+    { "lat": -29.4381821, "lon": -66.8364180 },
+    { "lat": -29.4382811, "lon": -66.8363787 },
+    { "lat": -29.4383641, "lon": -66.8363053 },
+    { "lat": -29.4384225, "lon": -66.8362055 },
+    { "lat": -29.4384503, "lon": -66.8360895 },
+    { "lat": -29.4384434, "lon": -66.8359636 },
+    { "lat": -29.4384004, "lon": -66.8358476 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 547248744,
+  "bounds": {
+    "minlat": -29.3978093,
+    "minlon": -66.8351535,
+    "maxlat": -29.3964538,
+    "maxlon": -66.8340116
+  },
+  "geometry": [
+    { "lat": -29.3978093, "lon": -66.8349991 },
+    { "lat": -29.3977078, "lon": -66.8340116 },
+    { "lat": -29.3964538, "lon": -66.8341825 },
+    { "lat": -29.3965473, "lon": -66.8351535 },
+    { "lat": -29.3967243, "lon": -66.8351333 },
+    { "lat": -29.3978093, "lon": -66.8349991 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Sacerdote Padre Armando Amirati"
+  }
+},
+{
+  "type": "way",
+  "id": 559287045,
+  "bounds": {
+    "minlat": -29.4452843,
+    "minlon": -66.8708031,
+    "maxlat": -29.4442758,
+    "maxlon": -66.8696450
+  },
+  "geometry": [
+    { "lat": -29.4443449, "lon": -66.8705509 },
+    { "lat": -29.4449427, "lon": -66.8708031 },
+    { "lat": -29.4452843, "lon": -66.8698224 },
+    { "lat": -29.4448492, "lon": -66.8696450 },
+    { "lat": -29.4443083, "lon": -66.8697150 },
+    { "lat": -29.4442758, "lon": -66.8697664 },
+    { "lat": -29.4443449, "lon": -66.8705509 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 559287046,
+  "bounds": {
+    "minlat": -29.4450099,
+    "minlon": -66.8611819,
+    "maxlat": -29.4432978,
+    "maxlon": -66.8596922
+  },
+  "geometry": [
+    { "lat": -29.4434442, "lon": -66.8611819 },
+    { "lat": -29.4433710, "lon": -66.8611072 },
+    { "lat": -29.4432978, "lon": -66.8601265 },
+    { "lat": -29.4433629, "lon": -66.8600145 },
+    { "lat": -29.4436272, "lon": -66.8596922 },
+    { "lat": -29.4437289, "lon": -66.8597062 },
+    { "lat": -29.4450099, "lon": -66.8602433 },
+    { "lat": -29.4449896, "lon": -66.8603180 },
+    { "lat": -29.4447131, "lon": -66.8611633 },
+    { "lat": -29.4446480, "lon": -66.8611633 },
+    { "lat": -29.4443227, "lon": -66.8610232 },
+    { "lat": -29.4434442, "lon": -66.8611819 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 559287052,
+  "bounds": {
+    "minlat": -29.4328774,
+    "minlon": -66.8507464,
+    "maxlat": -29.4317081,
+    "maxlon": -66.8498544
+  },
+  "geometry": [
+    { "lat": -29.4317081, "lon": -66.8507464 },
+    { "lat": -29.4318850, "lon": -66.8499665 },
+    { "lat": -29.4328347, "lon": -66.8498544 },
+    { "lat": -29.4328774, "lon": -66.8506203 },
+    { "lat": -29.4317081, "lon": -66.8507464 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 559766311,
+  "bounds": {
+    "minlat": -29.4628549,
+    "minlon": -66.8745447,
+    "maxlat": -29.4616656,
+    "maxlon": -66.8733738
+  },
+  "geometry": [
+    { "lat": -29.4616656, "lon": -66.8738617 },
+    { "lat": -29.4619735, "lon": -66.8745366 },
+    { "lat": -29.4623841, "lon": -66.8742926 },
+    { "lat": -29.4624903, "lon": -66.8745447 },
+    { "lat": -29.4628549, "lon": -66.8743130 },
+    { "lat": -29.4624302, "lon": -66.8733738 },
+    { "lat": -29.4616656, "lon": -66.8738617 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Carlos Peñaloza",
+    "amenity": "school",
+    "name": "Colegio Provincial 14",
+    "operator:type": "public",
+    "ref:cue": "460083800"
+  }
+},
+{
+  "type": "way",
+  "id": 559766312,
+  "bounds": {
+    "minlat": -29.4707290,
+    "minlon": -66.8703951,
+    "maxlat": -29.4697623,
+    "maxlon": -66.8687161
+  },
+  "geometry": [
+    { "lat": -29.4697623, "lon": -66.8702449 },
+    { "lat": -29.4698230, "lon": -66.8703415 },
+    { "lat": -29.4706309, "lon": -66.8703951 },
+    { "lat": -29.4707290, "lon": -66.8689897 },
+    { "lat": -29.4700658, "lon": -66.8687161 },
+    { "lat": -29.4698744, "lon": -66.8688395 },
+    { "lat": -29.4697623, "lon": -66.8702449 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Rino Bolognese",
+    "amenity": "school",
+    "name": "Escuela 410",
+    "operator:type": "public",
+    "ref:cue": "460083200"
+  }
+},
+{
+  "type": "way",
+  "id": 575378007,
+  "bounds": {
+    "minlat": -29.3899109,
+    "minlon": -66.8407452,
+    "maxlat": -29.3884619,
+    "maxlon": -66.8399674
+  },
+  "geometry": [
+    { "lat": -29.3885217, "lon": -66.8403641 },
+    { "lat": -29.3884619, "lon": -66.8400317 },
+    { "lat": -29.3888662, "lon": -66.8400881 },
+    { "lat": -29.3888592, "lon": -66.8399674 },
+    { "lat": -29.3898828, "lon": -66.8402544 },
+    { "lat": -29.3899109, "lon": -66.8407452 },
+    { "lat": -29.3885217, "lon": -66.8403641 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Centro Vecinal Pozo De Vargas"
+  }
+},
+{
+  "type": "way",
+  "id": 614232084,
+  "bounds": {
+    "minlat": -29.4637529,
+    "minlon": -66.8670188,
+    "maxlat": -29.4635999,
+    "maxlon": -66.8668016
+  },
+  "geometry": [
+    { "lat": -29.4635999, "lon": -66.8668713 },
+    { "lat": -29.4637108, "lon": -66.8668016 },
+    { "lat": -29.4637517, "lon": -66.8668874 },
+    { "lat": -29.4637202, "lon": -66.8669075 },
+    { "lat": -29.4637529, "lon": -66.8669786 },
+    { "lat": -29.4636828, "lon": -66.8670188 },
+    { "lat": -29.4636489, "lon": -66.8669397 },
+    { "lat": -29.4636326, "lon": -66.8669451 },
+    { "lat": -29.4635999, "lon": -66.8668713 }
+  ],
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 742500672,
+  "bounds": {
+    "minlat": -29.4510147,
+    "minlon": -66.8813958,
+    "maxlat": -29.4498823,
+    "maxlon": -66.8803251
+  },
+  "geometry": [
+    { "lat": -29.4501433, "lon": -66.8813958 },
+    { "lat": -29.4510147, "lon": -66.8809138 },
+    { "lat": -29.4507726, "lon": -66.8803251 },
+    { "lat": -29.4498823, "lon": -66.8807907 },
+    { "lat": -29.4501433, "lon": -66.8813958 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela Primaria 416"
+  }
+},
+{
+  "type": "way",
+  "id": 742500673,
+  "bounds": {
+    "minlat": -29.4513480,
+    "minlon": -66.8822924,
+    "maxlat": -29.4498598,
+    "maxlon": -66.8809091
+  },
+  "geometry": [
+    { "lat": -29.4498598, "lon": -66.8816141 },
+    { "lat": -29.4501729, "lon": -66.8822924 },
+    { "lat": -29.4510961, "lon": -66.8817327 },
+    { "lat": -29.4513480, "lon": -66.8815863 },
+    { "lat": -29.4510300, "lon": -66.8809091 },
+    { "lat": -29.4498598, "lon": -66.8816141 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela Secundaria"
+  }
+},
+{
+  "type": "way",
+  "id": 775027572,
+  "bounds": {
+    "minlat": -29.4539969,
+    "minlon": -66.8646817,
+    "maxlat": -29.4533836,
+    "maxlon": -66.8640022
+  },
+  "geometry": [
+    { "lat": -29.4538336, "lon": -66.8646817 },
+    { "lat": -29.4533836, "lon": -66.8644729 },
+    { "lat": -29.4535347, "lon": -66.8640022 },
+    { "lat": -29.4539969, "lon": -66.8641933 },
+    { "lat": -29.4538336, "lon": -66.8646817 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 775027573,
+  "bounds": {
+    "minlat": -29.4524745,
+    "minlon": -66.8645083,
+    "maxlat": -29.4519568,
+    "maxlon": -66.8634677
+  },
+  "geometry": [
+    { "lat": -29.4524745, "lon": -66.8635421 },
+    { "lat": -29.4522865, "lon": -66.8634677 },
+    { "lat": -29.4519568, "lon": -66.8644092 },
+    { "lat": -29.4521848, "lon": -66.8645083 },
+    { "lat": -29.4524745, "lon": -66.8635421 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 775027580,
+  "bounds": {
+    "minlat": -29.4464675,
+    "minlon": -66.8867542,
+    "maxlat": -29.4456396,
+    "maxlon": -66.8863169
+  },
+  "geometry": [
+    { "lat": -29.4456396, "lon": -66.8863169 },
+    { "lat": -29.4464385, "lon": -66.8864215 },
+    { "lat": -29.4464675, "lon": -66.8867542 },
+    { "lat": -29.4456644, "lon": -66.8866449 },
+    { "lat": -29.4456396, "lon": -66.8863169 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 775043419,
+  "bounds": {
+    "minlat": -29.4066095,
+    "minlon": -66.8409989,
+    "maxlat": -29.4063268,
+    "maxlon": -66.8392125
+  },
+  "geometry": [
+    { "lat": -29.4065511, "lon": -66.8392125 },
+    { "lat": -29.4065978, "lon": -66.8400440 },
+    { "lat": -29.4066095, "lon": -66.8404624 },
+    { "lat": -29.4065908, "lon": -66.8407038 },
+    { "lat": -29.4065581, "lon": -66.8409881 },
+    { "lat": -29.4063408, "lon": -66.8409989 },
+    { "lat": -29.4064343, "lon": -66.8403980 },
+    { "lat": -29.4063992, "lon": -66.8398267 },
+    { "lat": -29.4063268, "lon": -66.8392420 },
+    { "lat": -29.4065511, "lon": -66.8392125 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 775320284,
+  "bounds": {
+    "minlat": -29.3940311,
+    "minlon": -66.8471513,
+    "maxlat": -29.3935102,
+    "maxlon": -66.8465227
+  },
+  "geometry": [
+    { "lat": -29.3935102, "lon": -66.8465227 },
+    { "lat": -29.3940311, "lon": -66.8470589 },
+    { "lat": -29.3935854, "lon": -66.8471513 },
+    { "lat": -29.3935102, "lon": -66.8465227 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 775455231,
+  "bounds": {
+    "minlat": -29.4162479,
+    "minlon": -66.8895421,
+    "maxlat": -29.4157686,
+    "maxlon": -66.8888838
+  },
+  "geometry": [
+    { "lat": -29.4162479, "lon": -66.8895421 },
+    { "lat": -29.4157916, "lon": -66.8894076 },
+    { "lat": -29.4157686, "lon": -66.8893762 },
+    { "lat": -29.4158741, "lon": -66.8889152 },
+    { "lat": -29.4158893, "lon": -66.8888916 },
+    { "lat": -29.4159211, "lon": -66.8888838 },
+    { "lat": -29.4161917, "lon": -66.8894345 },
+    { "lat": -29.4162479, "lon": -66.8895421 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 775455250,
+  "bounds": {
+    "minlat": -29.3923179,
+    "minlon": -66.8535681,
+    "maxlat": -29.3918272,
+    "maxlon": -66.8529700
+  },
+  "geometry": [
+    { "lat": -29.3923179, "lon": -66.8532462 },
+    { "lat": -29.3918622, "lon": -66.8529700 },
+    { "lat": -29.3918272, "lon": -66.8530638 },
+    { "lat": -29.3919977, "lon": -66.8532972 },
+    { "lat": -29.3921941, "lon": -66.8535681 },
+    { "lat": -29.3923179, "lon": -66.8532462 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 818492357,
+  "bounds": {
+    "minlat": -29.4116360,
+    "minlon": -66.8884087,
+    "maxlat": -29.4110968,
+    "maxlon": -66.8874671
+  },
+  "geometry": [
+    { "lat": -29.4110968, "lon": -66.8878797 },
+    { "lat": -29.4111871, "lon": -66.8874671 },
+    { "lat": -29.4116360, "lon": -66.8876101 },
+    { "lat": -29.4114692, "lon": -66.8884087 },
+    { "lat": -29.4111601, "lon": -66.8883199 },
+    { "lat": -29.4112333, "lon": -66.8879230 },
+    { "lat": -29.4110968, "lon": -66.8878797 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "complejo B° Jose Rucci"
+  }
+},
+{
+  "type": "way",
+  "id": 830221066,
+  "bounds": {
+    "minlat": -29.4080281,
+    "minlon": -66.8901686,
+    "maxlat": -29.4076987,
+    "maxlon": -66.8896117
+  },
+  "geometry": [
+    { "lat": -29.4078900, "lon": -66.8901686 },
+    { "lat": -29.4076987, "lon": -66.8901199 },
+    { "lat": -29.4077802, "lon": -66.8896117 },
+    { "lat": -29.4080281, "lon": -66.8896686 },
+    { "lat": -29.4079502, "lon": -66.8899328 },
+    { "lat": -29.4078900, "lon": -66.8901686 }
+  ],
+  "tags": {
+    "addr:city": "La rioja",
+    "addr:housenumber": "Km5 1/2",
+    "addr:postcode": "5300",
+    "addr:street": "Avenida Juan Ramírez de Velazco",
+    "fixme": "plantas, pastos, pisos",
+    "leisure": "park",
+    "name": "skatepark",
+    "opening_hours": "24/7",
+    "operator": "municipalidad"
+  }
+},
+{
+  "type": "way",
+  "id": 867155224,
+  "bounds": {
+    "minlat": -29.4054926,
+    "minlon": -66.8668920,
+    "maxlat": -29.4051017,
+    "maxlon": -66.8664270
+  },
+  "geometry": [
+    { "lat": -29.4051017, "lon": -66.8666579 },
+    { "lat": -29.4053198, "lon": -66.8664270 },
+    { "lat": -29.4054926, "lon": -66.8666481 },
+    { "lat": -29.4052915, "lon": -66.8668920 },
+    { "lat": -29.4051017, "lon": -66.8666579 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 867155225,
+  "bounds": {
+    "minlat": -29.4059317,
+    "minlon": -66.8665603,
+    "maxlat": -29.4053878,
+    "maxlon": -66.8660661
+  },
+  "geometry": [
+    { "lat": -29.4055408, "lon": -66.8665603 },
+    { "lat": -29.4053878, "lon": -66.8663913 },
+    { "lat": -29.4056541, "lon": -66.8660661 },
+    { "lat": -29.4057249, "lon": -66.8661019 },
+    { "lat": -29.4059317, "lon": -66.8661604 },
+    { "lat": -29.4055408, "lon": -66.8665603 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 867155230,
+  "bounds": {
+    "minlat": -29.3850689,
+    "minlon": -66.8521367,
+    "maxlat": -29.3845067,
+    "maxlon": -66.8510978
+  },
+  "geometry": [
+    { "lat": -29.3846343, "lon": -66.8521367 },
+    { "lat": -29.3845067, "lon": -66.8520420 },
+    { "lat": -29.3849330, "lon": -66.8510978 },
+    { "lat": -29.3850689, "lon": -66.8511689 },
+    { "lat": -29.3846343, "lon": -66.8521367 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 867155231,
+  "bounds": {
+    "minlat": -29.3855538,
+    "minlon": -66.8510341,
+    "maxlat": -29.3850084,
+    "maxlon": -66.8500290
+  },
+  "geometry": [
+    { "lat": -29.3851360, "lon": -66.8510341 },
+    { "lat": -29.3850084, "lon": -66.8509393 },
+    { "lat": -29.3854187, "lon": -66.8500290 },
+    { "lat": -29.3855538, "lon": -66.8501094 },
+    { "lat": -29.3851360, "lon": -66.8510341 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 867155232,
+  "bounds": {
+    "minlat": -29.3860467,
+    "minlon": -66.8500262,
+    "maxlat": -29.3854537,
+    "maxlon": -66.8489235
+  },
+  "geometry": [
+    { "lat": -29.3855938, "lon": -66.8500262 },
+    { "lat": -29.3854537, "lon": -66.8499486 },
+    { "lat": -29.3859141, "lon": -66.8489235 },
+    { "lat": -29.3860467, "lon": -66.8490211 },
+    { "lat": -29.3855938, "lon": -66.8500262 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 867479555,
+  "bounds": {
+    "minlat": -29.4303425,
+    "minlon": -66.8832459,
+    "maxlat": -29.4287859,
+    "maxlon": -66.8823880
+  },
+  "geometry": [
+    { "lat": -29.4303425, "lon": -66.8826189 },
+    { "lat": -29.4288003, "lon": -66.8823880 },
+    { "lat": -29.4287859, "lon": -66.8825337 },
+    { "lat": -29.4290565, "lon": -66.8825832 },
+    { "lat": -29.4302012, "lon": -66.8832459 },
+    { "lat": -29.4303425, "lon": -66.8826189 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 867479608,
+  "bounds": {
+    "minlat": -29.4409314,
+    "minlon": -66.8448029,
+    "maxlat": -29.4401384,
+    "maxlon": -66.8433636
+  },
+  "geometry": [
+    { "lat": -29.4401384, "lon": -66.8448029 },
+    { "lat": -29.4408265, "lon": -66.8433636 },
+    { "lat": -29.4409314, "lon": -66.8447207 },
+    { "lat": -29.4401384, "lon": -66.8448029 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 867592239,
+  "bounds": {
+    "minlat": -29.4424577,
+    "minlon": -66.8614265,
+    "maxlat": -29.4418410,
+    "maxlon": -66.8608577
+  },
+  "geometry": [
+    { "lat": -29.4424577, "lon": -66.8613401 },
+    { "lat": -29.4419017, "lon": -66.8614265 },
+    { "lat": -29.4418410, "lon": -66.8609497 },
+    { "lat": -29.4424018, "lon": -66.8608577 },
+    { "lat": -29.4424577, "lon": -66.8613401 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 900969581,
+  "bounds": {
+    "minlat": -29.4007240,
+    "minlon": -66.8230760,
+    "maxlat": -29.4001701,
+    "maxlon": -66.8225637
+  },
+  "geometry": [
+    { "lat": -29.4002152, "lon": -66.8230760 },
+    { "lat": -29.4001701, "lon": -66.8227301 },
+    { "lat": -29.4005203, "lon": -66.8225637 },
+    { "lat": -29.4007240, "lon": -66.8229102 },
+    { "lat": -29.4002152, "lon": -66.8230760 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 903445911,
+  "bounds": {
+    "minlat": -29.3887582,
+    "minlon": -66.8231547,
+    "maxlat": -29.3880442,
+    "maxlon": -66.8219896
+  },
+  "geometry": [
+    { "lat": -29.3881816, "lon": -66.8231547 },
+    { "lat": -29.3880442, "lon": -66.8220873 },
+    { "lat": -29.3886210, "lon": -66.8219896 },
+    { "lat": -29.3887582, "lon": -66.8230570 },
+    { "lat": -29.3881816, "lon": -66.8231547 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 903445913,
+  "bounds": {
+    "minlat": -29.3894255,
+    "minlon": -66.8230380,
+    "maxlat": -29.3887115,
+    "maxlon": -66.8218729
+  },
+  "geometry": [
+    { "lat": -29.3888489, "lon": -66.8230380 },
+    { "lat": -29.3887115, "lon": -66.8219706 },
+    { "lat": -29.3892883, "lon": -66.8218729 },
+    { "lat": -29.3894255, "lon": -66.8229403 },
+    { "lat": -29.3888489, "lon": -66.8230380 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 903615903,
+  "bounds": {
+    "minlat": -29.4012538,
+    "minlon": -66.8281424,
+    "maxlat": -29.4010686,
+    "maxlon": -66.8278179
+  },
+  "geometry": [
+    { "lat": -29.4011083, "lon": -66.8281424 },
+    { "lat": -29.4010686, "lon": -66.8278367 },
+    { "lat": -29.4011329, "lon": -66.8278273 },
+    { "lat": -29.4011499, "lon": -66.8279382 },
+    { "lat": -29.4011796, "lon": -66.8279332 },
+    { "lat": -29.4011621, "lon": -66.8278246 },
+    { "lat": -29.4012065, "lon": -66.8278179 },
+    { "lat": -29.4012538, "lon": -66.8281228 },
+    { "lat": -29.4012091, "lon": -66.8281298 },
+    { "lat": -29.4011883, "lon": -66.8280060 },
+    { "lat": -29.4011623, "lon": -66.8280101 },
+    { "lat": -29.4011798, "lon": -66.8281298 },
+    { "lat": -29.4011083, "lon": -66.8281424 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "building": "hospital",
+    "building:levels": "1",
+    "height": "3.5"
+  }
+},
+{
+  "type": "way",
+  "id": 904179956,
+  "bounds": {
+    "minlat": -29.3959393,
+    "minlon": -66.8264172,
+    "maxlat": -29.3955719,
+    "maxlon": -66.8260119
+  },
+  "geometry": [
+    { "lat": -29.3956167, "lon": -66.8264172 },
+    { "lat": -29.3955719, "lon": -66.8260697 },
+    { "lat": -29.3958951, "lon": -66.8260119 },
+    { "lat": -29.3959393, "lon": -66.8263626 },
+    { "lat": -29.3956167, "lon": -66.8264172 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906049252,
+  "bounds": {
+    "minlat": -29.3899320,
+    "minlon": -66.8287646,
+    "maxlat": -29.3897506,
+    "maxlon": -66.8285175
+  },
+  "geometry": [
+    { "lat": -29.3898258, "lon": -66.8287646 },
+    { "lat": -29.3898147, "lon": -66.8286811 },
+    { "lat": -29.3897642, "lon": -66.8286865 },
+    { "lat": -29.3897506, "lon": -66.8285397 },
+    { "lat": -29.3899014, "lon": -66.8285175 },
+    { "lat": -29.3899320, "lon": -66.8287460 },
+    { "lat": -29.3898258, "lon": -66.8287646 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 906049256,
+  "bounds": {
+    "minlat": -29.3899927,
+    "minlon": -66.8275875,
+    "maxlat": -29.3898768,
+    "maxlon": -66.8274631
+  },
+  "geometry": [
+    { "lat": -29.3898768, "lon": -66.8274809 },
+    { "lat": -29.3898910, "lon": -66.8275875 },
+    { "lat": -29.3899927, "lon": -66.8275698 },
+    { "lat": -29.3899786, "lon": -66.8274631 },
+    { "lat": -29.3898768, "lon": -66.8274809 }
+  ],
+  "tags": {
+    "amenity": "police",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906049258,
+  "bounds": {
+    "minlat": -29.3900182,
+    "minlon": -66.8277664,
+    "maxlat": -29.3898910,
+    "maxlon": -66.8275698
+  },
+  "geometry": [
+    { "lat": -29.3899927, "lon": -66.8275698 },
+    { "lat": -29.3900182, "lon": -66.8277455 },
+    { "lat": -29.3899193, "lon": -66.8277664 },
+    { "lat": -29.3898910, "lon": -66.8275875 },
+    { "lat": -29.3899927, "lon": -66.8275698 }
+  ],
+  "tags": {
+    "amenity": "police",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 908281953,
+  "bounds": {
+    "minlat": -29.3944568,
+    "minlon": -66.8304628,
+    "maxlat": -29.3940126,
+    "maxlon": -66.8300673
+  },
+  "geometry": [
+    { "lat": -29.3940126, "lon": -66.8301035 },
+    { "lat": -29.3940188, "lon": -66.8301603 },
+    { "lat": -29.3940430, "lon": -66.8301558 },
+    { "lat": -29.3940540, "lon": -66.8302331 },
+    { "lat": -29.3940964, "lon": -66.8302252 },
+    { "lat": -29.3940988, "lon": -66.8302423 },
+    { "lat": -29.3941845, "lon": -66.8302263 },
+    { "lat": -29.3941752, "lon": -66.8301610 },
+    { "lat": -29.3941859, "lon": -66.8301590 },
+    { "lat": -29.3941897, "lon": -66.8301861 },
+    { "lat": -29.3942167, "lon": -66.8301811 },
+    { "lat": -29.3942563, "lon": -66.8304628 },
+    { "lat": -29.3943562, "lon": -66.8304443 },
+    { "lat": -29.3943367, "lon": -66.8303056 },
+    { "lat": -29.3943535, "lon": -66.8303024 },
+    { "lat": -29.3943724, "lon": -66.8304368 },
+    { "lat": -29.3944568, "lon": -66.8304212 },
+    { "lat": -29.3944093, "lon": -66.8300817 },
+    { "lat": -29.3943301, "lon": -66.8300963 },
+    { "lat": -29.3943498, "lon": -66.8302369 },
+    { "lat": -29.3943242, "lon": -66.8302417 },
+    { "lat": -29.3943044, "lon": -66.8301004 },
+    { "lat": -29.3942266, "lon": -66.8301149 },
+    { "lat": -29.3942231, "lon": -66.8300673 },
+    { "lat": -29.3941931, "lon": -66.8300736 },
+    { "lat": -29.3941968, "lon": -66.8301166 },
+    { "lat": -29.3941103, "lon": -66.8301327 },
+    { "lat": -29.3941053, "lon": -66.8300973 },
+    { "lat": -29.3940812, "lon": -66.8301018 },
+    { "lat": -29.3940794, "lon": -66.8300907 },
+    { "lat": -29.3940126, "lon": -66.8301035 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "building": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 947077043,
+  "bounds": {
+    "minlat": -29.4539827,
+    "minlon": -66.8501990,
+    "maxlat": -29.4535563,
+    "maxlon": -66.8497023
+  },
+  "geometry": [
+    { "lat": -29.4535563, "lon": -66.8501990 },
+    { "lat": -29.4539827, "lon": -66.8501804 },
+    { "lat": -29.4536638, "lon": -66.8497023 },
+    { "lat": -29.4535563, "lon": -66.8501990 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza La Tomasa"
+  }
+},
+{
+  "type": "way",
+  "id": 947077050,
+  "bounds": {
+    "minlat": -29.4587896,
+    "minlon": -66.8500382,
+    "maxlat": -29.4579886,
+    "maxlon": -66.8487243
+  },
+  "geometry": [
+    { "lat": -29.4579886, "lon": -66.8499668 },
+    { "lat": -29.4580290, "lon": -66.8487243 },
+    { "lat": -29.4587896, "lon": -66.8487597 },
+    { "lat": -29.4587561, "lon": -66.8500382 },
+    { "lat": -29.4579886, "lon": -66.8499668 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Santa Laura Montoya"
+  }
+},
+{
+  "type": "way",
+  "id": 947941308,
+  "bounds": {
+    "minlat": -29.3814661,
+    "minlon": -66.8601993,
+    "maxlat": -29.3813920,
+    "maxlon": -66.8600960
+  },
+  "geometry": [
+    { "lat": -29.3813920, "lon": -66.8601733 },
+    { "lat": -29.3814412, "lon": -66.8601993 },
+    { "lat": -29.3814661, "lon": -66.8601677 },
+    { "lat": -29.3814052, "lon": -66.8600960 },
+    { "lat": -29.3813920, "lon": -66.8601733 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 949129001,
+  "bounds": {
+    "minlat": -29.4053732,
+    "minlon": -66.7962788,
+    "maxlat": -29.4051300,
+    "maxlon": -66.7960183
+  },
+  "geometry": [
+    { "lat": -29.4051308, "lon": -66.7962628 },
+    { "lat": -29.4053732, "lon": -66.7962788 },
+    { "lat": -29.4053449, "lon": -66.7960183 },
+    { "lat": -29.4051300, "lon": -66.7960511 },
+    { "lat": -29.4051304, "lon": -66.7961469 },
+    { "lat": -29.4051308, "lon": -66.7962628 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 949437518,
+  "bounds": {
+    "minlat": -29.4676736,
+    "minlon": -66.8685888,
+    "maxlat": -29.4672331,
+    "maxlon": -66.8671058
+  },
+  "geometry": [
+    { "lat": -29.4672331, "lon": -66.8683322 },
+    { "lat": -29.4672336, "lon": -66.8683891 },
+    { "lat": -29.4672486, "lon": -66.8684693 },
+    { "lat": -29.4672712, "lon": -66.8685405 },
+    { "lat": -29.4673545, "lon": -66.8685786 },
+    { "lat": -29.4673923, "lon": -66.8685888 },
+    { "lat": -29.4674371, "lon": -66.8685829 },
+    { "lat": -29.4675173, "lon": -66.8685603 },
+    { "lat": -29.4675445, "lon": -66.8685113 },
+    { "lat": -29.4675707, "lon": -66.8684314 },
+    { "lat": -29.4675964, "lon": -66.8683208 },
+    { "lat": -29.4676736, "lon": -66.8671525 },
+    { "lat": -29.4673109, "lon": -66.8671058 },
+    { "lat": -29.4672331, "lon": -66.8683322 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Inmigrante Italianos"
+  }
+},
+{
+  "type": "way",
+  "id": 949437520,
+  "bounds": {
+    "minlat": -29.4707911,
+    "minlon": -66.8717733,
+    "maxlat": -29.4696067,
+    "maxlon": -66.8704577
+  },
+  "geometry": [
+    { "lat": -29.4696067, "lon": -66.8716515 },
+    { "lat": -29.4707911, "lon": -66.8717733 },
+    { "lat": -29.4707402, "lon": -66.8707433 },
+    { "lat": -29.4705677, "lon": -66.8705007 },
+    { "lat": -29.4697756, "lon": -66.8704577 },
+    { "lat": -29.4696067, "lon": -66.8716515 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 949437521,
+  "bounds": {
+    "minlat": -29.4706896,
+    "minlon": -66.8734830,
+    "maxlat": -29.4694901,
+    "maxlon": -66.8717614
+  },
+  "geometry": [
+    { "lat": -29.4696149, "lon": -66.8733868 },
+    { "lat": -29.4706896, "lon": -66.8734830 },
+    { "lat": -29.4706633, "lon": -66.8718732 },
+    { "lat": -29.4695993, "lon": -66.8717614 },
+    { "lat": -29.4694901, "lon": -66.8733756 },
+    { "lat": -29.4696149, "lon": -66.8733868 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 949437539,
+  "bounds": {
+    "minlat": -29.4787256,
+    "minlon": -66.8913126,
+    "maxlat": -29.4769999,
+    "maxlon": -66.8897130
+  },
+  "geometry": [
+    { "lat": -29.4772734, "lon": -66.8912863 },
+    { "lat": -29.4787256, "lon": -66.8913126 },
+    { "lat": -29.4782753, "lon": -66.8897130 },
+    { "lat": -29.4769999, "lon": -66.8901191 },
+    { "lat": -29.4772734, "lon": -66.8912863 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 949437540,
+  "bounds": {
+    "minlat": -29.4792818,
+    "minlon": -66.8942832,
+    "maxlat": -29.4778673,
+    "maxlon": -66.8913126
+  },
+  "geometry": [
+    { "lat": -29.4778673, "lon": -66.8942832 },
+    { "lat": -29.4792818, "lon": -66.8942311 },
+    { "lat": -29.4787256, "lon": -66.8913126 },
+    { "lat": -29.4779592, "lon": -66.8913308 },
+    { "lat": -29.4779126, "lon": -66.8933590 },
+    { "lat": -29.4778907, "lon": -66.8942278 },
+    { "lat": -29.4778673, "lon": -66.8942832 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 949437543,
+  "bounds": {
+    "minlat": -29.4753002,
+    "minlon": -66.8866016,
+    "maxlat": -29.4738133,
+    "maxlon": -66.8851569
+  },
+  "geometry": [
+    { "lat": -29.4740741, "lon": -66.8866016 },
+    { "lat": -29.4753002, "lon": -66.8861977 },
+    { "lat": -29.4750548, "lon": -66.8851569 },
+    { "lat": -29.4738133, "lon": -66.8854827 },
+    { "lat": -29.4740741, "lon": -66.8866016 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 949437544,
+  "bounds": {
+    "minlat": -29.4772633,
+    "minlon": -66.8859845,
+    "maxlat": -29.4757895,
+    "maxlon": -66.8845737
+  },
+  "geometry": [
+    { "lat": -29.4760371, "lon": -66.8859845 },
+    { "lat": -29.4757895, "lon": -66.8849208 },
+    { "lat": -29.4770095, "lon": -66.8845737 },
+    { "lat": -29.4772633, "lon": -66.8856015 },
+    { "lat": -29.4760371, "lon": -66.8859845 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 949437545,
+  "bounds": {
+    "minlat": -29.4729591,
+    "minlon": -66.8912941,
+    "maxlat": -29.4721461,
+    "maxlon": -66.8902698
+  },
+  "geometry": [
+    { "lat": -29.4723334, "lon": -66.8912941 },
+    { "lat": -29.4729591, "lon": -66.8911185 },
+    { "lat": -29.4727243, "lon": -66.8902698 },
+    { "lat": -29.4721461, "lon": -66.8904466 },
+    { "lat": -29.4723334, "lon": -66.8912941 }
+  ],
+  "tags": {
+    "amenity": "police"
+  }
+},
+{
+  "type": "way",
+  "id": 949437546,
+  "bounds": {
+    "minlat": -29.4722773,
+    "minlon": -66.8916603,
+    "maxlat": -29.4708452,
+    "maxlon": -66.8904600
+  },
+  "geometry": [
+    { "lat": -29.4710486, "lon": -66.8916603 },
+    { "lat": -29.4722773, "lon": -66.8912780 },
+    { "lat": -29.4720901, "lon": -66.8904600 },
+    { "lat": -29.4708452, "lon": -66.8908279 },
+    { "lat": -29.4710486, "lon": -66.8916603 }
+  ],
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 949437547,
+  "bounds": {
+    "minlat": -29.4743340,
+    "minlon": -66.8911502,
+    "maxlat": -29.4728152,
+    "maxlon": -66.8898609
+  },
+  "geometry": [
+    { "lat": -29.4730152, "lon": -66.8910917 },
+    { "lat": -29.4728152, "lon": -66.8902518 },
+    { "lat": -29.4740098, "lon": -66.8898609 },
+    { "lat": -29.4743340, "lon": -66.8911502 },
+    { "lat": -29.4730152, "lon": -66.8910917 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 949437548,
+  "bounds": {
+    "minlat": -29.4750559,
+    "minlon": -66.8911755,
+    "maxlat": -29.4741064,
+    "maxlon": -66.8896570
+  },
+  "geometry": [
+    { "lat": -29.4744169, "lon": -66.8911608 },
+    { "lat": -29.4750559, "lon": -66.8911755 },
+    { "lat": -29.4746760, "lon": -66.8896570 },
+    { "lat": -29.4741064, "lon": -66.8898279 },
+    { "lat": -29.4744169, "lon": -66.8911608 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 949437549,
+  "bounds": {
+    "minlat": -29.4713394,
+    "minlon": -66.8878277,
+    "maxlat": -29.4698818,
+    "maxlon": -66.8863981
+  },
+  "geometry": [
+    { "lat": -29.4701145, "lon": -66.8878277 },
+    { "lat": -29.4713394, "lon": -66.8874585 },
+    { "lat": -29.4710811, "lon": -66.8863981 },
+    { "lat": -29.4698818, "lon": -66.8867654 },
+    { "lat": -29.4701145, "lon": -66.8878277 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 949579294,
+  "bounds": {
+    "minlat": -29.4602479,
+    "minlon": -66.8784050,
+    "maxlat": -29.4593970,
+    "maxlon": -66.8774121
+  },
+  "geometry": [
+    { "lat": -29.4597435, "lon": -66.8784050 },
+    { "lat": -29.4593970, "lon": -66.8777151 },
+    { "lat": -29.4599115, "lon": -66.8774121 },
+    { "lat": -29.4602479, "lon": -66.8780845 },
+    { "lat": -29.4597435, "lon": -66.8784050 }
+  ],
+  "tags": {
+    "amenity": "police",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 949579295,
+  "bounds": {
+    "minlat": -29.4577123,
+    "minlon": -66.8728972,
+    "maxlat": -29.4570770,
+    "maxlon": -66.8719960
+  },
+  "geometry": [
+    { "lat": -29.4572545, "lon": -66.8728972 },
+    { "lat": -29.4577123, "lon": -66.8726397 },
+    { "lat": -29.4574507, "lon": -66.8719960 },
+    { "lat": -29.4570770, "lon": -66.8722106 },
+    { "lat": -29.4572545, "lon": -66.8728972 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Virgen de Copacabana"
+  }
+},
+{
+  "type": "way",
+  "id": 949579297,
+  "bounds": {
+    "minlat": -29.4565314,
+    "minlon": -66.8722914,
+    "maxlat": -29.4555367,
+    "maxlon": -66.8713330
+  },
+  "geometry": [
+    { "lat": -29.4555367, "lon": -66.8722914 },
+    { "lat": -29.4556618, "lon": -66.8720963 },
+    { "lat": -29.4558953, "lon": -66.8713330 },
+    { "lat": -29.4565314, "lon": -66.8716696 },
+    { "lat": -29.4555367, "lon": -66.8722914 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Presidente Dr.Raúl Alfonsín"
+  }
+},
+{
+  "type": "way",
+  "id": 949579302,
+  "bounds": {
+    "minlat": -29.4581126,
+    "minlon": -66.8823994,
+    "maxlat": -29.4567463,
+    "maxlon": -66.8806902
+  },
+  "geometry": [
+    { "lat": -29.4573075, "lon": -66.8823994 },
+    { "lat": -29.4567463, "lon": -66.8812133 },
+    { "lat": -29.4575921, "lon": -66.8806902 },
+    { "lat": -29.4581126, "lon": -66.8819044 },
+    { "lat": -29.4573075, "lon": -66.8823994 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "operator": "Plaza Alicia Sanchez de Dal la Villa"
+  }
+},
+{
+  "type": "way",
+  "id": 949579306,
+  "bounds": {
+    "minlat": -29.4499869,
+    "minlon": -66.8821103,
+    "maxlat": -29.4487995,
+    "maxlon": -66.8799951
+  },
+  "geometry": [
+    { "lat": -29.4487995, "lon": -66.8811669 },
+    { "lat": -29.4499869, "lon": -66.8821103 },
+    { "lat": -29.4490191, "lon": -66.8799951 },
+    { "lat": -29.4487995, "lon": -66.8811669 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Bosquesillo del Sur"
+  }
+},
+{
+  "type": "way",
+  "id": 949747965,
+  "bounds": {
+    "minlat": -29.3895776,
+    "minlon": -66.8193087,
+    "maxlat": -29.3890119,
+    "maxlon": -66.8187929
+  },
+  "geometry": [
+    { "lat": -29.3890290, "lon": -66.8190701 },
+    { "lat": -29.3892160, "lon": -66.8190563 },
+    { "lat": -29.3895776, "lon": -66.8193087 },
+    { "lat": -29.3895197, "lon": -66.8187929 },
+    { "lat": -29.3890119, "lon": -66.8189268 },
+    { "lat": -29.3890290, "lon": -66.8190701 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Juan Domingo Perón"
+  }
+},
+{
+  "type": "way",
+  "id": 1064231704,
+  "bounds": {
+    "minlat": -29.4617865,
+    "minlon": -66.8652838,
+    "maxlat": -29.4611989,
+    "maxlon": -66.8646627
+  },
+  "geometry": [
+    { "lat": -29.4611989, "lon": -66.8650433 },
+    { "lat": -29.4613209, "lon": -66.8646627 },
+    { "lat": -29.4615974, "lon": -66.8647514 },
+    { "lat": -29.4617865, "lon": -66.8651787 },
+    { "lat": -29.4617499, "lon": -66.8652838 },
+    { "lat": -29.4611989, "lon": -66.8650433 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064231721,
+  "bounds": {
+    "minlat": -29.4669450,
+    "minlon": -66.8736753,
+    "maxlat": -29.4656389,
+    "maxlon": -66.8729069
+  },
+  "geometry": [
+    { "lat": -29.4658938, "lon": -66.8736753 },
+    { "lat": -29.4656389, "lon": -66.8731346 },
+    { "lat": -29.4660354, "lon": -66.8729069 },
+    { "lat": -29.4669096, "lon": -66.8729679 },
+    { "lat": -29.4669450, "lon": -66.8730045 },
+    { "lat": -29.4669238, "lon": -66.8730614 },
+    { "lat": -29.4668495, "lon": -66.8730777 },
+    { "lat": -29.4667327, "lon": -66.8731224 },
+    { "lat": -29.4658938, "lon": -66.8736753 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064231756,
+  "bounds": {
+    "minlat": -29.4431606,
+    "minlon": -66.8793221,
+    "maxlat": -29.4426034,
+    "maxlon": -66.8790186
+  },
+  "geometry": [
+    { "lat": -29.4431606, "lon": -66.8792778 },
+    { "lat": -29.4430467, "lon": -66.8790186 },
+    { "lat": -29.4430244, "lon": -66.8790583 },
+    { "lat": -29.4429796, "lon": -66.8791447 },
+    { "lat": -29.4429024, "lon": -66.8792007 },
+    { "lat": -29.4428210, "lon": -66.8792264 },
+    { "lat": -29.4427681, "lon": -66.8792264 },
+    { "lat": -29.4426034, "lon": -66.8792194 },
+    { "lat": -29.4426278, "lon": -66.8793081 },
+    { "lat": -29.4429268, "lon": -66.8793221 },
+    { "lat": -29.4431606, "lon": -66.8792778 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064475746,
+  "bounds": {
+    "minlat": -29.4449157,
+    "minlon": -66.8410716,
+    "maxlat": -29.4441917,
+    "maxlon": -66.8407739
+  },
+  "geometry": [
+    { "lat": -29.4448714, "lon": -66.8407739 },
+    { "lat": -29.4442267, "lon": -66.8408276 },
+    { "lat": -29.4441917, "lon": -66.8408597 },
+    { "lat": -29.4441917, "lon": -66.8410126 },
+    { "lat": -29.4442501, "lon": -66.8410716 },
+    { "lat": -29.4448784, "lon": -66.8410394 },
+    { "lat": -29.4449157, "lon": -66.8410073 },
+    { "lat": -29.4449041, "lon": -66.8408436 },
+    { "lat": -29.4448714, "lon": -66.8407739 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064645842,
+  "bounds": {
+    "minlat": -29.3972900,
+    "minlon": -66.7836266,
+    "maxlat": -29.3967666,
+    "maxlon": -66.7833074
+  },
+  "geometry": [
+    { "lat": -29.3972900, "lon": -66.7835059 },
+    { "lat": -29.3972643, "lon": -66.7833262 },
+    { "lat": -29.3972340, "lon": -66.7833074 },
+    { "lat": -29.3967759, "lon": -66.7835810 },
+    { "lat": -29.3967666, "lon": -66.7836159 },
+    { "lat": -29.3967993, "lon": -66.7836266 },
+    { "lat": -29.3972433, "lon": -66.7835435 },
+    { "lat": -29.3972900, "lon": -66.7835059 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064686652,
+  "bounds": {
+    "minlat": -29.4192790,
+    "minlon": -66.8756375,
+    "maxlat": -29.4190804,
+    "maxlon": -66.8754102
+  },
+  "geometry": [
+    { "lat": -29.4191071, "lon": -66.8756023 },
+    { "lat": -29.4191345, "lon": -66.8756259 },
+    { "lat": -29.4191673, "lon": -66.8756375 },
+    { "lat": -29.4192015, "lon": -66.8756355 },
+    { "lat": -29.4192332, "lon": -66.8756204 },
+    { "lat": -29.4192585, "lon": -66.8755938 },
+    { "lat": -29.4192744, "lon": -66.8755589 },
+    { "lat": -29.4192790, "lon": -66.8755199 },
+    { "lat": -29.4192729, "lon": -66.8754846 },
+    { "lat": -29.4192576, "lon": -66.8754533 },
+    { "lat": -29.4192345, "lon": -66.8754290 },
+    { "lat": -29.4192059, "lon": -66.8754141 },
+    { "lat": -29.4191748, "lon": -66.8754102 },
+    { "lat": -29.4191441, "lon": -66.8754176 },
+    { "lat": -29.4191170, "lon": -66.8754355 },
+    { "lat": -29.4190961, "lon": -66.8754623 },
+    { "lat": -29.4190835, "lon": -66.8754953 },
+    { "lat": -29.4190804, "lon": -66.8755311 },
+    { "lat": -29.4190883, "lon": -66.8755694 },
+    { "lat": -29.4191071, "lon": -66.8756023 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064686658,
+  "bounds": {
+    "minlat": -29.4165433,
+    "minlon": -66.8786126,
+    "maxlat": -29.4163827,
+    "maxlon": -66.8783207
+  },
+  "geometry": [
+    { "lat": -29.4165433, "lon": -66.8786009 },
+    { "lat": -29.4164640, "lon": -66.8783207 },
+    { "lat": -29.4163827, "lon": -66.8786126 },
+    { "lat": -29.4165433, "lon": -66.8786009 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064686670,
+  "bounds": {
+    "minlat": -29.4143624,
+    "minlon": -66.8906544,
+    "maxlat": -29.4139048,
+    "maxlon": -66.8899329
+  },
+  "geometry": [
+    { "lat": -29.4143624, "lon": -66.8900309 },
+    { "lat": -29.4142221, "lon": -66.8906544 },
+    { "lat": -29.4139048, "lon": -66.8905400 },
+    { "lat": -29.4140411, "lon": -66.8899329 },
+    { "lat": -29.4143624, "lon": -66.8900309 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Sol de America"
+  }
+},
+{
+  "type": "way",
+  "id": 1064737268,
+  "bounds": {
+    "minlat": -29.4062247,
+    "minlon": -66.8713080,
+    "maxlat": -29.4059554,
+    "maxlon": -66.8710074
+  },
+  "geometry": [
+    { "lat": -29.4062247, "lon": -66.8712739 },
+    { "lat": -29.4059554, "lon": -66.8710074 },
+    { "lat": -29.4060204, "lon": -66.8713080 },
+    { "lat": -29.4062247, "lon": -66.8712739 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064737295,
+  "bounds": {
+    "minlat": -29.3865464,
+    "minlon": -66.8489276,
+    "maxlat": -29.3859729,
+    "maxlon": -66.8478897
+  },
+  "geometry": [
+    { "lat": -29.3860807, "lon": -66.8489276 },
+    { "lat": -29.3859729, "lon": -66.8488629 },
+    { "lat": -29.3864165, "lon": -66.8478897 },
+    { "lat": -29.3865464, "lon": -66.8479487 },
+    { "lat": -29.3860807, "lon": -66.8489276 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064856001,
+  "bounds": {
+    "minlat": -29.3837704,
+    "minlon": -66.8501901,
+    "maxlat": -29.3831716,
+    "maxlon": -66.8494664
+  },
+  "geometry": [
+    { "lat": -29.3836840, "lon": -66.8501901 },
+    { "lat": -29.3831716, "lon": -66.8498631 },
+    { "lat": -29.3832089, "lon": -66.8497800 },
+    { "lat": -29.3836894, "lon": -66.8494664 },
+    { "lat": -29.3837135, "lon": -66.8494979 },
+    { "lat": -29.3837704, "lon": -66.8500026 },
+    { "lat": -29.3836840, "lon": -66.8501901 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064856037,
+  "bounds": {
+    "minlat": -29.4008489,
+    "minlon": -66.9019884,
+    "maxlat": -29.4001274,
+    "maxlon": -66.9012487
+  },
+  "geometry": [
+    { "lat": -29.4002045, "lon": -66.9012487 },
+    { "lat": -29.4008242, "lon": -66.9013230 },
+    { "lat": -29.4008489, "lon": -66.9013690 },
+    { "lat": -29.4003895, "lon": -66.9019884 },
+    { "lat": -29.4001274, "lon": -66.9018858 },
+    { "lat": -29.4002045, "lon": -66.9012487 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1174474462,
+  "bounds": {
+    "minlat": -29.4352416,
+    "minlon": -66.8536564,
+    "maxlat": -29.4346325,
+    "maxlon": -66.8532990
+  },
+  "geometry": [
+    { "lat": -29.4352255, "lon": -66.8536410 },
+    { "lat": -29.4346433, "lon": -66.8536564 },
+    { "lat": -29.4346325, "lon": -66.8533021 },
+    { "lat": -29.4352416, "lon": -66.8532990 },
+    { "lat": -29.4352255, "lon": -66.8536410 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1174695637,
+  "bounds": {
+    "minlat": -29.4074465,
+    "minlon": -66.8472051,
+    "maxlat": -29.4071754,
+    "maxlon": -66.8470203
+  },
+  "geometry": [
+    { "lat": -29.4071861, "lon": -66.8472051 },
+    { "lat": -29.4071754, "lon": -66.8470203 },
+    { "lat": -29.4074465, "lon": -66.8472051 },
+    { "lat": -29.4071861, "lon": -66.8472051 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1174695654,
+  "bounds": {
+    "minlat": -29.4191309,
+    "minlon": -66.8687066,
+    "maxlat": -29.4189299,
+    "maxlon": -66.8684750
+  },
+  "geometry": [
+    { "lat": -29.4191205, "lon": -66.8685362 },
+    { "lat": -29.4191008, "lon": -66.8685063 },
+    { "lat": -29.4190738, "lon": -66.8684852 },
+    { "lat": -29.4190424, "lon": -66.8684750 },
+    { "lat": -29.4190098, "lon": -66.8684768 },
+    { "lat": -29.4189794, "lon": -66.8684905 },
+    { "lat": -29.4189543, "lon": -66.8685145 },
+    { "lat": -29.4189372, "lon": -66.8685464 },
+    { "lat": -29.4189299, "lon": -66.8685829 },
+    { "lat": -29.4189334, "lon": -66.8686219 },
+    { "lat": -29.4189480, "lon": -66.8686573 },
+    { "lat": -29.4189720, "lon": -66.8686851 },
+    { "lat": -29.4190027, "lon": -66.8687022 },
+    { "lat": -29.4190366, "lon": -66.8687066 },
+    { "lat": -29.4190699, "lon": -66.8686979 },
+    { "lat": -29.4190987, "lon": -66.8686770 },
+    { "lat": -29.4191198, "lon": -66.8686462 },
+    { "lat": -29.4191309, "lon": -66.8686092 },
+    { "lat": -29.4191309, "lon": -66.8685717 },
+    { "lat": -29.4191205, "lon": -66.8685362 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1174774870,
+  "bounds": {
+    "minlat": -29.4325282,
+    "minlon": -66.8911877,
+    "maxlat": -29.4320998,
+    "maxlon": -66.8900859
+  },
+  "geometry": [
+    { "lat": -29.4324893, "lon": -66.8911877 },
+    { "lat": -29.4325282, "lon": -66.8900859 },
+    { "lat": -29.4320998, "lon": -66.8907283 },
+    { "lat": -29.4324220, "lon": -66.8911714 },
+    { "lat": -29.4324893, "lon": -66.8911877 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1174823400,
+  "bounds": {
+    "minlat": -29.4179977,
+    "minlon": -66.8906890,
+    "maxlat": -29.4176000,
+    "maxlon": -66.8903779
+  },
+  "geometry": [
+    { "lat": -29.4179002, "lon": -66.8906890 },
+    { "lat": -29.4179977, "lon": -66.8903779 },
+    { "lat": -29.4179470, "lon": -66.8904025 },
+    { "lat": -29.4178632, "lon": -66.8904316 },
+    { "lat": -29.4177189, "lon": -66.8904585 },
+    { "lat": -29.4176000, "lon": -66.8904384 },
+    { "lat": -29.4177228, "lon": -66.8905077 },
+    { "lat": -29.4178105, "lon": -66.8905973 },
+    { "lat": -29.4178573, "lon": -66.8906443 },
+    { "lat": -29.4179002, "lon": -66.8906890 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1174823401,
+  "bounds": {
+    "minlat": -29.4180815,
+    "minlon": -66.8903108,
+    "maxlat": -29.4174850,
+    "maxlon": -66.8899034
+  },
+  "geometry": [
+    { "lat": -29.4174850, "lon": -66.8902369 },
+    { "lat": -29.4175571, "lon": -66.8899034 },
+    { "lat": -29.4180815, "lon": -66.8899549 },
+    { "lat": -29.4180796, "lon": -66.8899840 },
+    { "lat": -29.4180562, "lon": -66.8900444 },
+    { "lat": -29.4179918, "lon": -66.8901273 },
+    { "lat": -29.4178807, "lon": -66.8902571 },
+    { "lat": -29.4177306, "lon": -66.8902929 },
+    { "lat": -29.4176253, "lon": -66.8903108 },
+    { "lat": -29.4175629, "lon": -66.8903018 },
+    { "lat": -29.4175083, "lon": -66.8902862 },
+    { "lat": -29.4174850, "lon": -66.8902369 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1182490696,
+  "bounds": {
+    "minlat": -29.4136409,
+    "minlon": -66.8904063,
+    "maxlat": -29.4130511,
+    "maxlon": -66.8897013
+  },
+  "geometry": [
+    { "lat": -29.4134999, "lon": -66.8904063 },
+    { "lat": -29.4130511, "lon": -66.8902646 },
+    { "lat": -29.4131943, "lon": -66.8897013 },
+    { "lat": -29.4136409, "lon": -66.8898344 },
+    { "lat": -29.4134999, "lon": -66.8904063 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Capilla Virgen de la Medalla Milagrosa",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 1182490697,
+  "bounds": {
+    "minlat": -29.4139576,
+    "minlon": -66.8902753,
+    "maxlat": -29.4136656,
+    "maxlon": -66.8898740
+  },
+  "geometry": [
+    { "lat": -29.4138832, "lon": -66.8902753 },
+    { "lat": -29.4139576, "lon": -66.8899470 },
+    { "lat": -29.4137478, "lon": -66.8898740 },
+    { "lat": -29.4136656, "lon": -66.8902066 },
+    { "lat": -29.4138832, "lon": -66.8902753 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centro de Salud San Pio de Pieltrechina"
+  }
+},
+{
+  "type": "way",
+  "id": 1221540776,
+  "bounds": {
+    "minlat": -29.4113553,
+    "minlon": -66.8843023,
+    "maxlat": -29.4086233,
+    "maxlon": -66.8815397
+  },
+  "geometry": [
+    { "lat": -29.4086233, "lon": -66.8815949 },
+    { "lat": -29.4092733, "lon": -66.8815397 },
+    { "lat": -29.4113186, "lon": -66.8816163 },
+    { "lat": -29.4113553, "lon": -66.8843023 },
+    { "lat": -29.4104908, "lon": -66.8841219 },
+    { "lat": -29.4088339, "lon": -66.8841229 },
+    { "lat": -29.4087095, "lon": -66.8840048 },
+    { "lat": -29.4086880, "lon": -66.8837993 },
+    { "lat": -29.4086233, "lon": -66.8815949 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Club Municipal"
+  }
+},
+{
+  "type": "way",
+  "id": 1221541429,
+  "bounds": {
+    "minlat": -29.4105785,
+    "minlon": -66.8787118,
+    "maxlat": -29.4085094,
+    "maxlon": -66.8756520
+  },
+  "geometry": [
+    { "lat": -29.4085876, "lon": -66.8786216 },
+    { "lat": -29.4091205, "lon": -66.8786689 },
+    { "lat": -29.4096813, "lon": -66.8787118 },
+    { "lat": -29.4101860, "lon": -66.8785616 },
+    { "lat": -29.4104757, "lon": -66.8784329 },
+    { "lat": -29.4105785, "lon": -66.8780788 },
+    { "lat": -29.4104570, "lon": -66.8775209 },
+    { "lat": -29.4104070, "lon": -66.8772283 },
+    { "lat": -29.4103636, "lon": -66.8769738 },
+    { "lat": -29.4097374, "lon": -66.8765017 },
+    { "lat": -29.4092096, "lon": -66.8761364 },
+    { "lat": -29.4091018, "lon": -66.8760618 },
+    { "lat": -29.4085094, "lon": -66.8756520 },
+    { "lat": -29.4085876, "lon": -66.8786216 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Ecoparque Yacampis"
+  }
+},
+{
+  "type": "way",
+  "id": 1221553327,
+  "bounds": {
+    "minlat": -29.4398430,
+    "minlon": -66.8635158,
+    "maxlat": -29.4376952,
+    "maxlon": -66.8599119
+  },
+  "geometry": [
+    { "lat": -29.4376952, "lon": -66.8601245 },
+    { "lat": -29.4395424, "lon": -66.8599119 },
+    { "lat": -29.4398430, "lon": -66.8632443 },
+    { "lat": -29.4379969, "lon": -66.8635158 },
+    { "lat": -29.4376952, "lon": -66.8601245 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Poliderportivo Carlos Saul Menem"
+  }
+},
+{
+  "type": "way",
+  "id": 1442046059,
+  "bounds": {
+    "minlat": -29.4301089,
+    "minlon": -66.8664197,
+    "maxlat": -29.4299178,
+    "maxlon": -66.8663314
+  },
+  "geometry": [
+    { "lat": -29.4301089, "lon": -66.8663509 },
+    { "lat": -29.4301055, "lon": -66.8664197 },
+    { "lat": -29.4299178, "lon": -66.8663964 },
+    { "lat": -29.4299211, "lon": -66.8663314 },
+    { "lat": -29.4300150, "lon": -66.8663358 },
+    { "lat": -29.4301089, "lon": -66.8663509 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5300",
+    "addr:street": "Pasaje 8",
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "denomination": "pentecostal",
+    "mobile": "+5493804348867",
+    "name": "Iglesia Rey de Gloria",
+    "religion": "christian",
+    "service_times": "Su,We 20:00",
+    "website": "https://www.instagram.com/iglesiareydegloria7/"
+  }
+},
+{
+  "type": "way",
+  "id": 1527997466,
+  "bounds": {
+    "minlat": -29.4568189,
+    "minlon": -66.8705288,
+    "maxlat": -29.4527890,
+    "maxlon": -66.8669938
+  },
+  "geometry": [
+    { "lat": -29.4527890, "lon": -66.8689388 },
+    { "lat": -29.4539671, "lon": -66.8669938 },
+    { "lat": -29.4568189, "lon": -66.8683696 },
+    { "lat": -29.4561111, "lon": -66.8705288 },
+    { "lat": -29.4528163, "lon": -66.8688948 },
+    { "lat": -29.4527890, "lon": -66.8689388 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:postcode": "5.300",
+    "addr:street": "Av. del Bicentenario, La Rioja",
+    "leisure": "park",
+    "name": "Parque de La Familia",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 1580702258,
+  "bounds": {
+    "minlat": -29.4099869,
+    "minlon": -66.8593964,
+    "maxlat": -29.4097225,
+    "maxlon": -66.8591839
+  },
+  "geometry": [
+    { "lat": -29.4097326, "lon": -66.8593964 },
+    { "lat": -29.4097225, "lon": -66.8592540 },
+    { "lat": -29.4099665, "lon": -66.8591839 },
+    { "lat": -29.4099869, "lon": -66.8593684 },
+    { "lat": -29.4097326, "lon": -66.8593964 }
+  ],
+  "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "745",
+    "addr:postcode": "5300",
+    "addr:street": "Juan Bautista Alberdi",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "IMEV SRL Instituto de Medicina Endovascular"
+  }
+},
+{
+  "type": "way",
+  "id": 1590453306,
+  "bounds": {
+    "minlat": -29.4394363,
+    "minlon": -66.8591028,
+    "maxlat": -29.4381395,
+    "maxlon": -66.8574655
+  },
+  "geometry": [
+    { "lat": -29.4381395, "lon": -66.8591028 },
+    { "lat": -29.4390671, "lon": -66.8589061 },
+    { "lat": -29.4393362, "lon": -66.8588193 },
+    { "lat": -29.4394363, "lon": -66.8586763 },
+    { "lat": -29.4394319, "lon": -66.8582982 },
+    { "lat": -29.4393896, "lon": -66.8574655 },
+    { "lat": -29.4392406, "lon": -66.8575192 },
+    { "lat": -29.4381395, "lon": -66.8591028 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+}
+
+  ]
+}

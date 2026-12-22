@@ -1,0 +1,232 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-24T11:04:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4072351448,
+  "lat": -31.0048321,
+  "lon": -65.9908145,
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela Primaria n°15"
+  }
+},
+{
+  "type": "node",
+  "id": 4072351449,
+  "lat": -31.0071586,
+  "lon": -65.9940760,
+  "tags": {
+    "amenity": "townhall",
+    "description": "Municipalidad del Departamento General Ocampo",
+    "name": "Municipalidad"
+  }
+},
+{
+  "type": "node",
+  "id": 4072351450,
+  "lat": -31.0070667,
+  "lon": -66.0011678,
+  "tags": {
+    "addr:city": "Milagro",
+    "addr:full": "Calle Uriburu S/N",
+    "addr:place": "General Ocampo",
+    "addr:postcode": "5274",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Distrital Segundo B. Romero - Milagro",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460842155020",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133202"
+  }
+},
+{
+  "type": "node",
+  "id": 4072351451,
+  "lat": -31.0092552,
+  "lon": -65.9987538,
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela Secundaria Mary O graham"
+  }
+},
+{
+  "type": "node",
+  "id": 4072351453,
+  "lat": -31.0063149,
+  "lon": -65.9927644,
+  "tags": {
+    "amenity": "police",
+    "name": "Policía"
+  }
+},
+{
+  "type": "node",
+  "id": 4072351461,
+  "lat": -31.0172527,
+  "lon": -65.9967931,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12586237275,
+  "lat": -31.0070928,
+  "lon": -65.9958628,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Iglesia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 12586237276,
+  "lat": -31.0132446,
+  "lon": -65.9890205,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Bomberos"
+  }
+},
+{
+  "type": "way",
+  "id": 230112253,
+  "bounds": {
+    "minlat": -31.0032257,
+    "minlon": -65.9830234,
+    "maxlat": -31.0016009,
+    "maxlon": -65.9805359
+  },
+  "geometry": [
+    { "lat": -31.0024851, "lon": -65.9830234 },
+    { "lat": -31.0032257, "lon": -65.9820470 },
+    { "lat": -31.0031007, "lon": -65.9807002 },
+    { "lat": -31.0029455, "lon": -65.9805359 },
+    { "lat": -31.0023885, "lon": -65.9809943 },
+    { "lat": -31.0021718, "lon": -65.9807778 },
+    { "lat": -31.0016009, "lon": -65.9821007 },
+    { "lat": -31.0024851, "lon": -65.9830234 }
+  ],
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Cementerio"
+  }
+},
+{
+  "type": "way",
+  "id": 279553497,
+  "bounds": {
+    "minlat": -31.0062867,
+    "minlon": -65.9931025,
+    "maxlat": -31.0052774,
+    "maxlon": -65.9916895
+  },
+  "geometry": [
+    { "lat": -31.0062867, "lon": -65.9923759 },
+    { "lat": -31.0057240, "lon": -65.9916895 },
+    { "lat": -31.0052774, "lon": -65.9924210 },
+    { "lat": -31.0057971, "lon": -65.9931025 },
+    { "lat": -31.0062867, "lon": -65.9923759 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 773970218,
+  "bounds": {
+    "minlat": -31.0046208,
+    "minlon": -65.9994599,
+    "maxlat": -31.0037118,
+    "maxlon": -65.9982037
+  },
+  "geometry": [
+    { "lat": -31.0046208, "lon": -65.9984116 },
+    { "lat": -31.0044667, "lon": -65.9982037 },
+    { "lat": -31.0037118, "lon": -65.9994323 },
+    { "lat": -31.0037361, "lon": -65.9994599 },
+    { "lat": -31.0046208, "lon": -65.9984116 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 773970224,
+  "bounds": {
+    "minlat": -31.0095709,
+    "minlon": -65.9927064,
+    "maxlat": -31.0088705,
+    "maxlon": -65.9917724
+  },
+  "geometry": [
+    { "lat": -31.0095709, "lon": -65.9925710 },
+    { "lat": -31.0089665, "lon": -65.9917724 },
+    { "lat": -31.0088705, "lon": -65.9920246 },
+    { "lat": -31.0088825, "lon": -65.9921366 },
+    { "lat": -31.0092948, "lon": -65.9926737 },
+    { "lat": -31.0093548, "lon": -65.9927064 },
+    { "lat": -31.0095709, "lon": -65.9925710 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064998869,
+  "bounds": {
+    "minlat": -31.0101482,
+    "minlon": -65.9935716,
+    "maxlat": -31.0097860,
+    "maxlon": -65.9931700
+  },
+  "geometry": [
+    { "lat": -31.0099261, "lon": -65.9935716 },
+    { "lat": -31.0097860, "lon": -65.9934129 },
+    { "lat": -31.0100061, "lon": -65.9931700 },
+    { "lat": -31.0101482, "lon": -65.9933381 },
+    { "lat": -31.0099261, "lon": -65.9935716 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1174860358,
+  "bounds": {
+    "minlat": -31.0075991,
+    "minlon": -65.9959791,
+    "maxlat": -31.0071295,
+    "maxlon": -65.9954409
+  },
+  "geometry": [
+    { "lat": -31.0074288, "lon": -65.9959791 },
+    { "lat": -31.0071295, "lon": -65.9956491 },
+    { "lat": -31.0073135, "lon": -65.9954409 },
+    { "lat": -31.0075991, "lon": -65.9958125 },
+    { "lat": -31.0074288, "lon": -65.9959791 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+}
+
+  ]
+}

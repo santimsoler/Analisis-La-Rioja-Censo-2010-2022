@@ -1,0 +1,682 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T09:45:23Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3936448722,
+  "lat": -29.3175990,
+  "lon": -68.2272542,
+  "tags": {
+    "amenity": "place_of_worship",
+    "check_date": "2025-03-12",
+    "name": "Iglesia Nuestra Señora del Rosario",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 4222954489,
+  "lat": -29.5264957,
+  "lon": -68.5559742,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Polideportivo Guandacol"
+  }
+},
+{
+  "type": "node",
+  "id": 4428547891,
+  "lat": -29.3139157,
+  "lon": -68.2156912,
+  "tags": {
+    "addr:city": "Villa union",
+    "addr:postcode": "5350",
+    "amenity": "fire_station",
+    "name": "Asociacion de Bomberos Voluntarios Villa Unión"
+  }
+},
+{
+  "type": "node",
+  "id": 4428547996,
+  "lat": -29.3257320,
+  "lon": -68.2149323,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Iglesia San Nicolás"
+  }
+},
+{
+  "type": "node",
+  "id": 4428548000,
+  "lat": -29.3235152,
+  "lon": -68.2275691,
+  "tags": {
+    "amenity": "place_of_worship",
+    "check_date": "2025-03-12",
+    "denomination": "protestant",
+    "name": "Iglesia Cristiana Evangélica",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 4765812712,
+  "lat": -29.5257655,
+  "lon": -68.5611314,
+  "tags": {
+    "addr:city": "Guandacol",
+    "addr:postcode": "5353",
+    "addr:street": "San Martín",
+    "amenity": "school",
+    "name": "Colegio Secundario Guandacol"
+  }
+},
+{
+  "type": "node",
+  "id": 5095084798,
+  "lat": -29.3188677,
+  "lon": -68.2272753,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Centro de Salud"
+  }
+},
+{
+  "type": "node",
+  "id": 5095085322,
+  "lat": -29.3182361,
+  "lon": -68.2281243,
+  "tags": {
+    "addr:street": "Joaquín Víctor González",
+    "amenity": "police",
+    "check_date": "2025-03-12",
+    "name": "Comisaría de Villa Unión"
+  }
+},
+{
+  "type": "node",
+  "id": 5187401969,
+  "lat": -29.3156980,
+  "lon": -68.2099683,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centro de salud \"Barrio Valdivielso\""
+  }
+},
+{
+  "type": "node",
+  "id": 5467760040,
+  "lat": -29.3050743,
+  "lon": -68.2233919,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Capilla Nuestra Señora del Pilar de La Peña",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6166665556,
+  "lat": -29.3486414,
+  "lon": -68.2248603,
+  "tags": {
+    "amenity": "school",
+    "name": "209"
+  }
+},
+{
+  "type": "node",
+  "id": 7387098575,
+  "lat": -29.5265490,
+  "lon": -68.5655864,
+  "tags": {
+    "addr:city": "Guandacol (Santa Clara)",
+    "addr:full": "San Martín S/N",
+    "addr:place": "Coronel Felipe Varela",
+    "addr:postcode": "5353",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Distrital Guandacol",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460282155012",
+    "ref:sisa_tipologia": "ESCIETE",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133195"
+  }
+},
+{
+  "type": "node",
+  "id": 11292143632,
+  "lat": -29.5334256,
+  "lon": -68.5360234,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Bomberos"
+  }
+},
+{
+  "type": "node",
+  "id": 11349754392,
+  "lat": -29.5257346,
+  "lon": -68.5635173,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Iglesia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 13602281583,
+  "lat": -29.3024782,
+  "lon": -68.2462104,
+  "tags": {
+    "addr:city": "Banda Florida",
+    "addr:street": "Virgen del Pilar",
+    "amenity": "school",
+    "education": "school",
+    "name": "Escuela 71 Andrea Páez Orquera"
+  }
+},
+{
+  "type": "way",
+  "id": 179540356,
+  "bounds": {
+    "minlat": -29.3808354,
+    "minlon": -68.2213025,
+    "maxlat": -29.3799475,
+    "maxlon": -68.2200898
+  },
+  "geometry": [
+    { "lat": -29.3799741, "lon": -68.2213025 },
+    { "lat": -29.3808354, "lon": -68.2211496 },
+    { "lat": -29.3807555, "lon": -68.2200898 },
+    { "lat": -29.3799475, "lon": -68.2201917 },
+    { "lat": -29.3799741, "lon": -68.2213025 }
+  ],
+  "tags": {
+    "landuse": "cemetery"
+  }
+},
+{
+  "type": "way",
+  "id": 229161602,
+  "bounds": {
+    "minlat": -29.3063788,
+    "minlon": -68.2281737,
+    "maxlat": -29.3048351,
+    "maxlon": -68.2269196
+  },
+  "geometry": [
+    { "lat": -29.3060561, "lon": -68.2281737 },
+    { "lat": -29.3048351, "lon": -68.2278955 },
+    { "lat": -29.3053815, "lon": -68.2272610 },
+    { "lat": -29.3063633, "lon": -68.2269196 },
+    { "lat": -29.3063788, "lon": -68.2276564 },
+    { "lat": -29.3061471, "lon": -68.2276334 },
+    { "lat": -29.3060561, "lon": -68.2281737 }
+  ],
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Cementerio Villa Unión"
+  }
+},
+{
+  "type": "way",
+  "id": 229167602,
+  "bounds": {
+    "minlat": -29.3264893,
+    "minlon": -68.2286060,
+    "maxlat": -29.3260009,
+    "maxlon": -68.2279242
+  },
+  "geometry": [
+    { "lat": -29.3262162, "lon": -68.2285605 },
+    { "lat": -29.3260009, "lon": -68.2282552 },
+    { "lat": -29.3261979, "lon": -68.2280626 },
+    { "lat": -29.3261696, "lon": -68.2279317 },
+    { "lat": -29.3262578, "lon": -68.2279242 },
+    { "lat": -29.3262582, "lon": -68.2280037 },
+    { "lat": -29.3264893, "lon": -68.2283032 },
+    { "lat": -29.3262949, "lon": -68.2284895 },
+    { "lat": -29.3263065, "lon": -68.2285911 },
+    { "lat": -29.3262225, "lon": -68.2286060 },
+    { "lat": -29.3262162, "lon": -68.2285605 }
+  ],
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "Terminal de Ómnibus Villa Unión",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 230487442,
+  "bounds": {
+    "minlat": -29.5238127,
+    "minlon": -68.5598399,
+    "maxlat": -29.5225005,
+    "maxlon": -68.5587456
+  },
+  "geometry": [
+    { "lat": -29.5225005, "lon": -68.5588916 },
+    { "lat": -29.5227134, "lon": -68.5598399 },
+    { "lat": -29.5233459, "lon": -68.5597728 },
+    { "lat": -29.5233436, "lon": -68.5596656 },
+    { "lat": -29.5238127, "lon": -68.5595878 },
+    { "lat": -29.5236190, "lon": -68.5587724 },
+    { "lat": -29.5235816, "lon": -68.5587456 },
+    { "lat": -29.5225005, "lon": -68.5588916 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 230487445,
+  "bounds": {
+    "minlat": -29.5258301,
+    "minlon": -68.5634330,
+    "maxlat": -29.5246053,
+    "maxlon": -68.5621476
+  },
+  "geometry": [
+    { "lat": -29.5246053, "lon": -68.5622982 },
+    { "lat": -29.5256437, "lon": -68.5621476 },
+    { "lat": -29.5258301, "lon": -68.5632449 },
+    { "lat": -29.5247660, "lon": -68.5634330 },
+    { "lat": -29.5246053, "lon": -68.5622982 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 230487449,
+  "bounds": {
+    "minlat": -29.5220529,
+    "minlon": -68.5626770,
+    "maxlat": -29.5208677,
+    "maxlon": -68.5613419
+  },
+  "geometry": [
+    { "lat": -29.5208677, "lon": -68.5615131 },
+    { "lat": -29.5218172, "lon": -68.5613419 },
+    { "lat": -29.5220529, "lon": -68.5625114 },
+    { "lat": -29.5210731, "lon": -68.5626770 },
+    { "lat": -29.5208677, "lon": -68.5615131 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 294361179,
+  "bounds": {
+    "minlat": -29.3061427,
+    "minlon": -68.2457240,
+    "maxlat": -29.3053321,
+    "maxlon": -68.2447485
+  },
+  "geometry": [
+    { "lat": -29.3054262, "lon": -68.2457240 },
+    { "lat": -29.3053321, "lon": -68.2448848 },
+    { "lat": -29.3060674, "lon": -68.2447485 },
+    { "lat": -29.3061427, "lon": -68.2455849 },
+    { "lat": -29.3054262, "lon": -68.2457240 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Principal Banda Florida"
+  }
+},
+{
+  "type": "way",
+  "id": 338428435,
+  "bounds": {
+    "minlat": -29.3202922,
+    "minlon": -68.2254165,
+    "maxlat": -29.3189124,
+    "maxlon": -68.2240593
+  },
+  "geometry": [
+    { "lat": -29.3202922, "lon": -68.2253038 },
+    { "lat": -29.3198713, "lon": -68.2240593 },
+    { "lat": -29.3189124, "lon": -68.2242846 },
+    { "lat": -29.3192866, "lon": -68.2254165 },
+    { "lat": -29.3196608, "lon": -68.2253789 },
+    { "lat": -29.3197543, "lon": -68.2253682 },
+    { "lat": -29.3202922, "lon": -68.2253038 }
+  ],
+  "tags": {
+    "addr:city": "Villa Unión",
+    "addr:postcode": "5350",
+    "addr:street": "Honorato Guerrero",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 18 Alicia Carrizo",
+    "official_name": "Escuela Nº 18 Alicia Carrizo",
+    "operator:type": "public",
+    "phone": "+54 3825 47-9201"
+  }
+},
+{
+  "type": "way",
+  "id": 445423619,
+  "bounds": {
+    "minlat": -29.3246121,
+    "minlon": -68.2276466,
+    "maxlat": -29.3237052,
+    "maxlon": -68.2260543
+  },
+  "geometry": [
+    { "lat": -29.3237859, "lon": -68.2276466 },
+    { "lat": -29.3237052, "lon": -68.2261614 },
+    { "lat": -29.3245706, "lon": -68.2260543 },
+    { "lat": -29.3246121, "lon": -68.2275502 },
+    { "lat": -29.3237859, "lon": -68.2276466 }
+  ],
+  "tags": {
+    "addr:city": "Villa Unión",
+    "addr:full": "Arenales S/N",
+    "addr:postcode": "5350",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Zonal Dr. Eduardo S. Neira",
+    "operator:type": "public",
+    "ref:sisa_codigo": "14460282155050",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133223"
+  }
+},
+{
+  "type": "way",
+  "id": 445423622,
+  "bounds": {
+    "minlat": -29.3170386,
+    "minlon": -68.2312467,
+    "maxlat": -29.3165746,
+    "maxlon": -68.2309701
+  },
+  "geometry": [
+    { "lat": -29.3170358, "lon": -68.2312467 },
+    { "lat": -29.3170386, "lon": -68.2309839 },
+    { "lat": -29.3165845, "lon": -68.2309701 },
+    { "lat": -29.3165746, "lon": -68.2312239 },
+    { "lat": -29.3170358, "lon": -68.2312467 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plazoleta Barrio 2 de Abril"
+  }
+},
+{
+  "type": "way",
+  "id": 445618166,
+  "bounds": {
+    "minlat": -29.3098940,
+    "minlon": -68.2265173,
+    "maxlat": -29.3093527,
+    "maxlon": -68.2258210
+  },
+  "geometry": [
+    { "lat": -29.3094453, "lon": -68.2265173 },
+    { "lat": -29.3094131, "lon": -68.2264772 },
+    { "lat": -29.3093943, "lon": -68.2264387 },
+    { "lat": -29.3093701, "lon": -68.2263802 },
+    { "lat": -29.3093634, "lon": -68.2263401 },
+    { "lat": -29.3093527, "lon": -68.2262893 },
+    { "lat": -29.3093553, "lon": -68.2262277 },
+    { "lat": -29.3093997, "lon": -68.2261645 },
+    { "lat": -29.3094131, "lon": -68.2261306 },
+    { "lat": -29.3094386, "lon": -68.2260844 },
+    { "lat": -29.3094655, "lon": -68.2260443 },
+    { "lat": -29.3094991, "lon": -68.2260212 },
+    { "lat": -29.3095152, "lon": -68.2260105 },
+    { "lat": -29.3095555, "lon": -68.2259812 },
+    { "lat": -29.3096133, "lon": -68.2259473 },
+    { "lat": -29.3096522, "lon": -68.2259149 },
+    { "lat": -29.3096764, "lon": -68.2258965 },
+    { "lat": -29.3096965, "lon": -68.2258949 },
+    { "lat": -29.3097825, "lon": -68.2258410 },
+    { "lat": -29.3098430, "lon": -68.2258210 },
+    { "lat": -29.3098940, "lon": -68.2258225 },
+    { "lat": -29.3098208, "lon": -68.2258833 },
+    { "lat": -29.3097231, "lon": -68.2259744 },
+    { "lat": -29.3096478, "lon": -68.2260725 },
+    { "lat": -29.3095938, "lon": -68.2261892 },
+    { "lat": -29.3095205, "lon": -68.2263538 },
+    { "lat": -29.3094716, "lon": -68.2264881 },
+    { "lat": -29.3094625, "lon": -68.2265161 },
+    { "lat": -29.3094453, "lon": -68.2265173 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Paseo Costanera"
+  }
+},
+{
+  "type": "way",
+  "id": 445618913,
+  "bounds": {
+    "minlat": -29.3257719,
+    "minlon": -68.2161700,
+    "maxlat": -29.3252469,
+    "maxlon": -68.2156386
+  },
+  "geometry": [
+    { "lat": -29.3257719, "lon": -68.2161038 },
+    { "lat": -29.3257115, "lon": -68.2161639 },
+    { "lat": -29.3252522, "lon": -68.2161700 },
+    { "lat": -29.3252469, "lon": -68.2156450 },
+    { "lat": -29.3255451, "lon": -68.2156426 },
+    { "lat": -29.3257236, "lon": -68.2156386 },
+    { "lat": -29.3257679, "lon": -68.2156817 },
+    { "lat": -29.3257719, "lon": -68.2159115 },
+    { "lat": -29.3257719, "lon": -68.2161038 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 445618917,
+  "bounds": {
+    "minlat": -29.3258015,
+    "minlon": -68.2155545,
+    "maxlat": -29.3252353,
+    "maxlon": -68.2150453
+  },
+  "geometry": [
+    { "lat": -29.3258015, "lon": -68.2155333 },
+    { "lat": -29.3252495, "lon": -68.2155545 },
+    { "lat": -29.3252353, "lon": -68.2150665 },
+    { "lat": -29.3257873, "lon": -68.2150453 },
+    { "lat": -29.3258015, "lon": -68.2155333 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Guillermo Páez"
+  }
+},
+{
+  "type": "way",
+  "id": 445618919,
+  "bounds": {
+    "minlat": -29.3181123,
+    "minlon": -68.2283388,
+    "maxlat": -29.3173609,
+    "maxlon": -68.2273728
+  },
+  "geometry": [
+    { "lat": -29.3181123, "lon": -68.2282630 },
+    { "lat": -29.3180364, "lon": -68.2273728 },
+    { "lat": -29.3173609, "lon": -68.2274486 },
+    { "lat": -29.3174369, "lon": -68.2283388 },
+    { "lat": -29.3181123, "lon": -68.2282630 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza San Martín"
+  }
+},
+{
+  "type": "way",
+  "id": 445619642,
+  "bounds": {
+    "minlat": -29.3163075,
+    "minlon": -68.2289991,
+    "maxlat": -29.3157173,
+    "maxlon": -68.2286101
+  },
+  "geometry": [
+    { "lat": -29.3163075, "lon": -68.2289627 },
+    { "lat": -29.3162905, "lon": -68.2286101 },
+    { "lat": -29.3157173, "lon": -68.2286465 },
+    { "lat": -29.3157343, "lon": -68.2289991 },
+    { "lat": -29.3163075, "lon": -68.2289627 }
+  ],
+  "tags": {
+    "amenity": "townhall",
+    "name": "Municipalidad Gral. Felipe Varela"
+  }
+},
+{
+  "type": "way",
+  "id": 445619643,
+  "bounds": {
+    "minlat": -29.3171479,
+    "minlon": -68.2270236,
+    "maxlat": -29.3161777,
+    "maxlon": -68.2260516
+  },
+  "geometry": [
+    { "lat": -29.3171479, "lon": -68.2269712 },
+    { "lat": -29.3168198, "lon": -68.2260516 },
+    { "lat": -29.3161777, "lon": -68.2262840 },
+    { "lat": -29.3164351, "lon": -68.2269683 },
+    { "lat": -29.3166993, "lon": -68.2268492 },
+    { "lat": -29.3167159, "lon": -68.2270236 },
+    { "lat": -29.3171479, "lon": -68.2269712 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "Colegio Rosario Vera Peñaloza"
+  }
+},
+{
+  "type": "way",
+  "id": 536745647,
+  "bounds": {
+    "minlat": -29.3159499,
+    "minlon": -68.2098727,
+    "maxlat": -29.3152964,
+    "maxlon": -68.2082914
+  },
+  "geometry": [
+    { "lat": -29.3159499, "lon": -68.2096303 },
+    { "lat": -29.3152964, "lon": -68.2098727 },
+    { "lat": -29.3156131, "lon": -68.2082914 },
+    { "lat": -29.3159499, "lon": -68.2096303 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Placita del Barrio Valdivielso"
+  }
+},
+{
+  "type": "way",
+  "id": 597165640,
+  "bounds": {
+    "minlat": -29.5292097,
+    "minlon": -68.5717653,
+    "maxlat": -29.5275637,
+    "maxlon": -68.5705390
+  },
+  "geometry": [
+    { "lat": -29.5275637, "lon": -68.5708102 },
+    { "lat": -29.5290596, "lon": -68.5705390 },
+    { "lat": -29.5292097, "lon": -68.5714757 },
+    { "lat": -29.5291883, "lon": -68.5715373 },
+    { "lat": -29.5278210, "lon": -68.5717653 },
+    { "lat": -29.5275637, "lon": -68.5708102 }
+  ],
+  "tags": {
+    "landuse": "cemetery"
+  }
+},
+{
+  "type": "way",
+  "id": 1066762505,
+  "bounds": {
+    "minlat": -29.5340668,
+    "minlon": -68.5384565,
+    "maxlat": -29.5333177,
+    "maxlon": -68.5377591
+  },
+  "geometry": [
+    { "lat": -29.5333387, "lon": -68.5382768 },
+    { "lat": -29.5334064, "lon": -68.5381561 },
+    { "lat": -29.5334484, "lon": -68.5380408 },
+    { "lat": -29.5334554, "lon": -68.5379388 },
+    { "lat": -29.5334554, "lon": -68.5378289 },
+    { "lat": -29.5334484, "lon": -68.5377859 },
+    { "lat": -29.5334670, "lon": -68.5377591 },
+    { "lat": -29.5334974, "lon": -68.5377779 },
+    { "lat": -29.5337471, "lon": -68.5381266 },
+    { "lat": -29.5339058, "lon": -68.5382929 },
+    { "lat": -29.5340458, "lon": -68.5383921 },
+    { "lat": -29.5340668, "lon": -68.5384163 },
+    { "lat": -29.5340574, "lon": -68.5384459 },
+    { "lat": -29.5340295, "lon": -68.5384565 },
+    { "lat": -29.5333690, "lon": -68.5383224 },
+    { "lat": -29.5333340, "lon": -68.5383170 },
+    { "lat": -29.5333177, "lon": -68.5383009 },
+    { "lat": -29.5333387, "lon": -68.5382768 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1425084061,
+  "bounds": {
+    "minlat": -29.3009776,
+    "minlon": -68.2596045,
+    "maxlat": -29.2999859,
+    "maxlon": -68.2584208
+  },
+  "geometry": [
+    { "lat": -29.3006522, "lon": -68.2584208 },
+    { "lat": -29.3009776, "lon": -68.2592681 },
+    { "lat": -29.3003113, "lon": -68.2596045 },
+    { "lat": -29.2999859, "lon": -68.2587572 },
+    { "lat": -29.3006522, "lon": -68.2584208 }
+  ],
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Cementerio",
+    "religion": "christian"
+  }
+}
+
+  ]
+}

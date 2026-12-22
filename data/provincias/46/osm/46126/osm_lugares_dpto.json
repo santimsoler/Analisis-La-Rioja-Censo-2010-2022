@@ -1,0 +1,143 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T12:45:09Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198410820,
+  "tags": {
+    "name": "Pinchas",
+    "place": "village",
+    "population": "390",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6076128",
+    "wikipedia": "es:Pinchas"
+  }
+},
+{
+  "type": "node",
+  "id": 198433555,
+  "tags": {
+    "name": "Villa Sanagasta",
+    "old_name": "Villa Bustos",
+    "place": "village",
+    "population": "2275",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q58388",
+    "wikipedia": "es:Villa Sanagasta"
+  }
+},
+{
+  "type": "node",
+  "id": 198437698,
+  "tags": {
+    "name": "Agua Blanca",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4694423",
+    "wikipedia": "es:Agua Blanca (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198439187,
+  "tags": {
+    "name": "Aminga",
+    "place": "village",
+    "population": "833",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q940540",
+    "wikipedia": "es:Aminga"
+  }
+},
+{
+  "type": "node",
+  "id": 198444097,
+  "tags": {
+    "name": "Chuquis",
+    "place": "village",
+    "population": "236",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5116504",
+    "wikipedia": "es:Chuquis"
+  }
+},
+{
+  "type": "node",
+  "id": 198444548,
+  "tags": {
+    "name": "Cochangasta",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448203,
+  "tags": {
+    "name": "El Huaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454740,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458485,
+  "tags": {
+    "name": "Las Padercitas",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562345,
+  "tags": {
+    "name": "Puerta del Cura",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442229,
+  "tags": {
+    "ele": "1500",
+    "name": "Las Peñas",
+    "place": "hamlet",
+    "wikidata": "Q23542464",
+    "wikipedia": "es:Las Peñas (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 8398018666,
+  "tags": {
+    "name": "Los Olmos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11105870894,
+  "tags": {
+    "name": "Los Cerros",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

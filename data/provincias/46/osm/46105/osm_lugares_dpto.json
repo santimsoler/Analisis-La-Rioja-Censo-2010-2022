@@ -1,0 +1,159 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T12:05:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198398517,
+  "tags": {
+    "name": "Los Baldecitos",
+    "place": "village",
+    "population": "52",
+    "wikidata": "Q5979343",
+    "wikipedia": "es:Los Baldecitos"
+  }
+},
+{
+  "type": "node",
+  "id": 198398934,
+  "tags": {
+    "name": "Los Colorados",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198408062,
+  "tags": {
+    "name": "Paganzo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409846,
+  "tags": {
+    "name": "Patquía",
+    "place": "village",
+    "population": "1808",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2287812",
+    "wikimedia_commons": "Category:Patquía",
+    "wikipedia": "es:Patquía"
+  }
+},
+{
+  "type": "node",
+  "id": 198409853,
+  "tags": {
+    "name": "Patquía Viejo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198438856,
+  "tags": {
+    "name": "Amaná",
+    "name:fa": "امانا",
+    "place": "village",
+    "population": "148",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4739986",
+    "wikipedia": "es:Amaná"
+  }
+},
+{
+  "type": "node",
+  "id": 534651078,
+  "tags": {
+    "name": "Baldes del Rosario",
+    "place": "village",
+    "population": "139",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5717175",
+    "wikipedia": "es:Balde del Rosario"
+  }
+},
+{
+  "type": "node",
+  "id": 3367069966,
+  "tags": {
+    "name": "La Torre",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4762871840,
+  "tags": {
+    "name": "Paraje Represa de la Punta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407528,
+  "tags": {
+    "name": "Lomita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407535,
+  "tags": {
+    "ele": "888",
+    "name": "Aguanco",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407539,
+  "tags": {
+    "name": "La Represita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437684,
+  "tags": {
+    "name": "Los Herreras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7613462535,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9070402953,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10760259939,
+  "tags": {
+    "name": "Ischigualasto",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

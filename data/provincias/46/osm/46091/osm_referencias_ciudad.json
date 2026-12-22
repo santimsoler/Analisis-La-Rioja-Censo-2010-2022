@@ -1,0 +1,167 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T11:52:19Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 6091440746,
+  "lat": -31.5716765,
+  "lon": -66.2333933,
+  "tags": {
+    "addr:city": "Ulapes",
+    "addr:full": "Facundo Quiroga",
+    "addr:place": "General San Martin",
+    "addr:postcode": "5473",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Distrital Dr. Diego Catalan - Ulapes",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460912155007",
+    "ref:sisa_tipologia": "ESCIE",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133189"
+  }
+},
+{
+  "type": "node",
+  "id": 12499998088,
+  "lat": -31.5726855,
+  "lon": -66.2324189,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 12499998089,
+  "lat": -31.5743503,
+  "lon": -66.2371798,
+  "tags": {
+    "amenity": "townhall",
+    "name": "Municipio"
+  }
+},
+{
+  "type": "node",
+  "id": 12499998090,
+  "lat": -31.5734716,
+  "lon": -66.2374735,
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela"
+  }
+},
+{
+  "type": "node",
+  "id": 12499998094,
+  "lat": -31.5729643,
+  "lon": -66.2385088,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Iglesia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 12499998095,
+  "lat": -31.5723588,
+  "lon": -66.2368727,
+  "tags": {
+    "amenity": "police",
+    "name": "Policía"
+  }
+},
+{
+  "type": "way",
+  "id": 219793915,
+  "bounds": {
+    "minlat": -31.5732301,
+    "minlon": -66.2382004,
+    "maxlat": -31.5722010,
+    "maxlon": -66.2370621
+  },
+  "geometry": [
+    { "lat": -31.5732301, "lon": -66.2382004 },
+    { "lat": -31.5731708, "lon": -66.2371039 },
+    { "lat": -31.5722010, "lon": -66.2370621 },
+    { "lat": -31.5722911, "lon": -66.2381448 },
+    { "lat": -31.5732301, "lon": -66.2382004 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 219795886,
+  "bounds": {
+    "minlat": -31.5684675,
+    "minlon": -66.2334798,
+    "maxlat": -31.5675047,
+    "maxlon": -66.2325697
+  },
+  "geometry": [
+    { "lat": -31.5680169, "lon": -66.2334798 },
+    { "lat": -31.5675047, "lon": -66.2331848 },
+    { "lat": -31.5677158, "lon": -66.2326254 },
+    { "lat": -31.5683940, "lon": -66.2325697 },
+    { "lat": -31.5684675, "lon": -66.2333908 },
+    { "lat": -31.5684177, "lon": -66.2334325 },
+    { "lat": -31.5680169, "lon": -66.2334798 }
+  ],
+  "tags": {
+    "barrier": "wall",
+    "landuse": "cemetery"
+  }
+},
+{
+  "type": "way",
+  "id": 866429467,
+  "bounds": {
+    "minlat": -31.5699590,
+    "minlon": -66.2329566,
+    "maxlat": -31.5693835,
+    "maxlon": -66.2326037
+  },
+  "geometry": [
+    { "lat": -31.5694093, "lon": -66.2329566 },
+    { "lat": -31.5693835, "lon": -66.2326037 },
+    { "lat": -31.5699332, "lon": -66.2326202 },
+    { "lat": -31.5699590, "lon": -66.2329262 },
+    { "lat": -31.5694093, "lon": -66.2329566 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1066183127,
+  "bounds": {
+    "minlat": -31.5687874,
+    "minlon": -66.2351704,
+    "maxlat": -31.5682152,
+    "maxlon": -66.2348099
+  },
+  "geometry": [
+    { "lat": -31.5687664, "lon": -66.2348099 },
+    { "lat": -31.5682152, "lon": -66.2348160 },
+    { "lat": -31.5682204, "lon": -66.2351241 },
+    { "lat": -31.5687874, "lon": -66.2351704 },
+    { "lat": -31.5687664, "lon": -66.2348099 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+}
+
+  ]
+}

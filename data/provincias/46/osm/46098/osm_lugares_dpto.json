@@ -1,0 +1,101 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T11:56:26Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198417234,
+  "tags": {
+    "name": "Rivadavia",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198436710,
+  "tags": {
+    "alt_name": "San Jose de Vinchina",
+    "name": "Villa San José de Vinchina",
+    "place": "village",
+    "population": "2401",
+    "population:date": "2010",
+    "source:population": "wikipedia",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2287800",
+    "wikipedia": "es:Villa San José de Vinchina"
+  }
+},
+{
+  "type": "node",
+  "id": 198448201,
+  "tags": {
+    "name": "El Horno",
+    "place": "neighbourhood",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198453384,
+  "tags": {
+    "name": "Jagüé",
+    "place": "village",
+    "population": "230",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5671044",
+    "wikipedia": "es:Alto Jagüé"
+  }
+},
+{
+  "type": "node",
+  "id": 198454511,
+  "tags": {
+    "name": "La Banda",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454929,
+  "tags": {
+    "name": "Potrero Grande",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772219,
+  "tags": {
+    "name": "Buena Vista",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772824,
+  "tags": {
+    "ele": "1800",
+    "name": "Bajo Jagüe",
+    "place": "hamlet",
+    "wikipedia": "es:Bajo Jagüé"
+  }
+},
+{
+  "type": "node",
+  "id": 13917650957,
+  "tags": {
+    "name": "Valle Hermoso",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

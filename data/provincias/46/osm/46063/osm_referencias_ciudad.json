@@ -1,0 +1,395 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T10:47:25Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2500819000,
+  "lat": -30.6260604,
+  "lon": -66.2608425,
+  "tags": {
+    "addr:city": "Olta",
+    "addr:full": "Pelagio B. Luna 256",
+    "addr:place": "General Belgrano",
+    "addr:postcode": "5383",
+    "addr:street": "Avenida Perón",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Distrital Luis Aldo Motta - Olta",
+    "opening_hours": "24/7",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460632155014",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133197"
+  }
+},
+{
+  "type": "node",
+  "id": 3757286562,
+  "lat": -30.6299207,
+  "lon": -66.2631449,
+  "tags": {
+    "addr:city": "Olta",
+    "addr:housenumber": "388",
+    "addr:postcode": "5383",
+    "addr:street": "Jose Santos Salinas",
+    "amenity": "school",
+    "name": "Escuela Normal Superior Republica de Haiti",
+    "operator:type": "public",
+    "ref:cue": "460049400"
+  }
+},
+{
+  "type": "node",
+  "id": 4218422552,
+  "lat": -30.6319288,
+  "lon": -66.2590830,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4218441747,
+  "lat": -30.6330964,
+  "lon": -66.2644436,
+  "tags": {
+    "amenity": "place_of_worship"
+  }
+},
+{
+  "type": "node",
+  "id": 4218454493,
+  "lat": -30.6304575,
+  "lon": -66.2680487,
+  "tags": {
+    "amenity": "police"
+  }
+},
+{
+  "type": "node",
+  "id": 4378003620,
+  "lat": -30.6315629,
+  "lon": -66.2658084,
+  "tags": {
+    "addr:city": "Olta",
+    "addr:postcode": "5383",
+    "addr:street": "Félix Abdala",
+    "amenity": "fire_station",
+    "name": "Cuartel de Bomberos"
+  }
+},
+{
+  "type": "node",
+  "id": 5349449697,
+  "lat": -30.6303784,
+  "lon": -66.2614556,
+  "tags": {
+    "addr:city": "Olta",
+    "addr:housenumber": "198",
+    "addr:postcode": "5383",
+    "addr:street": "Jose Santos Salinas",
+    "amenity": "school",
+    "contact:facebook": "https://www.facebook.com/olta.belgrano/",
+    "name": "Municipalidad del Departamento General Belgrano",
+    "phone": "+54 3826 491620"
+  }
+},
+{
+  "type": "node",
+  "id": 5349761405,
+  "lat": -30.6295906,
+  "lon": -66.2680992,
+  "tags": {
+    "addr:city": "Olta",
+    "addr:housenumber": "150",
+    "addr:postcode": "5383",
+    "addr:street": "San Martín",
+    "amenity": "school",
+    "name": "Esuela Prmaria 267 General Angel Vicente Peñaloza J.C.",
+    "operator:type": "public",
+    "ref:cue": "460052400"
+  }
+},
+{
+  "type": "node",
+  "id": 5349762068,
+  "lat": -30.6305890,
+  "lon": -66.2680245,
+  "tags": {
+    "addr:city": "Olta",
+    "addr:postcode": "5383",
+    "addr:street": "San Martín",
+    "amenity": "place_of_worship",
+    "name": "Nuestra Señora de la Candelaria",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 5350031945,
+  "lat": -30.6410430,
+  "lon": -66.2435578,
+  "tags": {
+    "addr:city": "Loma Blanca",
+    "addr:postcode": "5381",
+    "addr:street": "Avenida Angel Vicente Peñaloza",
+    "amenity": "school",
+    "check_date": "2026-04-03",
+    "name": "Escuela Primaria N° 186 Coronel Felipe Varela",
+    "operator:type": "public",
+    "ref:cue": "460049300"
+  }
+},
+{
+  "type": "node",
+  "id": 5350031946,
+  "lat": -30.6403212,
+  "lon": -66.2439604,
+  "tags": {
+    "addr:city": "Loma Blanca",
+    "addr:postcode": "5381",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela Secundaria de Loma Blanca",
+    "operator:type": "public",
+    "ref:cue": "460049200"
+  }
+},
+{
+  "type": "node",
+  "id": 7887661060,
+  "lat": -30.6270651,
+  "lon": -66.2710546,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Parroquía Nuestra Señora de la Merced",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 215667391,
+  "bounds": {
+    "minlat": -30.6413166,
+    "minlon": -66.2431124,
+    "maxlat": -30.6406397,
+    "maxlon": -66.2422976
+  },
+  "geometry": [
+    { "lat": -30.6406397, "lon": -66.2429977 },
+    { "lat": -30.6407545, "lon": -66.2422976 },
+    { "lat": -30.6413166, "lon": -66.2424263 },
+    { "lat": -30.6412098, "lon": -66.2431124 },
+    { "lat": -30.6406397, "lon": -66.2429977 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 219154104,
+  "bounds": {
+    "minlat": -30.6263538,
+    "minlon": -66.2612648,
+    "maxlat": -30.6256522,
+    "maxlon": -66.2602040
+  },
+  "geometry": [
+    { "lat": -30.6256753, "lon": -66.2612648 },
+    { "lat": -30.6263538, "lon": -66.2612165 },
+    { "lat": -30.6263077, "lon": -66.2602040 },
+    { "lat": -30.6261692, "lon": -66.2602147 },
+    { "lat": -30.6260076, "lon": -66.2604977 },
+    { "lat": -30.6259522, "lon": -66.2605366 },
+    { "lat": -30.6259338, "lon": -66.2605996 },
+    { "lat": -30.6256522, "lon": -66.2609966 },
+    { "lat": -30.6256753, "lon": -66.2612648 }
+  ],
+  "tags": {
+    "addr:city": "Olta",
+    "addr:street": "Avenida Perón",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Aldo Motta"
+  }
+},
+{
+  "type": "way",
+  "id": 242622007,
+  "bounds": {
+    "minlat": -30.6364096,
+    "minlon": -66.2682834,
+    "maxlat": -30.6349191,
+    "maxlon": -66.2664795
+  },
+  "geometry": [
+    { "lat": -30.6364096, "lon": -66.2682275 },
+    { "lat": -30.6363496, "lon": -66.2665341 },
+    { "lat": -30.6362975, "lon": -66.2664795 },
+    { "lat": -30.6349256, "lon": -66.2665334 },
+    { "lat": -30.6349191, "lon": -66.2670979 },
+    { "lat": -30.6354124, "lon": -66.2671922 },
+    { "lat": -30.6353298, "lon": -66.2681444 },
+    { "lat": -30.6363692, "lon": -66.2682834 },
+    { "lat": -30.6364096, "lon": -66.2682275 }
+  ],
+  "tags": {
+    "addr:city": "Olta",
+    "addr:postcode": "5383",
+    "landuse": "cemetery",
+    "name": "Cementerio",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 265724804,
+  "bounds": {
+    "minlat": -30.6310259,
+    "minlon": -66.2678372,
+    "maxlat": -30.6302470,
+    "maxlon": -66.2667679
+  },
+  "geometry": [
+    { "lat": -30.6302715, "lon": -66.2677979 },
+    { "lat": -30.6302470, "lon": -66.2677259 },
+    { "lat": -30.6302899, "lon": -66.2668074 },
+    { "lat": -30.6303169, "lon": -66.2667679 },
+    { "lat": -30.6309879, "lon": -66.2667774 },
+    { "lat": -30.6310259, "lon": -66.2668214 },
+    { "lat": -30.6309865, "lon": -66.2677668 },
+    { "lat": -30.6309438, "lon": -66.2678372 },
+    { "lat": -30.6302715, "lon": -66.2677979 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 554300343,
+  "bounds": {
+    "minlat": -30.6345986,
+    "minlon": -66.2618862,
+    "maxlat": -30.6333523,
+    "maxlon": -66.2596868
+  },
+  "geometry": [
+    { "lat": -30.6333523, "lon": -66.2617923 },
+    { "lat": -30.6334839, "lon": -66.2597592 },
+    { "lat": -30.6335300, "lon": -66.2596868 },
+    { "lat": -30.6345640, "lon": -66.2598665 },
+    { "lat": -30.6345986, "lon": -66.2599497 },
+    { "lat": -30.6343378, "lon": -66.2618648 },
+    { "lat": -30.6342478, "lon": -66.2618862 },
+    { "lat": -30.6333523, "lon": -66.2617923 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 554300345,
+  "bounds": {
+    "minlat": -30.6303998,
+    "minlon": -66.2635888,
+    "maxlat": -30.6295837,
+    "maxlon": -66.2626545
+  },
+  "geometry": [
+    { "lat": -30.6295837, "lon": -66.2634879 },
+    { "lat": -30.6296293, "lon": -66.2635463 },
+    { "lat": -30.6303130, "lon": -66.2635888 },
+    { "lat": -30.6303663, "lon": -66.2635410 },
+    { "lat": -30.6303998, "lon": -66.2627500 },
+    { "lat": -30.6303557, "lon": -66.2626934 },
+    { "lat": -30.6296598, "lon": -66.2626545 },
+    { "lat": -30.6296019, "lon": -66.2627182 },
+    { "lat": -30.6295837, "lon": -66.2634879 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 554330023,
+  "bounds": {
+    "minlat": -30.6377743,
+    "minlon": -66.2681483,
+    "maxlat": -30.6372304,
+    "maxlon": -66.2676605
+  },
+  "geometry": [
+    { "lat": -30.6372304, "lon": -66.2681483 },
+    { "lat": -30.6372339, "lon": -66.2677987 },
+    { "lat": -30.6375469, "lon": -66.2678007 },
+    { "lat": -30.6375522, "lon": -66.2676605 },
+    { "lat": -30.6377621, "lon": -66.2676686 },
+    { "lat": -30.6377743, "lon": -66.2678129 },
+    { "lat": -30.6377533, "lon": -66.2678556 },
+    { "lat": -30.6372304, "lon": -66.2681483 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Los Olivares"
+  }
+},
+{
+  "type": "way",
+  "id": 554330068,
+  "bounds": {
+    "minlat": -30.6321811,
+    "minlon": -66.2597137,
+    "maxlat": -30.6314759,
+    "maxlon": -66.2593945
+  },
+  "geometry": [
+    { "lat": -30.6315141, "lon": -66.2596460 },
+    { "lat": -30.6314759, "lon": -66.2595876 },
+    { "lat": -30.6314854, "lon": -66.2594490 },
+    { "lat": -30.6315581, "lon": -66.2593945 },
+    { "lat": -30.6320985, "lon": -66.2594585 },
+    { "lat": -30.6321691, "lon": -66.2595759 },
+    { "lat": -30.6321811, "lon": -66.2596647 },
+    { "lat": -30.6321671, "lon": -66.2597137 },
+    { "lat": -30.6315141, "lon": -66.2596460 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1202593703,
+  "bounds": {
+    "minlat": -30.6256887,
+    "minlon": -66.2513725,
+    "maxlat": -30.6254022,
+    "maxlon": -66.2508101
+  },
+  "geometry": [
+    { "lat": -30.6254022, "lon": -66.2509775 },
+    { "lat": -30.6256110, "lon": -66.2508101 },
+    { "lat": -30.6256887, "lon": -66.2513725 },
+    { "lat": -30.6254022, "lon": -66.2509775 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+}
+
+  ]
+}

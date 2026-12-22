@@ -1,0 +1,166 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T09:19:54Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198399443,
+  "tags": {
+    "name": "Los Molinos",
+    "place": "village",
+    "population": "244",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6682976",
+    "wikipedia": "es:Los Molinos (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198410820,
+  "tags": {
+    "name": "Pinchas",
+    "place": "village",
+    "population": "390",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6076128",
+    "wikipedia": "es:Pinchas"
+  }
+},
+{
+  "type": "node",
+  "id": 198422709,
+  "tags": {
+    "name": "San Pedro",
+    "place": "village",
+    "population": "298",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7415099",
+    "wikipedia": "es:San Pedro (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198431985,
+  "tags": {
+    "name": "Udpinango",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q25407886",
+    "wikipedia": "es:Udpinango"
+  }
+},
+{
+  "type": "node",
+  "id": 198437698,
+  "tags": {
+    "name": "Agua Blanca",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4694423",
+    "wikipedia": "es:Agua Blanca (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198439186,
+  "tags": {
+    "name": "Anillaco",
+    "place": "village",
+    "population": "1365",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2103589",
+    "wikipedia": "es:Anillaco"
+  }
+},
+{
+  "type": "node",
+  "id": 198439187,
+  "tags": {
+    "name": "Aminga",
+    "place": "village",
+    "population": "833",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q940540",
+    "wikipedia": "es:Aminga"
+  }
+},
+{
+  "type": "node",
+  "id": 198439202,
+  "tags": {
+    "name": "Anjullón",
+    "place": "village",
+    "population": "418",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q539225",
+    "wikipedia": "es:Anjullón"
+  }
+},
+{
+  "type": "node",
+  "id": 198444097,
+  "tags": {
+    "name": "Chuquis",
+    "place": "village",
+    "population": "236",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5116504",
+    "wikipedia": "es:Chuquis"
+  }
+},
+{
+  "type": "node",
+  "id": 198448203,
+  "tags": {
+    "name": "El Huaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454740,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562345,
+  "tags": {
+    "name": "Puerta del Cura",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562346,
+  "tags": {
+    "name": "Santa Vera Cruz",
+    "place": "village",
+    "population": "123",
+    "wikidata": "Q7419972",
+    "wikipedia": "es:Santa Vera Cruz (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442229,
+  "tags": {
+    "ele": "1500",
+    "name": "Las Peñas",
+    "place": "hamlet",
+    "wikidata": "Q23542464",
+    "wikipedia": "es:Las Peñas (La Rioja)"
+  }
+}
+
+  ]
+}

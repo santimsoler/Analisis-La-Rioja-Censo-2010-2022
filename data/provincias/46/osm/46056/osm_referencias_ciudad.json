@@ -1,0 +1,220 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T10:35:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 5350031930,
+  "lat": -30.5066792,
+  "lon": -66.5287020,
+  "tags": {
+    "addr:city": "Tama",
+    "addr:postcode": "5385",
+    "addr:street": "7 De Octubre",
+    "amenity": "school",
+    "name": "Esc.N°080 Provincia De La Pampaj.C.",
+    "operator:type": "public",
+    "ref:cue": "460048700"
+  }
+},
+{
+  "type": "node",
+  "id": 5350031941,
+  "lat": -30.5089839,
+  "lon": -66.5282758,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Nuestra Señora del Rosario de Tama",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 5350031942,
+  "lat": -30.5093206,
+  "lon": -66.5296073,
+  "tags": {
+    "addr:city": "Tama",
+    "addr:postcode": "5385",
+    "amenity": "townhall",
+    "contact:facebook": "https://www.facebook.com/municipalidaddetama.larioja?lst=1323346442%3A100003889844055%3A1516403264",
+    "name": "Municipalidad De Tama"
+  }
+},
+{
+  "type": "node",
+  "id": 7387098576,
+  "lat": -30.5058571,
+  "lon": -66.5293730,
+  "tags": {
+    "addr:city": "Tama",
+    "addr:full": "Bazan Y Bustos 1",
+    "addr:place": "General Angel V Peñaloza",
+    "addr:postcode": "5380",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Distrital Jose Francisco De La Vega - Tama",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460562155013",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133196"
+  }
+},
+{
+  "type": "way",
+  "id": 190903667,
+  "bounds": {
+    "minlat": -30.5134796,
+    "minlon": -66.5384383,
+    "maxlat": -30.5123335,
+    "maxlon": -66.5370757
+  },
+  "geometry": [
+    { "lat": -30.5126015, "lon": -66.5384383 },
+    { "lat": -30.5134796, "lon": -66.5380843 },
+    { "lat": -30.5131838, "lon": -66.5370757 },
+    { "lat": -30.5124083, "lon": -66.5373998 },
+    { "lat": -30.5123335, "lon": -66.5375907 },
+    { "lat": -30.5126015, "lon": -66.5384383 }
+  ],
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Cementerio de Tama"
+  }
+},
+{
+  "type": "way",
+  "id": 267304978,
+  "bounds": {
+    "minlat": -30.5093804,
+    "minlon": -66.5294010,
+    "maxlat": -30.5082112,
+    "maxlon": -66.5284570
+  },
+  "geometry": [
+    { "lat": -30.5093804, "lon": -66.5294010 },
+    { "lat": -30.5083292, "lon": -66.5294005 },
+    { "lat": -30.5083212, "lon": -66.5293369 },
+    { "lat": -30.5082689, "lon": -66.5289186 },
+    { "lat": -30.5082112, "lon": -66.5284570 },
+    { "lat": -30.5084802, "lon": -66.5284771 },
+    { "lat": -30.5090114, "lon": -66.5285167 },
+    { "lat": -30.5091154, "lon": -66.5285245 },
+    { "lat": -30.5092836, "lon": -66.5285371 },
+    { "lat": -30.5093804, "lon": -66.5294010 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 554357058,
+  "bounds": {
+    "minlat": -30.5071623,
+    "minlon": -66.5294815,
+    "maxlat": -30.5063766,
+    "maxlon": -66.5283569
+  },
+  "geometry": [
+    { "lat": -30.5063766, "lon": -66.5294815 },
+    { "lat": -30.5064044, "lon": -66.5283569 },
+    { "lat": -30.5069712, "lon": -66.5283954 },
+    { "lat": -30.5070216, "lon": -66.5284247 },
+    { "lat": -30.5071623, "lon": -66.5294337 },
+    { "lat": -30.5071344, "lon": -66.5294630 },
+    { "lat": -30.5063766, "lon": -66.5294815 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 988475370,
+  "bounds": {
+    "minlat": -30.5063126,
+    "minlon": -66.5276306,
+    "maxlat": -30.5059364,
+    "maxlon": -66.5273854
+  },
+  "geometry": [
+    { "lat": -30.5059445, "lon": -66.5276306 },
+    { "lat": -30.5059364, "lon": -66.5274811 },
+    { "lat": -30.5060068, "lon": -66.5274017 },
+    { "lat": -30.5063026, "lon": -66.5273854 },
+    { "lat": -30.5063126, "lon": -66.5275745 },
+    { "lat": -30.5059445, "lon": -66.5276306 }
+  ],
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "Policia de Tama"
+  }
+},
+{
+  "type": "way",
+  "id": 988476042,
+  "bounds": {
+    "minlat": -30.5059948,
+    "minlon": -66.5294986,
+    "maxlat": -30.5056669,
+    "maxlon": -66.5293304
+  },
+  "geometry": [
+    { "lat": -30.5056669, "lon": -66.5294939 },
+    { "lat": -30.5056709, "lon": -66.5293374 },
+    { "lat": -30.5059304, "lon": -66.5293304 },
+    { "lat": -30.5059304, "lon": -66.5293655 },
+    { "lat": -30.5059948, "lon": -66.5293585 },
+    { "lat": -30.5059948, "lon": -66.5294565 },
+    { "lat": -30.5059244, "lon": -66.5294612 },
+    { "lat": -30.5057353, "lon": -66.5294752 },
+    { "lat": -30.5057312, "lon": -66.5294986 },
+    { "lat": -30.5056669, "lon": -66.5294939 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital de Tama"
+  }
+},
+{
+  "type": "way",
+  "id": 988476358,
+  "bounds": {
+    "minlat": -30.5016110,
+    "minlon": -66.5266008,
+    "maxlat": -30.5013615,
+    "maxlon": -66.5259003
+  },
+  "geometry": [
+    { "lat": -30.5013857, "lon": -66.5266008 },
+    { "lat": -30.5013615, "lon": -66.5259143 },
+    { "lat": -30.5015386, "lon": -66.5259003 },
+    { "lat": -30.5015507, "lon": -66.5261338 },
+    { "lat": -30.5014742, "lon": -66.5261385 },
+    { "lat": -30.5014782, "lon": -66.5261992 },
+    { "lat": -30.5016090, "lon": -66.5261852 },
+    { "lat": -30.5016110, "lon": -66.5264257 },
+    { "lat": -30.5014923, "lon": -66.5264327 },
+    { "lat": -30.5014903, "lon": -66.5265051 },
+    { "lat": -30.5015708, "lon": -66.5265051 },
+    { "lat": -30.5015748, "lon": -66.5265822 },
+    { "lat": -30.5013857, "lon": -66.5266008 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "Esuela"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T12:45:09Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3351216164,
+  "lat": -29.2823878,
+  "lon": -67.0194697,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Iglesia Ntra Sra de la Merced",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 3351219572,
+  "lat": -29.2771426,
+  "lon": -67.0213043,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Pileta municipal"
+  }
+},
+{
+  "type": "node",
+  "id": 3351224800,
+  "lat": -29.2834312,
+  "lon": -67.0223986,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Capilla de la Virgen India",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 3818056930,
+  "lat": -29.3082911,
+  "lon": -67.0186058,
+  "tags": {
+    "addr:city": "Villa Sanagasta",
+    "addr:street": "María Pozzoli",
+    "amenity": "school",
+    "name": "Escuela N° 11 ProvinciadeTucuman"
+  }
+},
+{
+  "type": "node",
+  "id": 7387098578,
+  "lat": -29.2823810,
+  "lon": -67.0201810,
+  "tags": {
+    "addr:city": "Villa Sanagasta",
+    "addr:full": "Sarmiento S/N",
+    "addr:place": "Sanagasta",
+    "addr:postcode": "5474",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Seccional Teresa De La Cruz Herrera - Sanagasta",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460142155031",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133217"
+  }
+},
+{
+  "type": "way",
+  "id": 328304686,
+  "bounds": {
+    "minlat": -29.2809795,
+    "minlon": -67.0211740,
+    "maxlat": -29.2807266,
+    "maxlon": -67.0209729
+  },
+  "geometry": [
+    { "lat": -29.2809795, "lon": -67.0209940 },
+    { "lat": -29.2809237, "lon": -67.0211740 },
+    { "lat": -29.2807266, "lon": -67.0210079 },
+    { "lat": -29.2807341, "lon": -67.0209729 },
+    { "lat": -29.2809795, "lon": -67.0209940 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 328305151,
+  "bounds": {
+    "minlat": -29.3089337,
+    "minlon": -67.0232672,
+    "maxlat": -29.3081395,
+    "maxlon": -67.0225875
+  },
+  "geometry": [
+    { "lat": -29.3089337, "lon": -67.0232672 },
+    { "lat": -29.3088426, "lon": -67.0225875 },
+    { "lat": -29.3081395, "lon": -67.0227213 },
+    { "lat": -29.3082063, "lon": -67.0232115 },
+    { "lat": -29.3089337, "lon": -67.0232672 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 775455294,
+  "bounds": {
+    "minlat": -29.2806612,
+    "minlon": -67.0114010,
+    "maxlat": -29.2795969,
+    "maxlon": -67.0098973
+  },
+  "geometry": [
+    { "lat": -29.2805914, "lon": -67.0114010 },
+    { "lat": -29.2806612, "lon": -67.0102609 },
+    { "lat": -29.2800646, "lon": -67.0101808 },
+    { "lat": -29.2799141, "lon": -67.0098973 },
+    { "lat": -29.2795969, "lon": -67.0101253 },
+    { "lat": -29.2798657, "lon": -67.0105012 },
+    { "lat": -29.2801828, "lon": -67.0108155 },
+    { "lat": -29.2802473, "lon": -67.0113764 },
+    { "lat": -29.2805914, "lon": -67.0114010 }
+  ],
+  "tags": {
+    "landuse": "cemetery"
+  }
+},
+{
+  "type": "way",
+  "id": 1272591372,
+  "bounds": {
+    "minlat": -29.2811219,
+    "minlon": -67.0090229,
+    "maxlat": -29.2809345,
+    "maxlon": -67.0083318
+  },
+  "geometry": [
+    { "lat": -29.2809753, "lon": -67.0090229 },
+    { "lat": -29.2811219, "lon": -67.0084018 },
+    { "lat": -29.2809345, "lon": -67.0083318 },
+    { "lat": -29.2809753, "lon": -67.0090229 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1436940742,
+  "bounds": {
+    "minlat": -29.2890775,
+    "minlon": -67.0203808,
+    "maxlat": -29.2884774,
+    "maxlon": -67.0197733
+  },
+  "geometry": [
+    { "lat": -29.2884774, "lon": -67.0203567 },
+    { "lat": -29.2890459, "lon": -67.0203808 },
+    { "lat": -29.2890775, "lon": -67.0198792 },
+    { "lat": -29.2890225, "lon": -67.0197733 },
+    { "lat": -29.2884844, "lon": -67.0201917 },
+    { "lat": -29.2884774, "lon": -67.0203567 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza"
+  }
+}
+
+  ]
+}

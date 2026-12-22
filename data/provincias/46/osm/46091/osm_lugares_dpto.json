@@ -1,0 +1,395 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T11:49:14Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198406701,
+  "tags": {
+    "name": "Ñoqueve",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198412161,
+  "tags": {
+    "name": "Pozo de Piedra",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198423355,
+  "tags": {
+    "name": "San Solano",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428312,
+  "tags": {
+    "name": "El Tala",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198430349,
+  "tags": {
+    "name": "Totoral",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198431899,
+  "tags": {
+    "name": "Ulapes",
+    "place": "village",
+    "population": "3205",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2287778",
+    "wikimedia_commons": "Category:Ulapes",
+    "wikipedia": "es:Ulapes"
+  }
+},
+{
+  "type": "node",
+  "id": 198437978,
+  "tags": {
+    "name": "Aguayo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439913,
+  "tags": {
+    "name": "Bajo Hondo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198443662,
+  "tags": {
+    "name": "Chepes",
+    "place": "village",
+    "population": "9781",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q1857870",
+    "wikimedia_commons": "Category:Chepes",
+    "wikipedia": "es:Chepes"
+  }
+},
+{
+  "type": "node",
+  "id": 198443672,
+  "tags": {
+    "alt_name": "Villa Chepes;Chepes Norte",
+    "name": "Chepes Viejo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 198446685,
+  "tags": {
+    "name": "Cuatro Esquinas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446891,
+  "tags": {
+    "name": "Desiderio Tello",
+    "place": "village",
+    "population": "733",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5264227",
+    "wikipedia": "es:Desiderio Tello"
+  }
+},
+{
+  "type": "node",
+  "id": 198447359,
+  "tags": {
+    "name": "El Abra",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447588,
+  "tags": {
+    "name": "El Cadillo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5821118",
+    "wikimedia_commons": "Category:El Cadillo",
+    "wikipedia": "es:El Cadillo"
+  }
+},
+{
+  "type": "node",
+  "id": 198447604,
+  "tags": {
+    "name": "El Caldén",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198449042,
+  "tags": {
+    "name": "El Rodeo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454749,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198456288,
+  "tags": {
+    "name": "La Jarilla",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198457753,
+  "tags": {
+    "name": "Estancia La Represa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 2259525054,
+  "tags": {
+    "name": "Corral de Isaac",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760641,
+  "tags": {
+    "name": "Aero Club",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760642,
+  "tags": {
+    "name": "Comercio",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760644,
+  "tags": {
+    "name": "Facundo Quiroga",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760645,
+  "tags": {
+    "name": "Jardín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760646,
+  "tags": {
+    "name": "Kolping",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760647,
+  "tags": {
+    "name": "La Bascula",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760648,
+  "tags": {
+    "name": "Las Toscas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4191760649,
+  "tags": {
+    "name": "Virgen de la Merced",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647980,
+  "tags": {
+    "alt_name": "Santa Cruz Chepes",
+    "name": "Santa Cruz",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6173833539,
+  "tags": {
+    "name": "Barrio El Alto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9045728067,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9054767178,
+  "tags": {
+    "fixme": "Revisar si el conjunto de casas tiene nombre oficial",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9054786369,
+  "tags": {
+    "fixme": "Revisar si el conjunto de casas tiene nombre oficial",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9773869524,
+  "tags": {
+    "name": "Barrio Hospital",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9773869526,
+  "tags": {
+    "name": "Barrio El Triangulo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9773869527,
+  "tags": {
+    "name": "Barrio 3 de Junio",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9773869528,
+  "tags": {
+    "name": "Barrio Nueva Esperanza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13854763568,
+  "tags": {
+    "name": "Barrio Apache",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13918120016,
+  "tags": {
+    "alt_name": "El Totoral",
+    "name": "El Totoral de las Sierras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918194162,
+  "tags": {
+    "name": "Chelcos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 14436826058,
+  "tags": {
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14436915731,
+  "tags": {
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14436915732,
+  "tags": {
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14436915733,
+  "tags": {
+    "name": "La Paz",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

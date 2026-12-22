@@ -1,0 +1,309 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T10:49:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198397764,
+  "tags": {
+    "name": "Loma Larga",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198404513,
+  "tags": {
+    "name": "Mollaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198405488,
+  "tags": {
+    "name": "Nácate",
+    "place": "village",
+    "population": "359",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7071364",
+    "wikipedia": "es:Nácate"
+  }
+},
+{
+  "type": "node",
+  "id": 198419122,
+  "tags": {
+    "name": "San Antonio",
+    "place": "village",
+    "population": "1335",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q3946723",
+    "wikipedia": "es:San Antonio (General Juan Facundo Quiroga)"
+  }
+},
+{
+  "type": "node",
+  "id": 198429023,
+  "tags": {
+    "name": "Tasquín",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439696,
+  "tags": {
+    "name": "Atiles",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q23675922",
+    "wikipedia": "es:Atiles"
+  }
+},
+{
+  "type": "node",
+  "id": 198442467,
+  "tags": {
+    "name": "Carrizal",
+    "place": "village",
+    "population": "144",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q23754932",
+    "wikipedia": "es:Carrizal (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198448600,
+  "tags": {
+    "name": "El Portezuelo",
+    "place": "village",
+    "population": "1017",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7231716",
+    "wikimedia_commons": "Category:Portezuelo, La Rioja",
+    "wikipedia": "es:Portezuelo (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198454185,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 2595225136,
+  "tags": {
+    "name": "Malanzán",
+    "place": "village",
+    "population": "1335",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2287520",
+    "wikipedia": "es:Malanzán"
+  }
+},
+{
+  "type": "node",
+  "id": 4378037246,
+  "tags": {
+    "name": "Hostería Los Caudillos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4378037255,
+  "tags": {
+    "name": "San Nicolás",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647992,
+  "tags": {
+    "alt_name": "Tuani",
+    "ele": "1410",
+    "name": "Tuaní",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647994,
+  "tags": {
+    "ele": "1000",
+    "name": "Puluchan",
+    "place": "hamlet",
+    "source:name": "Mapa Educativo Nacional",
+    "wikidata": "Q140295380"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647997,
+  "tags": {
+    "ele": "675.769",
+    "name": "Tosquea",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647999,
+  "tags": {
+    "name": "Salana",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648005,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648922,
+  "tags": {
+    "name": "Santa Lucia",
+    "note": "En Argemaps figura con el nombre de San Pedro. Desconozco donde desempatar.\n-30.770519, -66.958199",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648930,
+  "tags": {
+    "ele": "1000",
+    "name": "Pacatala",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5539190499,
+  "tags": {
+    "name": "Solca",
+    "place": "hamlet",
+    "wikidata": "Q23675919",
+    "wikipedia": "es:Solca (Argentina)"
+  }
+},
+{
+  "type": "node",
+  "id": 6466966838,
+  "tags": {
+    "name": "Baldes de Funes",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7641217104,
+  "tags": {
+    "name": "Tres Cruces",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8451374701,
+  "tags": {
+    "name": "Difunta Correa",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9333215857,
+  "tags": {
+    "alt_name": "Chimenea;Cheminea",
+    "name": "La Chimenea",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9695548060,
+  "tags": {
+    "name": "Barrio el Jardín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13915067462,
+  "tags": {
+    "name": "El Quemado",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13915691312,
+  "tags": {
+    "name": "Río de las Cañas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13917868643,
+  "tags": {
+    "name": "Río Grande",
+    "place": "hamlet",
+    "source:name": "Mapa Educativo Nacional"
+  }
+},
+{
+  "type": "node",
+  "id": 13917974239,
+  "tags": {
+    "name": "La Playa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13918860510,
+  "tags": {
+    "name": "Las Cortaderas",
+    "place": "hamlet",
+    "source:name": "registro nacional de localidades/asentamientos;fuentes educativas/provinciales"
+  }
+},
+{
+  "type": "node",
+  "id": 13918882626,
+  "tags": {
+    "name": "Los Algarrobos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13956595068,
+  "tags": {
+    "name": "El Carrizalillo",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

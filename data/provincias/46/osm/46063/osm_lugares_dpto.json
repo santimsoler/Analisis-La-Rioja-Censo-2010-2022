@@ -1,0 +1,244 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T10:46:26Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198397695,
+  "tags": {
+    "name": "Loma Blanca",
+    "place": "village",
+    "population": "731",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4266071",
+    "wikipedia": "es:Loma Blanca"
+  }
+},
+{
+  "type": "node",
+  "id": 198407598,
+  "tags": {
+    "name": "Olta",
+    "place": "village",
+    "population": "4547",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2287530",
+    "wikimedia_commons": "Category:Olta, La Rioja",
+    "wikipedia": "es:Olta"
+  }
+},
+{
+  "type": "node",
+  "id": 198428620,
+  "tags": {
+    "name": "Talva",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198440707,
+  "tags": {
+    "fixme": "Poblacion estimada. Completar si se consigue el dato y borrar este fixme",
+    "name": "Bella Vista",
+    "place": "hamlet",
+    "population": "100",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikipedia": "es:Bella Vista (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198442775,
+  "tags": {
+    "name": "Castro Barros",
+    "place": "village",
+    "population": "116",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5050786",
+    "wikipedia": "es:Castro Barros (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198443358,
+  "tags": {
+    "name": "Chañar",
+    "place": "village",
+    "population": "903",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5088702",
+    "wikipedia": "es:Chañar (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198447769,
+  "tags": {
+    "name": "El Ciénago",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448365,
+  "tags": {
+    "name": "El Mollar",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647953,
+  "tags": {
+    "ele": "599.23",
+    "name": "Santa Bárbara",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647954,
+  "tags": {
+    "ele": "624.535",
+    "name": "Santa Lucia",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647955,
+  "tags": {
+    "ele": "550",
+    "name": "La Aguadita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647956,
+  "tags": {
+    "ele": "485.444",
+    "name": "Los Talar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647959,
+  "tags": {
+    "ele": "455.921",
+    "name": "Bajos de Lucas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647960,
+  "tags": {
+    "ele": "499.335",
+    "name": "San Nicolás",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648929,
+  "tags": {
+    "ele": "1327",
+    "name": "Puesto Santa Cruz",
+    "place": "hamlet",
+    "wikidata": "Q23759650",
+    "wikipedia": "es:Puesto Santa Cruz"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651512,
+  "tags": {
+    "ele": "400",
+    "name": "Baldes de Pacheco",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5216651517,
+  "tags": {
+    "ele": "413.31",
+    "name": "Santa Cruz",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5349762059,
+  "tags": {
+    "name": "Industria",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5770859650,
+  "tags": {
+    "name": "Polco",
+    "place": "hamlet",
+    "population": "80",
+    "wikidata": "Q7209221",
+    "wikipedia": "es:Polco"
+  }
+},
+{
+  "type": "node",
+  "id": 7641217104,
+  "tags": {
+    "name": "Tres Cruces",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9333215857,
+  "tags": {
+    "alt_name": "Chimenea;Cheminea",
+    "name": "La Chimenea",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9834782013,
+  "tags": {
+    "name": "Cortaderas",
+    "place": "hamlet",
+    "source": "IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 11257348965,
+  "tags": {
+    "name": "Las Huertas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13989018661,
+  "tags": {
+    "name": "Sierra de las Higueras",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

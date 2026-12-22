@@ -1,0 +1,261 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T10:33:14Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198398934,
+  "tags": {
+    "name": "Los Colorados",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198408062,
+  "tags": {
+    "name": "Paganzo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409846,
+  "tags": {
+    "name": "Patquía",
+    "place": "village",
+    "population": "1808",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2287812",
+    "wikimedia_commons": "Category:Patquía",
+    "wikipedia": "es:Patquía"
+  }
+},
+{
+  "type": "node",
+  "id": 198409853,
+  "tags": {
+    "name": "Patquía Viejo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198414866,
+  "tags": {
+    "name": "Punta de los Llanos",
+    "place": "village",
+    "population": "532",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7260571",
+    "wikipedia": "es:Punta de los Llanos"
+  }
+},
+{
+  "type": "node",
+  "id": 198423031,
+  "tags": {
+    "name": "San Ramón",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198429023,
+  "tags": {
+    "name": "Tasquín",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198431673,
+  "tags": {
+    "name": "Tuizón",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198438128,
+  "tags": {
+    "name": "Alcázar",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q23757173",
+    "wikipedia": "es:Alcázar (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198442467,
+  "tags": {
+    "name": "Carrizal",
+    "place": "village",
+    "population": "144",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q23754932",
+    "wikipedia": "es:Carrizal (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198447396,
+  "tags": {
+    "name": "El Alto",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454167,
+  "tags": {
+    "name": "La Aguadita",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 2727755665,
+  "tags": {
+    "name": "Tama",
+    "place": "village",
+    "population": "1164",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2287756",
+    "wikimedia_commons": "Category:Villa del Rosario de Tama",
+    "wikipedia": "es:Tama (Argentina)"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407528,
+  "tags": {
+    "name": "Lomita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437700,
+  "tags": {
+    "ele": "342.03",
+    "name": "San Nicolás",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647963,
+  "tags": {
+    "ele": "429.374",
+    "name": "La Cortada",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648924,
+  "tags": {
+    "ele": "639.888",
+    "name": "Las Pampas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648929,
+  "tags": {
+    "ele": "1327",
+    "name": "Puesto Santa Cruz",
+    "place": "hamlet",
+    "wikidata": "Q23759650",
+    "wikipedia": "es:Puesto Santa Cruz"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648930,
+  "tags": {
+    "ele": "1000",
+    "name": "Pacatala",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648935,
+  "tags": {
+    "name": "Colozacán",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648939,
+  "tags": {
+    "ele": "603.077",
+    "name": "Represa Del Monte",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648940,
+  "tags": {
+    "name": "Chila",
+    "place": "village",
+    "population": "179",
+    "wikidata": "Q23754269",
+    "wikipedia": "es:Chila (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 5215648948,
+  "tags": {
+    "ele": "538.735",
+    "name": "Bajo Verde",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9070402953,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9333215857,
+  "tags": {
+    "alt_name": "Chimenea;Cheminea",
+    "name": "La Chimenea",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11257348965,
+  "tags": {
+    "name": "Las Huertas",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

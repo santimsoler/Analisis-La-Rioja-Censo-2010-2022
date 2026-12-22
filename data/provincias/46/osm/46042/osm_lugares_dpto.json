@@ -1,0 +1,604 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T09:58:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198400261,
+  "tags": {
+    "name": "Los Sarmientos",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6683261",
+    "wikipedia": "es:Los Sarmientos (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198400401,
+  "tags": {
+    "name": "Los Tambillos",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198406671,
+  "tags": {
+    "name": "Nonogasta",
+    "place": "village",
+    "population": "6937",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q58387",
+    "wikipedia": "es:Nonogasta"
+  }
+},
+{
+  "type": "node",
+  "id": 198422401,
+  "tags": {
+    "name": "San Nicolás",
+    "place": "village",
+    "population": "153",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q374272",
+    "wikipedia": "es:San Nicolás (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198422492,
+  "tags": {
+    "ele": "1205",
+    "name": "Sañogasta",
+    "place": "village",
+    "population": "1805",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7429437",
+    "wikipedia": "es:Sañogasta"
+  }
+},
+{
+  "type": "node",
+  "id": 198423953,
+  "tags": {
+    "name": "Santa Florentina",
+    "place": "village",
+    "population": "129",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7419590",
+    "wikipedia": "es:Santa Florentina (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198429528,
+  "tags": {
+    "name": "Tilimuqui",
+    "place": "village",
+    "population": "279",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7802153",
+    "wikipedia": "es:Tilimuqui"
+  }
+},
+{
+  "type": "node",
+  "id": 198432888,
+  "tags": {
+    "name": "Vichigasta",
+    "place": "village",
+    "population": "3016",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7925260",
+    "wikipedia": "es:Vichigasta"
+  }
+},
+{
+  "type": "node",
+  "id": 198433555,
+  "tags": {
+    "name": "Villa Sanagasta",
+    "old_name": "Villa Bustos",
+    "place": "village",
+    "population": "2275",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q58388",
+    "wikipedia": "es:Villa Sanagasta"
+  }
+},
+{
+  "type": "node",
+  "id": 198439181,
+  "tags": {
+    "name": "Anguinán",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4764012",
+    "wikipedia": "es:Anguinán"
+  }
+},
+{
+  "type": "node",
+  "id": 198443869,
+  "tags": {
+    "name": "Chilecito",
+    "name:ru": "Чилесито",
+    "place": "town",
+    "population": "33724",
+    "source_ref": "http://geoengine.nga.mil/ftpdir/archive/vpf_data/v0soa.tar.gz",
+    "wikidata": "Q1072833",
+    "wikipedia": "es:Chilecito"
+  }
+},
+{
+  "type": "node",
+  "id": 198448203,
+  "tags": {
+    "name": "El Huaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454740,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 796673439,
+  "tags": {
+    "name": "San Lorenzo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796674219,
+  "tags": {
+    "name": "Barrio Poman",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796676768,
+  "tags": {
+    "name": "Barrio Castro y Bazan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796677134,
+  "tags": {
+    "name": "Barrio Tamberias del Inca",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796677135,
+  "tags": {
+    "name": "Barrio Latino Americano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796677303,
+  "tags": {
+    "name": "Barrio Parque",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796677304,
+  "tags": {
+    "name": "Barrio Independencia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678332,
+  "tags": {
+    "name": "Barrio Mis Montañas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678333,
+  "tags": {
+    "name": "Barrio Cablecarril",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678334,
+  "tags": {
+    "name": "Barrio Paiman (Sur)",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678335,
+  "tags": {
+    "name": "Barrio Paiman (Norte)",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796678336,
+  "tags": {
+    "name": "Barrio Fronteras Argentinas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796679671,
+  "tags": {
+    "name": "Barrio San Francisco",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796679672,
+  "tags": {
+    "name": "Barrio Mayo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796680006,
+  "tags": {
+    "name": "Barrio Rincón",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796680281,
+  "tags": {
+    "name": "Barrio Hospital",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796680282,
+  "tags": {
+    "name": "Barrio Santo Domingo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 796680623,
+  "tags": {
+    "name": "Barrio Altos de Inti Huasi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 802436849,
+  "tags": {
+    "ele": "1400",
+    "name": "Guanchín",
+    "place": "village",
+    "population": "284",
+    "wikidata": "Q5613582",
+    "wikipedia": "es:Guanchín"
+  }
+},
+{
+  "type": "node",
+  "id": 802498570,
+  "tags": {
+    "name": "La Puntilla",
+    "place": "suburb",
+    "wikidata": "Q6464670",
+    "wikipedia": "es:La Puntilla (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 1395240553,
+  "tags": {
+    "name": "El Trapiche",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3455715599,
+  "tags": {
+    "name": "San Miguel",
+    "place": "suburb",
+    "wikidata": "Q7414945",
+    "wikipedia": "es:San Miguel (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 3605626737,
+  "tags": {
+    "name": "Aicuña",
+    "place": "village",
+    "population": "219",
+    "wikidata": "Q4058877",
+    "wikipedia": "es:Aicuña"
+  }
+},
+{
+  "type": "node",
+  "id": 3605638348,
+  "tags": {
+    "name": "El Cardón",
+    "place": "hamlet",
+    "wikidata": "Q140327511"
+  }
+},
+{
+  "type": "node",
+  "id": 3936113163,
+  "tags": {
+    "ele": "1458",
+    "name": "Miranda",
+    "place": "village",
+    "population": "171",
+    "wikidata": "Q6872775",
+    "wikipedia": "es:Miranda (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 4402674222,
+  "tags": {
+    "name": "Malligasta",
+    "place": "village",
+    "population": "1668",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6744177",
+    "wikipedia": "es:Malligasta"
+  }
+},
+{
+  "type": "node",
+  "id": 4404167119,
+  "tags": {
+    "name": "Colonia Malligasta",
+    "place": "village",
+    "population": "482",
+    "wikidata": "Q5148243",
+    "wikipedia": "es:Colonia Malligasta"
+  }
+},
+{
+  "type": "node",
+  "id": 5017143484,
+  "tags": {
+    "name": "Barrio Hipólito Yrigoyen",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5017173434,
+  "tags": {
+    "name": "Barrio 147 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5018764973,
+  "tags": {
+    "name": "Barrio Italia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5018775247,
+  "tags": {
+    "name": "Barrio Parque Norte",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5018786107,
+  "tags": {
+    "name": "Barrio Sagrada Familia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5018801724,
+  "tags": {
+    "name": "Barrio Padre Inestal",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772204,
+  "tags": {
+    "ele": "1512.514",
+    "name": "Los Pastillos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407548,
+  "tags": {
+    "ele": "1500",
+    "name": "Las Higueritas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442229,
+  "tags": {
+    "ele": "1500",
+    "name": "Las Peñas",
+    "place": "hamlet",
+    "wikidata": "Q23542464",
+    "wikipedia": "es:Las Peñas (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 5468318747,
+  "tags": {
+    "name": "Chucuma",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5468322783,
+  "tags": {
+    "name": "Altos de Sañogasta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5468324823,
+  "tags": {
+    "name": "La Quinta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5468324824,
+  "tags": {
+    "name": "Ernesto Salvador Zalazar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5468324826,
+  "tags": {
+    "name": "3 de Febrero",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5519584861,
+  "tags": {
+    "name": "J. Argañaraz",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9804576175,
+  "tags": {
+    "name": "Barrio Los Cerros",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756591,
+  "tags": {
+    "name": "Barrio Jardín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756592,
+  "tags": {
+    "name": "Barrio Las Torres",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756593,
+  "tags": {
+    "name": "Barrio Puquial",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756594,
+  "tags": {
+    "name": "Barrio 80 Lotes",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756595,
+  "tags": {
+    "name": "Barrio Altos de Chilecito",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756596,
+  "tags": {
+    "name": "Barrio 53 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756597,
+  "tags": {
+    "name": "Barrio El Nevado",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10122756598,
+  "tags": {
+    "name": "Barrio Evita",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13680574161,
+  "tags": {
+    "name": "Barrio Tamberias del Inca",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

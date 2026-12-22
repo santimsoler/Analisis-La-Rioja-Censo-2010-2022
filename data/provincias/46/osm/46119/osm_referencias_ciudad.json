@@ -1,0 +1,271 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-28T02:16:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3593729311,
+  "lat": -28.3739800,
+  "lon": -67.0697039,
+  "tags": {
+    "addr:city": "Salicas",
+    "addr:housenumber": "Calle Urbana",
+    "addr:postcode": "5327",
+    "amenity": "place_of_worship",
+    "name": "Capilla San Francisco de Asis",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 5486815707,
+  "lat": -28.4568216,
+  "lon": -67.1211975,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5486917754,
+  "lat": -28.4256309,
+  "lon": -67.1102835,
+  "tags": {
+    "addr:city": "Los Robles",
+    "amenity": "place_of_worship",
+    "denomination": "catholic",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 5486917756,
+  "lat": -28.4260873,
+  "lon": -67.1076666,
+  "tags": {
+    "addr:city": "Salicas - San Blas (Los Robles)",
+    "addr:full": "Ruta Nacional N°40 S/N",
+    "addr:place": "San Blas De Los Sauces",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Distrital Dr. Osvaldo Polo - Los Robles",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460212155009",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133192"
+  }
+},
+{
+  "type": "node",
+  "id": 5486956631,
+  "lat": -28.4067289,
+  "lon": -67.0905629,
+  "tags": {
+    "addr:city": "San Blas de los Sauces",
+    "amenity": "school",
+    "name": "Escuela Especial n 3"
+  }
+},
+{
+  "type": "way",
+  "id": 228212458,
+  "bounds": {
+    "minlat": -28.3740487,
+    "minlon": -67.0709167,
+    "maxlat": -28.3734836,
+    "maxlon": -67.0701113
+  },
+  "geometry": [
+    { "lat": -28.3734870, "lon": -67.0709167 },
+    { "lat": -28.3734836, "lon": -67.0701224 },
+    { "lat": -28.3740323, "lon": -67.0701113 },
+    { "lat": -28.3740487, "lon": -67.0708886 },
+    { "lat": -28.3734870, "lon": -67.0709167 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza San Martín"
+  }
+},
+{
+  "type": "way",
+  "id": 228214233,
+  "bounds": {
+    "minlat": -28.3959052,
+    "minlon": -67.0795966,
+    "maxlat": -28.3949234,
+    "maxlon": -67.0780756
+  },
+  "geometry": [
+    { "lat": -28.3954282, "lon": -67.0795966 },
+    { "lat": -28.3949234, "lon": -67.0793531 },
+    { "lat": -28.3954004, "lon": -67.0780756 },
+    { "lat": -28.3959052, "lon": -67.0783191 },
+    { "lat": -28.3954282, "lon": -67.0795966 }
+  ],
+  "tags": {
+    "landuse": "cemetery"
+  }
+},
+{
+  "type": "way",
+  "id": 228216167,
+  "bounds": {
+    "minlat": -28.4140562,
+    "minlon": -67.0980850,
+    "maxlat": -28.4132291,
+    "maxlon": -67.0973237
+  },
+  "geometry": [
+    { "lat": -28.4140055, "lon": -67.0980850 },
+    { "lat": -28.4140562, "lon": -67.0975380 },
+    { "lat": -28.4132825, "lon": -67.0973237 },
+    { "lat": -28.4132291, "lon": -67.0979858 },
+    { "lat": -28.4140055, "lon": -67.0980850 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 228224245,
+  "bounds": {
+    "minlat": -28.4281342,
+    "minlon": -67.1128387,
+    "maxlat": -28.4276784,
+    "maxlon": -67.1121560
+  },
+  "geometry": [
+    { "lat": -28.4280956, "lon": -67.1128387 },
+    { "lat": -28.4281342, "lon": -67.1121745 },
+    { "lat": -28.4277903, "lon": -67.1121560 },
+    { "lat": -28.4276784, "lon": -67.1126906 },
+    { "lat": -28.4280956, "lon": -67.1128387 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 228226025,
+  "bounds": {
+    "minlat": -28.4407117,
+    "minlon": -67.1197748,
+    "maxlat": -28.4401248,
+    "maxlon": -67.1191047
+  },
+  "geometry": [
+    { "lat": -28.4406189, "lon": -67.1197748 },
+    { "lat": -28.4401248, "lon": -67.1196698 },
+    { "lat": -28.4402176, "lon": -67.1191047 },
+    { "lat": -28.4407117, "lon": -67.1192097 },
+    { "lat": -28.4406189, "lon": -67.1197748 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 228227517,
+  "bounds": {
+    "minlat": -28.4601553,
+    "minlon": -67.1225256,
+    "maxlat": -28.4597067,
+    "maxlon": -67.1219217
+  },
+  "geometry": [
+    { "lat": -28.4597067, "lon": -67.1224653 },
+    { "lat": -28.4598091, "lon": -67.1219217 },
+    { "lat": -28.4601553, "lon": -67.1219730 },
+    { "lat": -28.4600916, "lon": -67.1225256 },
+    { "lat": -28.4597067, "lon": -67.1224653 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza La Merced"
+  }
+},
+{
+  "type": "way",
+  "id": 353561652,
+  "bounds": {
+    "minlat": -28.3737004,
+    "minlon": -67.0718949,
+    "maxlat": -28.3733323,
+    "maxlon": -67.0711842
+  },
+  "geometry": [
+    { "lat": -28.3733700, "lon": -67.0718949 },
+    { "lat": -28.3733323, "lon": -67.0712110 },
+    { "lat": -28.3736674, "lon": -67.0711842 },
+    { "lat": -28.3737004, "lon": -67.0718681 },
+    { "lat": -28.3733700, "lon": -67.0718949 }
+  ],
+  "tags": {
+    "addr:city": "Salicas",
+    "addr:postcode": "5327",
+    "addr:street": "Ruta Nacional 40",
+    "amenity": "school",
+    "name": "Escuela Nº 24 \"Provincia del Neuquén\""
+  }
+},
+{
+  "type": "way",
+  "id": 353562195,
+  "bounds": {
+    "minlat": -28.3757330,
+    "minlon": -67.0708376,
+    "maxlat": -28.3752256,
+    "maxlon": -67.0702582
+  },
+  "geometry": [
+    { "lat": -28.3752563, "lon": -67.0708376 },
+    { "lat": -28.3752256, "lon": -67.0702663 },
+    { "lat": -28.3754428, "lon": -67.0702582 },
+    { "lat": -28.3754404, "lon": -67.0704460 },
+    { "lat": -28.3757330, "lon": -67.0704433 },
+    { "lat": -28.3757330, "lon": -67.0708135 },
+    { "lat": -28.3752563, "lon": -67.0708376 }
+  ],
+  "tags": {
+    "amenity": "townhall",
+    "name": "Municipalidad San Blas de Los Sauces"
+  }
+},
+{
+  "type": "way",
+  "id": 570732100,
+  "bounds": {
+    "minlat": -28.4297287,
+    "minlon": -67.1132179,
+    "maxlat": -28.4288510,
+    "maxlon": -67.1120535
+  },
+  "geometry": [
+    { "lat": -28.4297287, "lon": -67.1124039 },
+    { "lat": -28.4295699, "lon": -67.1129100 },
+    { "lat": -28.4293459, "lon": -67.1128074 },
+    { "lat": -28.4291778, "lon": -67.1132179 },
+    { "lat": -28.4288510, "lon": -67.1130728 },
+    { "lat": -28.4289412, "lon": -67.1120535 },
+    { "lat": -28.4297287, "lon": -67.1124039 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela nº 62 Soberanía Argentina"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T09:51:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2242501756,
+  "lat": -30.3553296,
+  "lon": -66.3096388,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2025-03-07",
+    "name": "Terminal de Omnibus Chamical",
+    "public_transport": "station",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 3602617802,
+  "lat": -30.3620683,
+  "lon": -66.3038739,
+  "tags": {
+    "amenity": "police",
+    "name": "Policía Caminera"
+  }
+},
+{
+  "type": "node",
+  "id": 3602627897,
+  "lat": -30.3528162,
+  "lon": -66.3099152,
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela N° 171 \"Provincia de Corrientes\"",
+    "operator": "Ministerio de Educación de la Provincia de La Rioja"
+  }
+},
+{
+  "type": "node",
+  "id": 4231129511,
+  "lat": -30.3828604,
+  "lon": -66.3015366,
+  "tags": {
+    "addr:city": "Chamical",
+    "addr:postcode": "5380",
+    "addr:street": "Calle Pública - Los Talas",
+    "amenity": "school",
+    "name": "Escuela N° 306 \"20 de Mayo\""
+  }
+},
+{
+  "type": "node",
+  "id": 4892485083,
+  "lat": -30.3598671,
+  "lon": -66.3136413,
+  "tags": {
+    "addr:city": "Chamical",
+    "addr:housenumber": "37",
+    "addr:postcode": "5380",
+    "addr:street": "Rosario Vera Peñaloza",
+    "amenity": "school",
+    "name": "Escuela 258 \"Rosario Vera Peñaloza\""
+  }
+},
+{
+  "type": "node",
+  "id": 6439811736,
+  "lat": -30.3649457,
+  "lon": -66.3159334,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Iglesia de los Mártires"
+  }
+},
+{
+  "type": "node",
+  "id": 7387098573,
+  "lat": -30.3658810,
+  "lon": -66.3174150,
+  "tags": {
+    "addr:city": "Chamical",
+    "addr:full": "Constantino Carbel Esquina El Chaco S/N",
+    "addr:street": "Constantino Carbel",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Zonal Luis Agote - Chamical",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460352155035",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133227"
+  }
+},
+{
+  "type": "node",
+  "id": 9200491404,
+  "lat": -30.3579297,
+  "lon": -66.3161883,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clinica Regional de los Llanos",
+    "wikidata": "Q105133181"
+  }
+},
+{
+  "type": "node",
+  "id": 9218987737,
+  "lat": -30.3689008,
+  "lon": -66.3126639,
+  "tags": {
+    "amenity": "university",
+    "name": "Universidad Nacional De La Rioja - Sede Chamical"
+  }
+},
+{
+  "type": "way",
+  "id": 122890497,
+  "bounds": {
+    "minlat": -30.3602604,
+    "minlon": -66.3137029,
+    "maxlat": -30.3587525,
+    "maxlon": -66.3119600
+  },
+  "geometry": [
+    { "lat": -30.3602604, "lon": -66.3129066 },
+    { "lat": -30.3595918, "lon": -66.3119600 },
+    { "lat": -30.3587525, "lon": -66.3127562 },
+    { "lat": -30.3594211, "lon": -66.3137029 },
+    { "lat": -30.3602604, "lon": -66.3129066 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza San Martín"
+  }
+},
+{
+  "type": "way",
+  "id": 122890630,
+  "bounds": {
+    "minlat": -30.3661469,
+    "minlon": -66.3174056,
+    "maxlat": -30.3648057,
+    "maxlon": -66.3158546
+  },
+  "geometry": [
+    { "lat": -30.3661469, "lon": -66.3166948 },
+    { "lat": -30.3655476, "lon": -66.3158546 },
+    { "lat": -30.3651681, "lon": -66.3162182 },
+    { "lat": -30.3648057, "lon": -66.3165655 },
+    { "lat": -30.3654050, "lon": -66.3174056 },
+    { "lat": -30.3657671, "lon": -66.3170587 },
+    { "lat": -30.3661469, "lon": -66.3166948 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Castro Barros"
+  }
+},
+{
+  "type": "way",
+  "id": 242499359,
+  "bounds": {
+    "minlat": -30.3595054,
+    "minlon": -66.3218785,
+    "maxlat": -30.3580423,
+    "maxlon": -66.3201829
+  },
+  "geometry": [
+    { "lat": -30.3595054, "lon": -66.3210846 },
+    { "lat": -30.3588590, "lon": -66.3201829 },
+    { "lat": -30.3580423, "lon": -66.3209545 },
+    { "lat": -30.3586578, "lon": -66.3218785 },
+    { "lat": -30.3595054, "lon": -66.3210846 }
+  ],
+  "tags": {
+    "barrier": "wall",
+    "landuse": "cemetery",
+    "name": "Cementerio El Salvador"
+  }
+},
+{
+  "type": "way",
+  "id": 265723653,
+  "bounds": {
+    "minlat": -30.3529925,
+    "minlon": -66.3144907,
+    "maxlat": -30.3525255,
+    "maxlon": -66.3134800
+  },
+  "geometry": [
+    { "lat": -30.3525515, "lon": -66.3144907 },
+    { "lat": -30.3525255, "lon": -66.3134800 },
+    { "lat": -30.3529925, "lon": -66.3140930 },
+    { "lat": -30.3525515, "lon": -66.3144907 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 686978420,
+  "bounds": {
+    "minlat": -30.3650139,
+    "minlon": -66.3160072,
+    "maxlat": -30.3647322,
+    "maxlon": -66.3156435
+  },
+  "geometry": [
+    { "lat": -30.3648936, "lon": -66.3160072 },
+    { "lat": -30.3650139, "lon": -66.3158916 },
+    { "lat": -30.3649862, "lon": -66.3158529 },
+    { "lat": -30.3649665, "lon": -66.3158719 },
+    { "lat": -30.3648029, "lon": -66.3156435 },
+    { "lat": -30.3647322, "lon": -66.3157115 },
+    { "lat": -30.3648941, "lon": -66.3159375 },
+    { "lat": -30.3648642, "lon": -66.3159662 },
+    { "lat": -30.3648936, "lon": -66.3160072 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "denomination": "catholic",
+    "description": "en la Iglesia está la gruta de los mártires riojanos Carlos de Dios Murias y Gabriel Longeville",
+    "name": "Parroquia de Chamical",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 774711696,
+  "bounds": {
+    "minlat": -30.3594907,
+    "minlon": -66.3111484,
+    "maxlat": -30.3589312,
+    "maxlon": -66.3104364
+  },
+  "geometry": [
+    { "lat": -30.3589312, "lon": -66.3107308 },
+    { "lat": -30.3591234, "lon": -66.3104364 },
+    { "lat": -30.3594907, "lon": -66.3106711 },
+    { "lat": -30.3592195, "lon": -66.3111484 },
+    { "lat": -30.3589312, "lon": -66.3107308 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 774711715,
+  "bounds": {
+    "minlat": -30.3788352,
+    "minlon": -66.3162260,
+    "maxlat": -30.3777031,
+    "maxlon": -66.3152640
+  },
+  "geometry": [
+    { "lat": -30.3781181, "lon": -66.3162260 },
+    { "lat": -30.3788352, "lon": -66.3158431 },
+    { "lat": -30.3777031, "lon": -66.3152640 },
+    { "lat": -30.3781181, "lon": -66.3162260 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 866456196,
+  "bounds": {
+    "minlat": -30.3587499,
+    "minlon": -66.3118730,
+    "maxlat": -30.3577910,
+    "maxlon": -66.3103160
+  },
+  "geometry": [
+    { "lat": -30.3580896, "lon": -66.3118730 },
+    { "lat": -30.3577910, "lon": -66.3114738 },
+    { "lat": -30.3581039, "lon": -66.3108383 },
+    { "lat": -30.3582503, "lon": -66.3107951 },
+    { "lat": -30.3583537, "lon": -66.3106953 },
+    { "lat": -30.3584111, "lon": -66.3105888 },
+    { "lat": -30.3584484, "lon": -66.3104657 },
+    { "lat": -30.3584140, "lon": -66.3103260 },
+    { "lat": -30.3584369, "lon": -66.3103160 },
+    { "lat": -30.3587499, "lon": -66.3106953 },
+    { "lat": -30.3580896, "lon": -66.3118730 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 866456197,
+  "bounds": {
+    "minlat": -30.3580494,
+    "minlon": -66.3128845,
+    "maxlat": -30.3569929,
+    "maxlon": -66.3115869
+  },
+  "geometry": [
+    { "lat": -30.3580494, "lon": -66.3120261 },
+    { "lat": -30.3577307, "lon": -66.3115869 },
+    { "lat": -30.3569929, "lon": -66.3128412 },
+    { "lat": -30.3571652, "lon": -66.3128845 },
+    { "lat": -30.3577077, "lon": -66.3125617 },
+    { "lat": -30.3580494, "lon": -66.3120261 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 866456198,
+  "bounds": {
+    "minlat": -30.3584226,
+    "minlon": -66.3129643,
+    "maxlat": -30.3578226,
+    "maxlon": -66.3121492
+  },
+  "geometry": [
+    { "lat": -30.3578226, "lon": -66.3126349 },
+    { "lat": -30.3580838, "lon": -66.3121492 },
+    { "lat": -30.3584226, "lon": -66.3125617 },
+    { "lat": -30.3582188, "lon": -66.3129643 },
+    { "lat": -30.3578226, "lon": -66.3126349 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 866456208,
+  "bounds": {
+    "minlat": -30.3597135,
+    "minlon": -66.3247824,
+    "maxlat": -30.3586570,
+    "maxlon": -66.3234516
+  },
+  "geometry": [
+    { "lat": -30.3596216, "lon": -66.3234516 },
+    { "lat": -30.3597135, "lon": -66.3234615 },
+    { "lat": -30.3588981, "lon": -66.3247824 },
+    { "lat": -30.3586570, "lon": -66.3244131 },
+    { "lat": -30.3596216, "lon": -66.3234516 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 866469323,
+  "bounds": {
+    "minlat": -30.3594915,
+    "minlon": -66.3105869,
+    "maxlat": -30.3584487,
+    "maxlon": -66.3090163
+  },
+  "geometry": [
+    { "lat": -30.3588464, "lon": -66.3105869 },
+    { "lat": -30.3584487, "lon": -66.3100557 },
+    { "lat": -30.3586961, "lon": -66.3099716 },
+    { "lat": -30.3592372, "lon": -66.3090163 },
+    { "lat": -30.3593369, "lon": -66.3091656 },
+    { "lat": -30.3594915, "lon": -66.3094966 },
+    { "lat": -30.3588464, "lon": -66.3105869 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1018616339,
+  "bounds": {
+    "minlat": -30.3582396,
+    "minlon": -66.3106184,
+    "maxlat": -30.3581433,
+    "maxlon": -66.3105065
+  },
+  "geometry": [
+    { "lat": -30.3582193, "lon": -66.3105169 },
+    { "lat": -30.3582048, "lon": -66.3105087 },
+    { "lat": -30.3581888, "lon": -66.3105065 },
+    { "lat": -30.3581731, "lon": -66.3105106 },
+    { "lat": -30.3581593, "lon": -66.3105203 },
+    { "lat": -30.3581491, "lon": -66.3105348 },
+    { "lat": -30.3581436, "lon": -66.3105524 },
+    { "lat": -30.3581433, "lon": -66.3105711 },
+    { "lat": -30.3581484, "lon": -66.3105888 },
+    { "lat": -30.3581582, "lon": -66.3106036 },
+    { "lat": -30.3581712, "lon": -66.3106137 },
+    { "lat": -30.3581863, "lon": -66.3106184 },
+    { "lat": -30.3582019, "lon": -66.3106173 },
+    { "lat": -30.3582163, "lon": -66.3106106 },
+    { "lat": -30.3582282, "lon": -66.3105988 },
+    { "lat": -30.3582362, "lon": -66.3105832 },
+    { "lat": -30.3582396, "lon": -66.3105655 },
+    { "lat": -30.3582377, "lon": -66.3105470 },
+    { "lat": -30.3582307, "lon": -66.3105301 },
+    { "lat": -30.3582193, "lon": -66.3105169 }
+  ],
+  "tags": {
+    "addr:city": "Chamical",
+    "addr:housenumber": "63",
+    "addr:postcode": "5380",
+    "addr:street": "Avenida Perón",
+    "description": "Estatua del Sagrado Corazón de Jesús",
+    "leisure": "park",
+    "operator": "Victor Hugo Bustamante"
+  }
+},
+{
+  "type": "way",
+  "id": 1174842130,
+  "bounds": {
+    "minlat": -30.3653272,
+    "minlon": -66.3196825,
+    "maxlat": -30.3650431,
+    "maxlon": -66.3194108
+  },
+  "geometry": [
+    { "lat": -30.3652246, "lon": -66.3196825 },
+    { "lat": -30.3650431, "lon": -66.3194108 },
+    { "lat": -30.3652746, "lon": -66.3194311 },
+    { "lat": -30.3653272, "lon": -66.3194311 },
+    { "lat": -30.3652622, "lon": -66.3195497 },
+    { "lat": -30.3652246, "lon": -66.3196825 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+}
+
+  ]
+}

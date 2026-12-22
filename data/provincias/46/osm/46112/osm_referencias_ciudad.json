@@ -1,0 +1,671 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-24T11:04:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2088670547,
+  "lat": -31.3429214,
+  "lon": -66.5894514,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Terminal de Omnibus",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 3416870111,
+  "lat": -31.3407500,
+  "lon": -66.5934988,
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:postcode": "5470",
+    "addr:street": "Avenida 9 de Julio",
+    "amenity": "townhall",
+    "contact:facebook": "https://www.facebook.com/MunicipiodeChepes/",
+    "name": "Municipalidad del Departamento Rosario Vera Peñaloza"
+  }
+},
+{
+  "type": "node",
+  "id": 3416872423,
+  "lat": -31.3329956,
+  "lon": -66.5860343,
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:postcode": "5470",
+    "addr:street": "Heroes de malvinas",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 114 Nicolas Lanzillotto",
+    "official_name": "Escuela Nº 114 Nicolas Lanzillotto",
+    "ref:cue": "460047100"
+  }
+},
+{
+  "type": "node",
+  "id": 3812092559,
+  "lat": -31.3316321,
+  "lon": -66.5860833,
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:postcode": "5470",
+    "addr:street": "Héroes de Malvinas",
+    "amenity": "university",
+    "name": "Sede Universitaria de Chepes"
+  }
+},
+{
+  "type": "node",
+  "id": 4110464165,
+  "lat": -31.3489107,
+  "lon": -66.5918668,
+  "tags": {
+    "addr:city": "Chepes La Rioja",
+    "addr:postcode": "5470",
+    "addr:street": "Av. Circunvalacion",
+    "description": "Este polideportivo cuenta con distintos edificios donde se realizan actividades como básquet, bochas, GYM, etc. También cuenta con un albergue estudiantil que aloja a chicos del interior del Dpto.",
+    "leisure": "sports_centre",
+    "name": "Ciudad Deportiva"
+  }
+},
+{
+  "type": "node",
+  "id": 4111980610,
+  "lat": -31.3389902,
+  "lon": -66.5946913,
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:postcode": "5470",
+    "addr:street": "juan Facundo Quiroga",
+    "amenity": "community_centre",
+    "description": "Institucion deportiva,también cumple otras funciones sociales tales como bailes, peñas folclóricas, actos escolares, religiosos y los fines de semanas bingo familiar",
+    "leisure": "sports_centre",
+    "name": "Polideportivo Sadi Saddi",
+    "opening_hours": "24/7",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "node",
+  "id": 4111980611,
+  "lat": -31.3369636,
+  "lon": -66.5928953,
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:full": "San Juan Y Angel Vicente Peñaloza S/N",
+    "addr:place": "Rosario Vera Peñaloza",
+    "addr:postcode": "5470",
+    "addr:street": "San Juan",
+    "amenity": "hospital",
+    "description": "Mediano riesgo con internación con cuidados especiales",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital Zonal Luis Pasteur - Chepes",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10461122155036",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133230"
+  }
+},
+{
+  "type": "node",
+  "id": 4218387469,
+  "lat": -31.3401183,
+  "lon": -66.5796381,
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:housenumber": "787",
+    "addr:postcode": "5470",
+    "addr:street": "Avenida San Martín",
+    "amenity": "hospital",
+    "description": "sucursal de Farmacia",
+    "healthcare": "hospital",
+    "name": "F. María de la Salid II"
+  }
+},
+{
+  "type": "node",
+  "id": 4379910847,
+  "lat": -31.3379960,
+  "lon": -66.5889287,
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:postcode": "5470",
+    "addr:street": "Avenida Belgrano",
+    "amenity": "fire_station",
+    "description": "El cuartel de Bomberos se encuentra ubicado en Av. Belgrano norte de la ciudad de Chepes, fue creado el 01/01/200.",
+    "name": "Cuartel de Bomberos de la Ciudad de Chepes"
+  }
+},
+{
+  "type": "node",
+  "id": 4379928830,
+  "lat": -31.3402980,
+  "lon": -66.5913905,
+  "tags": {
+    "addr:street": "Av. 9 de Julio",
+    "amenity": "police",
+    "description": "(03821) 429107 ",
+    "name": "Unidad Regional Quinta- Chepes-"
+  }
+},
+{
+  "type": "node",
+  "id": 5053931623,
+  "lat": -31.3435388,
+  "lon": -66.5852041,
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:postcode": "5470",
+    "addr:street": "Roque Saenz Peña",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 255 Joaquin Victor Gonzalez",
+    "operator:type": "public",
+    "ref:cue": "460047700"
+  }
+},
+{
+  "type": "node",
+  "id": 6173833537,
+  "lat": -31.3396385,
+  "lon": -66.5938666,
+  "tags": {
+    "amenity": "school",
+    "name": "CEJA Centro Educativo Para Jovenes y Adultos"
+  }
+},
+{
+  "type": "node",
+  "id": 6173833547,
+  "lat": -31.3326854,
+  "lon": -66.5856671,
+  "tags": {
+    "amenity": "school",
+    "name": "Colegio Provincial de Chepes"
+  }
+},
+{
+  "type": "node",
+  "id": 7891718059,
+  "lat": -31.3436954,
+  "lon": -66.5925124,
+  "tags": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 7891718066,
+  "lat": -31.3420527,
+  "lon": -66.5886841,
+  "tags": {
+    "amenity": "police"
+  }
+},
+{
+  "type": "way",
+  "id": 193521641,
+  "bounds": {
+    "minlat": -31.3415926,
+    "minlon": -66.6048609,
+    "maxlat": -31.3402411,
+    "maxlon": -66.6023504
+  },
+  "geometry": [
+    { "lat": -31.3403831, "lon": -66.6048609 },
+    { "lat": -31.3402411, "lon": -66.6035896 },
+    { "lat": -31.3403877, "lon": -66.6035735 },
+    { "lat": -31.3412307, "lon": -66.6023611 },
+    { "lat": -31.3413132, "lon": -66.6023504 },
+    { "lat": -31.3415926, "lon": -66.6047322 },
+    { "lat": -31.3410589, "lon": -66.6048290 },
+    { "lat": -31.3403831, "lon": -66.6048609 }
+  ],
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Cementerio de Chepes"
+  }
+},
+{
+  "type": "way",
+  "id": 193545998,
+  "bounds": {
+    "minlat": -31.3380004,
+    "minlon": -66.5921365,
+    "maxlat": -31.3370932,
+    "maxlon": -66.5913642
+  },
+  "geometry": [
+    { "lat": -31.3371650, "lon": -66.5918948 },
+    { "lat": -31.3371115, "lon": -66.5918362 },
+    { "lat": -31.3371041, "lon": -66.5917169 },
+    { "lat": -31.3370932, "lon": -66.5915412 },
+    { "lat": -31.3370932, "lon": -66.5914929 },
+    { "lat": -31.3371207, "lon": -66.5914714 },
+    { "lat": -31.3374328, "lon": -66.5914274 },
+    { "lat": -31.3378812, "lon": -66.5913642 },
+    { "lat": -31.3379225, "lon": -66.5914071 },
+    { "lat": -31.3379649, "lon": -66.5917852 },
+    { "lat": -31.3380004, "lon": -66.5920615 },
+    { "lat": -31.3379561, "lon": -66.5921365 },
+    { "lat": -31.3376649, "lon": -66.5920882 },
+    { "lat": -31.3374293, "lon": -66.5920009 },
+    { "lat": -31.3371650, "lon": -66.5918948 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Eva Perón"
+  }
+},
+{
+  "type": "way",
+  "id": 334625589,
+  "bounds": {
+    "minlat": -31.3440788,
+    "minlon": -66.5945542,
+    "maxlat": -31.3430857,
+    "maxlon": -66.5936192
+  },
+  "geometry": [
+    { "lat": -31.3431829, "lon": -66.5945542 },
+    { "lat": -31.3430857, "lon": -66.5937655 },
+    { "lat": -31.3439885, "lon": -66.5936192 },
+    { "lat": -31.3440788, "lon": -66.5944485 },
+    { "lat": -31.3431829, "lon": -66.5945542 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza 25 de Mayo"
+  }
+},
+{
+  "type": "way",
+  "id": 334625590,
+  "bounds": {
+    "minlat": -31.3478870,
+    "minlon": -66.5972768,
+    "maxlat": -31.3464792,
+    "maxlon": -66.5957150
+  },
+  "geometry": [
+    { "lat": -31.3466572, "lon": -66.5972768 },
+    { "lat": -31.3464792, "lon": -66.5958310 },
+    { "lat": -31.3476731, "lon": -66.5957150 },
+    { "lat": -31.3478870, "lon": -66.5971539 },
+    { "lat": -31.3466572, "lon": -66.5972768 }
+  ],
+  "tags": {
+    "leisure": "stadium",
+    "name": "Club Rieles Argentinos"
+  }
+},
+{
+  "type": "way",
+  "id": 346407415,
+  "bounds": {
+    "minlat": -31.3385248,
+    "minlon": -66.5871114,
+    "maxlat": -31.3381827,
+    "maxlon": -66.5865938
+  },
+  "geometry": [
+    { "lat": -31.3385248, "lon": -66.5871114 },
+    { "lat": -31.3381827, "lon": -66.5866493 },
+    { "lat": -31.3384669, "lon": -66.5865938 },
+    { "lat": -31.3385248, "lon": -66.5871114 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 369926097,
+  "bounds": {
+    "minlat": -31.3484184,
+    "minlon": -66.5929558,
+    "maxlat": -31.3470924,
+    "maxlon": -66.5915852
+  },
+  "geometry": [
+    { "lat": -31.3472280, "lon": -66.5929558 },
+    { "lat": -31.3484184, "lon": -66.5927467 },
+    { "lat": -31.3482866, "lon": -66.5915852 },
+    { "lat": -31.3470924, "lon": -66.5917772 },
+    { "lat": -31.3472280, "lon": -66.5929558 }
+  ],
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:housenumber": "550",
+    "addr:postcode": "5470",
+    "addr:street": "Castro Barros",
+    "amenity": "school",
+    "description": "La escuela normal N° 03 es la primera escuela secundaria creada en la ciudad, en ella se recibieron los primeros maestros normales que obtenían su título al terminar el secundario. En el año 1.963 se crea el Dpto. de aplicación que en la actualidad es la",
+    "name": "Escuela Normal 3 Juan Facundo Quiroga",
+    "official_name": "Escuela Normal Superior Juan Facundo Quiroga",
+    "operator:type": "public",
+    "phone": "+54 3821 429110",
+    "ref:cue": "460047900"
+  }
+},
+{
+  "type": "way",
+  "id": 520522092,
+  "bounds": {
+    "minlat": -31.3325531,
+    "minlon": -66.5880395,
+    "maxlat": -31.3323409,
+    "maxlon": -66.5874196
+  },
+  "geometry": [
+    { "lat": -31.3325531, "lon": -66.5880291 },
+    { "lat": -31.3323654, "lon": -66.5880395 },
+    { "lat": -31.3323409, "lon": -66.5874299 },
+    { "lat": -31.3325286, "lon": -66.5874196 },
+    { "lat": -31.3325531, "lon": -66.5880291 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 575707602,
+  "bounds": {
+    "minlat": -31.3406373,
+    "minlon": -66.5793431,
+    "maxlat": -31.3400417,
+    "maxlon": -66.5764511
+  },
+  "geometry": [
+    { "lat": -31.3403290, "lon": -66.5793431 },
+    { "lat": -31.3401699, "lon": -66.5780470 },
+    { "lat": -31.3400417, "lon": -66.5764913 },
+    { "lat": -31.3403051, "lon": -66.5764511 },
+    { "lat": -31.3406373, "lon": -66.5792996 },
+    { "lat": -31.3403290, "lon": -66.5793431 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de la salud"
+  }
+},
+{
+  "type": "way",
+  "id": 659415232,
+  "bounds": {
+    "minlat": -31.3426553,
+    "minlon": -66.5911196,
+    "maxlat": -31.3421563,
+    "maxlon": -66.5905211
+  },
+  "geometry": [
+    { "lat": -31.3426553, "lon": -66.5910424 },
+    { "lat": -31.3422244, "lon": -66.5911196 },
+    { "lat": -31.3421563, "lon": -66.5905982 },
+    { "lat": -31.3425872, "lon": -66.5905211 },
+    { "lat": -31.3426553, "lon": -66.5910424 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Club Social y Deportivo Comercio"
+  }
+},
+{
+  "type": "way",
+  "id": 659415233,
+  "bounds": {
+    "minlat": -31.3417374,
+    "minlon": -66.5932448,
+    "maxlat": -31.3412220,
+    "maxlon": -66.5908979
+  },
+  "geometry": [
+    { "lat": -31.3417374, "lon": -66.5932054 },
+    { "lat": -31.3416353, "lon": -66.5922574 },
+    { "lat": -31.3415586, "lon": -66.5915465 },
+    { "lat": -31.3415019, "lon": -66.5910207 },
+    { "lat": -31.3414887, "lon": -66.5908979 },
+    { "lat": -31.3412220, "lon": -66.5909373 },
+    { "lat": -31.3413340, "lon": -66.5919760 },
+    { "lat": -31.3414159, "lon": -66.5927358 },
+    { "lat": -31.3414637, "lon": -66.5931797 },
+    { "lat": -31.3414707, "lon": -66.5932448 },
+    { "lat": -31.3417374, "lon": -66.5932054 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de los Jovenes"
+  }
+},
+{
+  "type": "way",
+  "id": 698329324,
+  "bounds": {
+    "minlat": -31.3404503,
+    "minlon": -66.5894634,
+    "maxlat": -31.3399858,
+    "maxlon": -66.5888701
+  },
+  "geometry": [
+    { "lat": -31.3400371, "lon": -66.5894634 },
+    { "lat": -31.3399858, "lon": -66.5889240 },
+    { "lat": -31.3403990, "lon": -66.5888701 },
+    { "lat": -31.3404503, "lon": -66.5894095 },
+    { "lat": -31.3400371, "lon": -66.5894634 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de la Cultura"
+  }
+},
+{
+  "type": "way",
+  "id": 773970175,
+  "bounds": {
+    "minlat": -31.3414788,
+    "minlon": -66.5804164,
+    "maxlat": -31.3405156,
+    "maxlon": -66.5800929
+  },
+  "geometry": [
+    { "lat": -31.3405156, "lon": -66.5802500 },
+    { "lat": -31.3414577, "lon": -66.5800929 },
+    { "lat": -31.3414788, "lon": -66.5802500 },
+    { "lat": -31.3405419, "lon": -66.5804164 },
+    { "lat": -31.3405156, "lon": -66.5802500 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 845886766,
+  "bounds": {
+    "minlat": -31.3442349,
+    "minlon": -66.5856315,
+    "maxlat": -31.3432538,
+    "maxlon": -66.5844644
+  },
+  "geometry": [
+    { "lat": -31.3433942, "lon": -66.5856315 },
+    { "lat": -31.3433684, "lon": -66.5856009 },
+    { "lat": -31.3432538, "lon": -66.5846735 },
+    { "lat": -31.3432828, "lon": -66.5846020 },
+    { "lat": -31.3440995, "lon": -66.5844644 },
+    { "lat": -31.3441590, "lon": -66.5844966 },
+    { "lat": -31.3442349, "lon": -66.5851876 },
+    { "lat": -31.3441947, "lon": -66.5851937 },
+    { "lat": -31.3442291, "lon": -66.5855056 },
+    { "lat": -31.3433942, "lon": -66.5856315 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 845886767,
+  "bounds": {
+    "minlat": -31.3408369,
+    "minlon": -66.5938712,
+    "maxlat": -31.3406152,
+    "maxlon": -66.5932357
+  },
+  "geometry": [
+    { "lat": -31.3406862, "lon": -66.5938712 },
+    { "lat": -31.3406635, "lon": -66.5936383 },
+    { "lat": -31.3406294, "lon": -66.5935884 },
+    { "lat": -31.3406209, "lon": -66.5935485 },
+    { "lat": -31.3406276, "lon": -66.5935077 },
+    { "lat": -31.3406478, "lon": -66.5934554 },
+    { "lat": -31.3406152, "lon": -66.5932524 },
+    { "lat": -31.3407090, "lon": -66.5932357 },
+    { "lat": -31.3407289, "lon": -66.5934254 },
+    { "lat": -31.3408084, "lon": -66.5934120 },
+    { "lat": -31.3408369, "lon": -66.5936483 },
+    { "lat": -31.3407544, "lon": -66.5936649 },
+    { "lat": -31.3407743, "lon": -66.5938545 },
+    { "lat": -31.3406862, "lon": -66.5938712 }
+  ],
+  "tags": {
+    "amenity": "townhall",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 845886779,
+  "bounds": {
+    "minlat": -31.3320465,
+    "minlon": -66.5865948,
+    "maxlat": -31.3313098,
+    "maxlon": -66.5852554
+  },
+  "geometry": [
+    { "lat": -31.3313697, "lon": -66.5865948 },
+    { "lat": -31.3313098, "lon": -66.5852834 },
+    { "lat": -31.3319986, "lon": -66.5852554 },
+    { "lat": -31.3320465, "lon": -66.5865807 },
+    { "lat": -31.3313697, "lon": -66.5865948 }
+  ],
+  "tags": {
+    "amenity": "university"
+  }
+},
+{
+  "type": "way",
+  "id": 845886780,
+  "bounds": {
+    "minlat": -31.3334882,
+    "minlon": -66.5865208,
+    "maxlat": -31.3325186,
+    "maxlon": -66.5852167
+  },
+  "geometry": [
+    { "lat": -31.3325846, "lon": -66.5865208 },
+    { "lat": -31.3325186, "lon": -66.5852940 },
+    { "lat": -31.3334882, "lon": -66.5852167 },
+    { "lat": -31.3333561, "lon": -66.5864436 },
+    { "lat": -31.3329899, "lon": -66.5864802 },
+    { "lat": -31.3325846, "lon": -66.5865208 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 845886783,
+  "bounds": {
+    "minlat": -31.3445381,
+    "minlon": -66.5788752,
+    "maxlat": -31.3434916,
+    "maxlon": -66.5777272
+  },
+  "geometry": [
+    { "lat": -31.3436133, "lon": -66.5788752 },
+    { "lat": -31.3434916, "lon": -66.5778828 },
+    { "lat": -31.3444164, "lon": -66.5777272 },
+    { "lat": -31.3445381, "lon": -66.5787197 },
+    { "lat": -31.3436133, "lon": -66.5788752 }
+  ],
+  "tags": {
+    "addr:city": "Chepes",
+    "addr:street": "Roque Saenz Peña",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela Provincial de Educación Técnica 1",
+    "official_name": "Escuela Provincial de Educación Técnica Nº 1",
+    "operator:type": "public",
+    "ref:cue": "460048000",
+    "short_name": "EPET 1"
+  }
+},
+{
+  "type": "way",
+  "id": 979896345,
+  "bounds": {
+    "minlat": -31.3431446,
+    "minlon": -66.6054477,
+    "maxlat": -31.3430374,
+    "maxlon": -66.6052369
+  },
+  "geometry": [
+    { "lat": -31.3431392, "lon": -66.6053728 },
+    { "lat": -31.3431446, "lon": -66.6054429 },
+    { "lat": -31.3430994, "lon": -66.6054477 },
+    { "lat": -31.3430976, "lon": -66.6054234 },
+    { "lat": -31.3430655, "lon": -66.6054268 },
+    { "lat": -31.3430633, "lon": -66.6053978 },
+    { "lat": -31.3430437, "lon": -66.6053999 },
+    { "lat": -31.3430374, "lon": -66.6053170 },
+    { "lat": -31.3430571, "lon": -66.6053149 },
+    { "lat": -31.3430542, "lon": -66.6052769 },
+    { "lat": -31.3430813, "lon": -66.6052740 },
+    { "lat": -31.3430788, "lon": -66.6052421 },
+    { "lat": -31.3431288, "lon": -66.6052369 },
+    { "lat": -31.3431302, "lon": -66.6052703 },
+    { "lat": -31.3431397, "lon": -66.6053653 },
+    { "lat": -31.3431392, "lon": -66.6053728 }
+  ],
+  "tags": {
+    "amenity": "police",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1272425659,
+  "bounds": {
+    "minlat": -31.3329727,
+    "minlon": -66.5896394,
+    "maxlat": -31.3327374,
+    "maxlon": -66.5889553
+  },
+  "geometry": [
+    { "lat": -31.3327374, "lon": -66.5889856 },
+    { "lat": -31.3329269, "lon": -66.5889553 },
+    { "lat": -31.3329727, "lon": -66.5896231 },
+    { "lat": -31.3327753, "lon": -66.5896394 },
+    { "lat": -31.3327374, "lon": -66.5889856 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+}
+
+  ]
+}

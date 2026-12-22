@@ -1,0 +1,189 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T11:56:26Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4477444829,
+  "lat": -28.7516518,
+  "lon": -68.2049749,
+  "tags": {
+    "addr:city": "Villa San Jose De Vinchina",
+    "addr:full": "Carlos Menem S/N",
+    "addr:place": "Vinchina",
+    "addr:postcode": "5357",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Distrital Ramon Linidor Martinez - Vinchina",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460982155018",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105197468"
+  }
+},
+{
+  "type": "node",
+  "id": 4477444831,
+  "lat": -28.7544337,
+  "lon": -68.2057005,
+  "tags": {
+    "amenity": "police",
+    "name": "Policía"
+  }
+},
+{
+  "type": "node",
+  "id": 4477444832,
+  "lat": -28.7576483,
+  "lon": -68.2065524,
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Primária N°73"
+  }
+},
+{
+  "type": "node",
+  "id": 4477444833,
+  "lat": -28.7538011,
+  "lon": -68.2041633,
+  "tags": {
+    "amenity": "townhall",
+    "name": "Municipio"
+  }
+},
+{
+  "type": "node",
+  "id": 4477444835,
+  "lat": -28.7715092,
+  "lon": -68.2092066,
+  "tags": {
+    "amenity": "school",
+    "name": "Colegio Provincial"
+  }
+},
+{
+  "type": "node",
+  "id": 4755456146,
+  "lat": -28.7497686,
+  "lon": -68.2117388,
+  "tags": {
+    "addr:city": "villa san jose de vinvhina",
+    "addr:postcode": "5357",
+    "addr:street": "lascarreras",
+    "leisure": "sports_centre",
+    "name": "polideportivo"
+  }
+},
+{
+  "type": "node",
+  "id": 13915151082,
+  "lat": -28.7618233,
+  "lon": -68.2082976,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Terminal de Omnibus"
+  }
+},
+{
+  "type": "node",
+  "id": 13915204931,
+  "lat": -28.7549444,
+  "lon": -68.2059212,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Iglesia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 228393243,
+  "bounds": {
+    "minlat": -28.7543526,
+    "minlon": -68.2054547,
+    "maxlat": -28.7531017,
+    "maxlon": -68.2043527
+  },
+  "geometry": [
+    { "lat": -28.7531017, "lon": -68.2051751 },
+    { "lat": -28.7538804, "lon": -68.2054547 },
+    { "lat": -28.7543526, "lon": -68.2046488 },
+    { "lat": -28.7535451, "lon": -68.2043527 },
+    { "lat": -28.7531017, "lon": -68.2051751 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza San Martín"
+  }
+},
+{
+  "type": "way",
+  "id": 228395402,
+  "bounds": {
+    "minlat": -28.7564907,
+    "minlon": -68.1999421,
+    "maxlat": -28.7552182,
+    "maxlon": -68.1985481
+  },
+  "geometry": [
+    { "lat": -28.7559428, "lon": -68.1999421 },
+    { "lat": -28.7552182, "lon": -68.1995185 },
+    { "lat": -28.7557806, "lon": -68.1985481 },
+    { "lat": -28.7564907, "lon": -68.1989963 },
+    { "lat": -28.7559428, "lon": -68.1999421 }
+  ],
+  "tags": {
+    "landuse": "cemetery"
+  }
+},
+{
+  "type": "way",
+  "id": 228395416,
+  "bounds": {
+    "minlat": -28.7566386,
+    "minlon": -68.2088057,
+    "maxlat": -28.7563033,
+    "maxlon": -68.2083268
+  },
+  "geometry": [
+    { "lat": -28.7565036, "lon": -68.2088057 },
+    { "lat": -28.7563033, "lon": -68.2087151 },
+    { "lat": -28.7564383, "lon": -68.2083268 },
+    { "lat": -28.7566386, "lon": -68.2084175 },
+    { "lat": -28.7565036, "lon": -68.2088057 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1526824545,
+  "bounds": {
+    "minlat": -28.7555569,
+    "minlon": -68.2061331,
+    "maxlat": -28.7551808,
+    "maxlon": -68.2056178
+  },
+  "geometry": [
+    { "lat": -28.7554229, "lon": -68.2061331 },
+    { "lat": -28.7551808, "lon": -68.2060309 },
+    { "lat": -28.7553148, "lon": -68.2056178 },
+    { "lat": -28.7555569, "lon": -68.2057200 },
+    { "lat": -28.7554229, "lon": -68.2061331 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza"
+  }
+}
+
+  ]
+}

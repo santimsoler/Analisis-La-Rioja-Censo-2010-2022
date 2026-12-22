@@ -1,0 +1,282 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-05-31T22:37:44Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1822459174,
+  "lat": -30.0410082,
+  "lon": -66.8807850,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4230998456,
+  "lat": -30.0266656,
+  "lon": -66.8878163,
+  "tags": {
+    "amenity": "police",
+    "name": "Control Fitosanitario"
+  }
+},
+{
+  "type": "node",
+  "id": 4747679029,
+  "lat": -30.0440537,
+  "lon": -66.8815214,
+  "tags": {
+    "amenity": "police",
+    "name": "Policía"
+  }
+},
+{
+  "type": "node",
+  "id": 4747679030,
+  "lat": -30.0441176,
+  "lon": -66.8803362,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 4747679033,
+  "lat": -30.0431901,
+  "lon": -66.8822133,
+  "tags": {
+    "amenity": "college",
+    "name": "Colegio Secondario"
+  }
+},
+{
+  "type": "node",
+  "id": 5186712629,
+  "lat": -30.0480450,
+  "lon": -66.8792586,
+  "tags": {
+    "addr:city": "Patquía",
+    "amenity": "place_of_worship",
+    "denomination": "roman_catholic",
+    "name": "Iglesia Santa Rosa de Lima",
+    "religion": "christian",
+    "wikimedia_commons": "Category:Parroquia Santa Rosa de Lima, Patquía"
+  }
+},
+{
+  "type": "node",
+  "id": 5186713062,
+  "lat": -30.0452308,
+  "lon": -66.8834040,
+  "tags": {
+    "addr:city": "Patquía",
+    "addr:street": "Avenida Juan Domingo Perón",
+    "amenity": "place_of_worship",
+    "denomination": "evangelical",
+    "name": "Iglesia Evangélica Ríos de Agua Viva",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 7387114985,
+  "lat": -30.0470400,
+  "lon": -66.8815630,
+  "tags": {
+    "addr:city": "Patquia",
+    "addr:full": "9 De Julio S/N",
+    "addr:place": "Independencia",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Seccional Santa Rosa De Lima - Patquia",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10461052155029",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133214"
+  }
+},
+{
+  "type": "node",
+  "id": 11374511499,
+  "lat": -30.0453680,
+  "lon": -66.8815443,
+  "tags": {
+    "amenity": "townhall",
+    "name": "Municipalidad"
+  }
+},
+{
+  "type": "node",
+  "id": 11374511500,
+  "lat": -30.0487241,
+  "lon": -66.8834648,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Bomberos"
+  }
+},
+{
+  "type": "way",
+  "id": 129847589,
+  "bounds": {
+    "minlat": -30.0509337,
+    "minlon": -66.8752505,
+    "maxlat": -30.0501007,
+    "maxlon": -66.8741086
+  },
+  "geometry": [
+    { "lat": -30.0506280, "lon": -66.8752505 },
+    { "lat": -30.0501007, "lon": -66.8750125 },
+    { "lat": -30.0504064, "lon": -66.8741086 },
+    { "lat": -30.0509337, "lon": -66.8743466 },
+    { "lat": -30.0506280, "lon": -66.8752505 }
+  ],
+  "tags": {
+    "landuse": "cemetery"
+  }
+},
+{
+  "type": "way",
+  "id": 171172694,
+  "bounds": {
+    "minlat": -30.0486456,
+    "minlon": -66.8802413,
+    "maxlat": -30.0474393,
+    "maxlon": -66.8793441
+  },
+  "geometry": [
+    { "lat": -30.0474393, "lon": -66.8799177 },
+    { "lat": -30.0475863, "lon": -66.8793441 },
+    { "lat": -30.0486456, "lon": -66.8796414 },
+    { "lat": -30.0484753, "lon": -66.8802413 },
+    { "lat": -30.0474393, "lon": -66.8799177 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 866456170,
+  "bounds": {
+    "minlat": -30.0461923,
+    "minlon": -66.8820482,
+    "maxlat": -30.0454135,
+    "maxlon": -66.8806545
+  },
+  "geometry": [
+    { "lat": -30.0457604, "lon": -66.8820482 },
+    { "lat": -30.0461923, "lon": -66.8807317 },
+    { "lat": -30.0460771, "lon": -66.8807093 },
+    { "lat": -30.0459456, "lon": -66.8806794 },
+    { "lat": -30.0458315, "lon": -66.8806545 },
+    { "lat": -30.0454135, "lon": -66.8818989 },
+    { "lat": -30.0457604, "lon": -66.8820482 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1064944622,
+  "bounds": {
+    "minlat": -30.0407590,
+    "minlon": -66.8790682,
+    "maxlat": -30.0404006,
+    "maxlon": -66.8785679
+  },
+  "geometry": [
+    { "lat": -30.0406893, "lon": -66.8790682 },
+    { "lat": -30.0404006, "lon": -66.8788502 },
+    { "lat": -30.0405569, "lon": -66.8785679 },
+    { "lat": -30.0407590, "lon": -66.8785990 },
+    { "lat": -30.0406893, "lon": -66.8790682 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1437152300,
+  "bounds": {
+    "minlat": -30.0457771,
+    "minlon": -66.8832583,
+    "maxlat": -30.0450189,
+    "maxlon": -66.8819904
+  },
+  "geometry": [
+    { "lat": -30.0450189, "lon": -66.8830777 },
+    { "lat": -30.0454271, "lon": -66.8832583 },
+    { "lat": -30.0457771, "lon": -66.8821630 },
+    { "lat": -30.0453793, "lon": -66.8819904 },
+    { "lat": -30.0450189, "lon": -66.8830777 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza"
+  }
+},
+{
+  "type": "way",
+  "id": 1437152301,
+  "bounds": {
+    "minlat": -30.0414406,
+    "minlon": -66.8815134,
+    "maxlat": -30.0410204,
+    "maxlon": -66.8806525
+  },
+  "geometry": [
+    { "lat": -30.0410204, "lon": -66.8814424 },
+    { "lat": -30.0412874, "lon": -66.8807973 },
+    { "lat": -30.0414406, "lon": -66.8806525 },
+    { "lat": -30.0412096, "lon": -66.8815134 },
+    { "lat": -30.0410204, "lon": -66.8814424 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza"
+  }
+},
+{
+  "type": "way",
+  "id": 1437152303,
+  "bounds": {
+    "minlat": -30.0408416,
+    "minlon": -66.8813592,
+    "maxlat": -30.0399604,
+    "maxlon": -66.8800181
+  },
+  "geometry": [
+    { "lat": -30.0407220, "lon": -66.8800181 },
+    { "lat": -30.0400370, "lon": -66.8805975 },
+    { "lat": -30.0399604, "lon": -66.8807584 },
+    { "lat": -30.0399639, "lon": -66.8808764 },
+    { "lat": -30.0400219, "lon": -66.8809810 },
+    { "lat": -30.0401938, "lon": -66.8811031 },
+    { "lat": -30.0408114, "lon": -66.8813592 },
+    { "lat": -30.0408416, "lon": -66.8812345 },
+    { "lat": -30.0402692, "lon": -66.8809153 },
+    { "lat": -30.0406825, "lon": -66.8802944 },
+    { "lat": -30.0407487, "lon": -66.8800691 },
+    { "lat": -30.0407220, "lon": -66.8800181 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza"
+  }
+}
+
+  ]
+}

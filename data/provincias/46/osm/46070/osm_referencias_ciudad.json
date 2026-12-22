@@ -1,0 +1,384 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T10:55:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 5192839821,
+  "lat": -30.8050154,
+  "lon": -66.6032909,
+  "tags": {
+    "amenity": "townhall",
+    "name": "Municipalidad Departamento Juan Facundo Quiroga"
+  }
+},
+{
+  "type": "node",
+  "id": 5194537236,
+  "lat": -30.8050669,
+  "lon": -66.6028507,
+  "tags": {
+    "amenity": "police",
+    "name": "Policía"
+  }
+},
+{
+  "type": "way",
+  "id": 253608461,
+  "bounds": {
+    "minlat": -30.8063739,
+    "minlon": -66.6203282,
+    "maxlat": -30.8055186,
+    "maxlon": -66.6192027
+  },
+  "geometry": [
+    { "lat": -30.8055331, "lon": -66.6203282 },
+    { "lat": -30.8063739, "lon": -66.6203134 },
+    { "lat": -30.8063594, "lon": -66.6192027 },
+    { "lat": -30.8055186, "lon": -66.6192175 },
+    { "lat": -30.8055223, "lon": -66.6194947 },
+    { "lat": -30.8055331, "lon": -66.6203282 }
+  ],
+  "tags": {
+    "landuse": "cemetery"
+  }
+},
+{
+  "type": "way",
+  "id": 253608767,
+  "bounds": {
+    "minlat": -30.8063426,
+    "minlon": -66.6032398,
+    "maxlat": -30.8059164,
+    "maxlon": -66.6024540
+  },
+  "geometry": [
+    { "lat": -30.8060671, "lon": -66.6032398 },
+    { "lat": -30.8063426, "lon": -66.6030646 },
+    { "lat": -30.8062098, "lon": -66.6025633 },
+    { "lat": -30.8060897, "lon": -66.6024540 },
+    { "lat": -30.8059271, "lon": -66.6026916 },
+    { "lat": -30.8059164, "lon": -66.6030456 },
+    { "lat": -30.8060671, "lon": -66.6032398 }
+  ],
+  "tags": {
+    "alt_name": "Plazoleta Divino Niño Jesús",
+    "leisure": "park",
+    "name": "Divino Niño Jesús"
+  }
+},
+{
+  "type": "way",
+  "id": 253608772,
+  "bounds": {
+    "minlat": -30.8048346,
+    "minlon": -66.6045284,
+    "maxlat": -30.8044370,
+    "maxlon": -66.6040189
+  },
+  "geometry": [
+    { "lat": -30.8045245, "lon": -66.6045063 },
+    { "lat": -30.8044370, "lon": -66.6041984 },
+    { "lat": -30.8044826, "lon": -66.6040965 },
+    { "lat": -30.8046634, "lon": -66.6040189 },
+    { "lat": -30.8047547, "lon": -66.6040522 },
+    { "lat": -30.8048346, "lon": -66.6043778 },
+    { "lat": -30.8048042, "lon": -66.6044465 },
+    { "lat": -30.8045739, "lon": -66.6045284 },
+    { "lat": -30.8045245, "lon": -66.6045063 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza San Martín"
+  }
+},
+{
+  "type": "way",
+  "id": 353324838,
+  "bounds": {
+    "minlat": -30.8080137,
+    "minlon": -66.6014164,
+    "maxlat": -30.8072672,
+    "maxlon": -66.6001609
+  },
+  "geometry": [
+    { "lat": -30.8075116, "lon": -66.6013564 },
+    { "lat": -30.8072672, "lon": -66.6003278 },
+    { "lat": -30.8077875, "lon": -66.6001609 },
+    { "lat": -30.8078778, "lon": -66.6002644 },
+    { "lat": -30.8079814, "lon": -66.6005890 },
+    { "lat": -30.8080137, "lon": -66.6007499 },
+    { "lat": -30.8080045, "lon": -66.6009645 },
+    { "lat": -30.8079745, "lon": -66.6011697 },
+    { "lat": -30.8077925, "lon": -66.6013615 },
+    { "lat": -30.8076025, "lon": -66.6014164 },
+    { "lat": -30.8075116, "lon": -66.6013564 }
+  ],
+  "tags": {
+    "addr:city": "Malanzan",
+    "addr:postcode": "5389",
+    "addr:street": "Avenida Los Caudillos",
+    "amenity": "school",
+    "name": "Escuela N°269"
+  }
+},
+{
+  "type": "way",
+  "id": 422548595,
+  "bounds": {
+    "minlat": -30.8056043,
+    "minlon": -66.6014893,
+    "maxlat": -30.8050681,
+    "maxlon": -66.6006562
+  },
+  "geometry": [
+    { "lat": -30.8050758, "lon": -66.6014893 },
+    { "lat": -30.8050681, "lon": -66.6006562 },
+    { "lat": -30.8053825, "lon": -66.6006697 },
+    { "lat": -30.8056043, "lon": -66.6008336 },
+    { "lat": -30.8055927, "lon": -66.6013276 },
+    { "lat": -30.8054712, "lon": -66.6014713 },
+    { "lat": -30.8050758, "lon": -66.6014893 }
+  ],
+  "tags": {
+    "addr:city": "Malanzan",
+    "addr:full": "Calle Principal S/N",
+    "addr:place": "General Juan F Quiroga",
+    "addr:postcode": "5385",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Distrital Gregorio Chávez - Malanzan",
+    "name:es": "Hospital Gregirio Chávez",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460702155011",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133193"
+  }
+},
+{
+  "type": "way",
+  "id": 778411814,
+  "bounds": {
+    "minlat": -30.8044675,
+    "minlon": -66.6039387,
+    "maxlat": -30.8042901,
+    "maxlon": -66.6036114
+  },
+  "geometry": [
+    { "lat": -30.8043869, "lon": -66.6039387 },
+    { "lat": -30.8044675, "lon": -66.6038958 },
+    { "lat": -30.8043661, "lon": -66.6036114 },
+    { "lat": -30.8042901, "lon": -66.6036463 },
+    { "lat": -30.8043869, "lon": -66.6039387 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Iglesia Nuestra Señora de Copacabana",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 866456138,
+  "bounds": {
+    "minlat": -30.8147983,
+    "minlon": -66.6082831,
+    "maxlat": -30.8143782,
+    "maxlon": -66.6077168
+  },
+  "geometry": [
+    { "lat": -30.8146502, "lon": -66.6082831 },
+    { "lat": -30.8143782, "lon": -66.6078455 },
+    { "lat": -30.8145219, "lon": -66.6077168 },
+    { "lat": -30.8147983, "lon": -66.6081596 },
+    { "lat": -30.8146502, "lon": -66.6082831 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de la Salud"
+  }
+},
+{
+  "type": "way",
+  "id": 910275938,
+  "bounds": {
+    "minlat": -30.8091249,
+    "minlon": -66.5995718,
+    "maxlat": -30.8089476,
+    "maxlon": -66.5986142
+  },
+  "geometry": [
+    { "lat": -30.8090556, "lon": -66.5995718 },
+    { "lat": -30.8089476, "lon": -66.5986240 },
+    { "lat": -30.8091114, "lon": -66.5986142 },
+    { "lat": -30.8090979, "lon": -66.5986752 },
+    { "lat": -30.8091131, "lon": -66.5990605 },
+    { "lat": -30.8091232, "lon": -66.5991923 },
+    { "lat": -30.8091249, "lon": -66.5993279 },
+    { "lat": -30.8091012, "lon": -66.5994597 },
+    { "lat": -30.8090556, "lon": -66.5995718 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 910275939,
+  "bounds": {
+    "minlat": -30.8073216,
+    "minlon": -66.6008850,
+    "maxlat": -30.8071570,
+    "maxlon": -66.6004861
+  },
+  "geometry": [
+    { "lat": -30.8073216, "lon": -66.6008850 },
+    { "lat": -30.8071570, "lon": -66.6006145 },
+    { "lat": -30.8071658, "lon": -66.6005426 },
+    { "lat": -30.8072393, "lon": -66.6004861 },
+    { "lat": -30.8073216, "lon": -66.6008850 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 910275941,
+  "bounds": {
+    "minlat": -30.8048622,
+    "minlon": -66.6146506,
+    "maxlat": -30.8047051,
+    "maxlon": -66.6142169
+  },
+  "geometry": [
+    { "lat": -30.8047516, "lon": -66.6146257 },
+    { "lat": -30.8047051, "lon": -66.6142508 },
+    { "lat": -30.8048428, "lon": -66.6142169 },
+    { "lat": -30.8048622, "lon": -66.6142937 },
+    { "lat": -30.8048622, "lon": -66.6143796 },
+    { "lat": -30.8048351, "lon": -66.6146506 },
+    { "lat": -30.8047516, "lon": -66.6146257 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plazoleta Juan F Quiroga"
+  }
+},
+{
+  "type": "way",
+  "id": 910275942,
+  "bounds": {
+    "minlat": -30.8048303,
+    "minlon": -66.6149790,
+    "maxlat": -30.8047468,
+    "maxlon": -66.6146780
+  },
+  "geometry": [
+    { "lat": -30.8047468, "lon": -66.6146780 },
+    { "lat": -30.8048303, "lon": -66.6146923 },
+    { "lat": -30.8047802, "lon": -66.6149790 },
+    { "lat": -30.8047468, "lon": -66.6146780 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plazoleta Juan F Quiroga"
+  }
+},
+{
+  "type": "way",
+  "id": 910275946,
+  "bounds": {
+    "minlat": -30.8047721,
+    "minlon": -66.6080198,
+    "maxlat": -30.8043933,
+    "maxlon": -66.6066668
+  },
+  "geometry": [
+    { "lat": -30.8046851, "lon": -66.6080198 },
+    { "lat": -30.8047721, "lon": -66.6079841 },
+    { "lat": -30.8043933, "lon": -66.6066668 },
+    { "lat": -30.8044035, "lon": -66.6071258 },
+    { "lat": -30.8044291, "lon": -66.6073999 },
+    { "lat": -30.8046851, "lon": -66.6080198 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plazoleta Evita"
+  }
+},
+{
+  "type": "way",
+  "id": 910278551,
+  "bounds": {
+    "minlat": -30.8153212,
+    "minlon": -66.6090821,
+    "maxlat": -30.8147052,
+    "maxlon": -66.6082348
+  },
+  "geometry": [
+    { "lat": -30.8151668, "lon": -66.6090821 },
+    { "lat": -30.8153212, "lon": -66.6089434 },
+    { "lat": -30.8148625, "lon": -66.6082348 },
+    { "lat": -30.8147052, "lon": -66.6083854 },
+    { "lat": -30.8151668, "lon": -66.6090821 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza de la Salud"
+  }
+},
+{
+  "type": "way",
+  "id": 1001922410,
+  "bounds": {
+    "minlat": -30.8082709,
+    "minlon": -66.6037630,
+    "maxlat": -30.8078677,
+    "maxlon": -66.6034652
+  },
+  "geometry": [
+    { "lat": -30.8082709, "lon": -66.6037066 },
+    { "lat": -30.8080382, "lon": -66.6034652 },
+    { "lat": -30.8078677, "lon": -66.6035269 },
+    { "lat": -30.8079691, "lon": -66.6036637 },
+    { "lat": -30.8080382, "lon": -66.6037254 },
+    { "lat": -30.8080843, "lon": -66.6037630 },
+    { "lat": -30.8081718, "lon": -66.6037630 },
+    { "lat": -30.8082709, "lon": -66.6037066 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1155674326,
+  "bounds": {
+    "minlat": -30.8048225,
+    "minlon": -66.6142085,
+    "maxlat": -30.8046621,
+    "maxlon": -66.6139610
+  },
+  "geometry": [
+    { "lat": -30.8046995, "lon": -66.6142085 },
+    { "lat": -30.8048225, "lon": -66.6141743 },
+    { "lat": -30.8046621, "lon": -66.6139610 },
+    { "lat": -30.8046995, "lon": -66.6142085 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plazoleta Juan F Quiroga"
+  }
+}
+
+  ]
+}

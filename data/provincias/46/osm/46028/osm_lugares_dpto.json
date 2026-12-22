@@ -1,0 +1,258 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T09:45:23Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198399770,
+  "tags": {
+    "name": "Los Palacios",
+    "place": "village",
+    "population": "512",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6683047",
+    "wikipedia": "es:Los Palacios (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198400401,
+  "tags": {
+    "name": "Los Tambillos",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198405501,
+  "tags": {
+    "name": "Nacimienta",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409081,
+  "tags": {
+    "name": "Panacán",
+    "place": "village",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409767,
+  "tags": {
+    "name": "Paso San Isidro",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198413324,
+  "tags": {
+    "name": "Puerto Alegre",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198417234,
+  "tags": {
+    "name": "Rivadavia",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198423652,
+  "tags": {
+    "name": "Santa Clara",
+    "place": "village",
+    "population": "2525",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7419306",
+    "wikipedia": "es:Santa Clara (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198433667,
+  "tags": {
+    "name": "Villa Castelli",
+    "place": "village",
+    "population": "1333",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q3558487",
+    "wikipedia": "es:Villa Castelli"
+  }
+},
+{
+  "type": "node",
+  "id": 198452024,
+  "tags": {
+    "addr:city": "Guandacol",
+    "addr:country": "AR",
+    "addr:postcode": "5353",
+    "addr:street": "San Martín",
+    "name": "Guandacol",
+    "place": "village",
+    "population": "2525",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q3778181",
+    "wikipedia": "es:Guandacol"
+  }
+},
+{
+  "type": "node",
+  "id": 802436849,
+  "tags": {
+    "ele": "1400",
+    "name": "Guanchín",
+    "place": "village",
+    "population": "284",
+    "wikidata": "Q5613582",
+    "wikipedia": "es:Guanchín"
+  }
+},
+{
+  "type": "node",
+  "id": 3605626737,
+  "tags": {
+    "name": "Aicuña",
+    "place": "village",
+    "population": "219",
+    "wikidata": "Q4058877",
+    "wikipedia": "es:Aicuña"
+  }
+},
+{
+  "type": "node",
+  "id": 3605638348,
+  "tags": {
+    "name": "El Cardón",
+    "place": "hamlet",
+    "wikidata": "Q140327511"
+  }
+},
+{
+  "type": "node",
+  "id": 3722703808,
+  "tags": {
+    "ele": "1155",
+    "is_in:state": "La Rioja",
+    "name": "Villa Unión",
+    "place": "village",
+    "population": "4931",
+    "wikidata": "Q2535733",
+    "wikipedia": "es:Villa Unión (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 3936113163,
+  "tags": {
+    "ele": "1458",
+    "name": "Miranda",
+    "place": "village",
+    "population": "171",
+    "wikidata": "Q6872775",
+    "wikipedia": "es:Miranda (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 4428577017,
+  "tags": {
+    "name": "Banda Florida",
+    "place": "village",
+    "population": "4931",
+    "wikidata": "Q4854289",
+    "wikipedia": "es:Banda Florida"
+  }
+},
+{
+  "type": "node",
+  "id": 4914920040,
+  "tags": {
+    "name": "Pagancillo",
+    "place": "village",
+    "population": "861",
+    "wikidata": "Q5480855",
+    "wikipedia": "es:Pagancillo"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772201,
+  "tags": {
+    "ele": "1200.316",
+    "name": "El Bañado",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772204,
+  "tags": {
+    "ele": "1512.514",
+    "name": "Los Pastillos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772208,
+  "tags": {
+    "ele": "1250",
+    "name": "Villa Ester",
+    "place": "hamlet",
+    "wikidata": "Q140295305"
+  }
+},
+{
+  "type": "node",
+  "id": 5213772209,
+  "tags": {
+    "ele": "1250",
+    "name": "El Fuerte",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5219043298,
+  "tags": {
+    "name": "Gualcamayo",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5219043299,
+  "tags": {
+    "name": "Indio Muerto",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5519584861,
+  "tags": {
+    "name": "J. Argañaraz",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

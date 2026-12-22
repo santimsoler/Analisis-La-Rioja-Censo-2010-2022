@@ -1,0 +1,176 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-24T11:04:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198399443,
+  "tags": {
+    "name": "Los Molinos",
+    "place": "village",
+    "population": "244",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6682976",
+    "wikipedia": "es:Los Molinos (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198400987,
+  "tags": {
+    "name": "Machigasta",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6723571",
+    "wikipedia": "es:Machigasta"
+  }
+},
+{
+  "type": "node",
+  "id": 198422709,
+  "tags": {
+    "name": "San Pedro",
+    "place": "village",
+    "population": "298",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7415099",
+    "wikipedia": "es:San Pedro (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198429343,
+  "tags": {
+    "name": "Termas Santa Teresita",
+    "place": "village",
+    "population": "124",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7702575",
+    "wikipedia": "es:Termas de Santa Teresita"
+  }
+},
+{
+  "type": "node",
+  "id": 198431985,
+  "tags": {
+    "name": "Udpinango",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q25407886",
+    "wikipedia": "es:Udpinango"
+  }
+},
+{
+  "type": "node",
+  "id": 198435226,
+  "tags": {
+    "name": "Villa Mazán",
+    "place": "village",
+    "population": "1090",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7930434",
+    "wikipedia": "es:Villa Mazán"
+  }
+},
+{
+  "type": "node",
+  "id": 198438032,
+  "tags": {
+    "name": "Aimogasta",
+    "place": "town",
+    "population": "12249",
+    "source_ref": "http://geoengine.nga.mil/ftpdir/archive/vpf_data/v0soa.tar.gz",
+    "wikidata": "Q1821525",
+    "wikipedia": "es:Aimogasta"
+  }
+},
+{
+  "type": "node",
+  "id": 198439186,
+  "tags": {
+    "name": "Anillaco",
+    "place": "village",
+    "population": "1365",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2103589",
+    "wikipedia": "es:Anillaco"
+  }
+},
+{
+  "type": "node",
+  "id": 198439187,
+  "tags": {
+    "name": "Aminga",
+    "place": "village",
+    "population": "833",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q940540",
+    "wikipedia": "es:Aminga"
+  }
+},
+{
+  "type": "node",
+  "id": 198439202,
+  "tags": {
+    "name": "Anjullón",
+    "place": "village",
+    "population": "418",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q539225",
+    "wikipedia": "es:Anjullón"
+  }
+},
+{
+  "type": "node",
+  "id": 198439333,
+  "tags": {
+    "name": "Arauco",
+    "place": "village",
+    "population": "852",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4784463",
+    "wikipedia": "es:Arauco (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198449963,
+  "tags": {
+    "name": "Estación Mazán",
+    "place": "village",
+    "population": "407",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5400034",
+    "wikipedia": "es:Estación Mazán"
+  }
+},
+{
+  "type": "node",
+  "id": 5214527192,
+  "tags": {
+    "name": "Bañado de los Pantanos",
+    "place": "village",
+    "population": "534",
+    "wikidata": "Q4875265",
+    "wikipedia": "es:Bañado de los Pantanos"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562346,
+  "tags": {
+    "name": "Santa Vera Cruz",
+    "place": "village",
+    "population": "123",
+    "wikidata": "Q7419972",
+    "wikipedia": "es:Santa Vera Cruz (La Rioja)"
+  }
+}
+
+  ]
+}

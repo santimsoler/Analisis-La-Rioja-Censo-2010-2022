@@ -1,0 +1,139 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-24T11:04:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198440707,
+  "tags": {
+    "fixme": "Poblacion estimada. Completar si se consigue el dato y borrar este fixme",
+    "name": "Bella Vista",
+    "place": "hamlet",
+    "population": "100",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikipedia": "es:Bella Vista (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198443345,
+  "tags": {
+    "name": "Chamical",
+    "place": "town",
+    "population": "12919",
+    "postal_code": "F5380",
+    "source_ref": "http://geoengine.nga.mil/ftpdir/archive/vpf_data/v0soa.tar.gz",
+    "wikidata": "Q2779417",
+    "wikimedia_commons": "Category:Chamical",
+    "wikipedia": "es:Chamical"
+  }
+},
+{
+  "type": "node",
+  "id": 198448365,
+  "tags": {
+    "name": "El Mollar",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198455317,
+  "tags": {
+    "name": "La Esperanza",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647953,
+  "tags": {
+    "ele": "599.23",
+    "name": "Santa Bárbara",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647954,
+  "tags": {
+    "ele": "624.535",
+    "name": "Santa Lucia",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647955,
+  "tags": {
+    "ele": "577.463",
+    "name": "Aguadita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647956,
+  "tags": {
+    "ele": "485.444",
+    "name": "Los Talar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647959,
+  "tags": {
+    "ele": "455.921",
+    "name": "Bajos de Lucas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647960,
+  "tags": {
+    "ele": "499.335",
+    "name": "San Nicolás",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647962,
+  "tags": {
+    "ele": "482.762",
+    "name": "Los Bordos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215647963,
+  "tags": {
+    "ele": "429.374",
+    "name": "La Cortada",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5770859650,
+  "tags": {
+    "name": "Polco",
+    "place": "hamlet",
+    "population": "80",
+    "wikidata": "Q7209221",
+    "wikipedia": "es:Polco"
+  }
+}
+
+  ]
+}
