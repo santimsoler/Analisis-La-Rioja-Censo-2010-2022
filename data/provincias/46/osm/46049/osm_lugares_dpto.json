@@ -1,0 +1,251 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T13:56:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198411047,
+  "tags": {
+    "name": "Pituil",
+    "place": "village",
+    "population": "849",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5663314",
+    "wikipedia": "es:Pituil"
+  }
+},
+{
+  "type": "node",
+  "id": 198411300,
+  "tags": {
+    "name": "Plaza Vieja",
+    "place": "village",
+    "population": "250",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7203673",
+    "wikipedia": "es:Plaza Vieja (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198423814,
+  "tags": {
+    "name": "Santa Cruz",
+    "place": "village",
+    "population": "221",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7419388",
+    "wikipedia": "es:Santa Cruz (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198425231,
+  "tags": {
+    "name": "Santo Domingo",
+    "place": "village",
+    "population": "93",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7420508",
+    "wikipedia": "es:Santo Domingo (La Rioja, Argentina)"
+  }
+},
+{
+  "type": "node",
+  "id": 198431817,
+  "tags": {
+    "name": "Tuyubil",
+    "place": "village",
+    "population": "72",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7857249",
+    "wikipedia": "es:Tuyubil"
+  }
+},
+{
+  "type": "node",
+  "id": 198438974,
+  "tags": {
+    "name": "Amuschina",
+    "place": "village",
+    "population": "28",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4749016",
+    "wikipedia": "es:Amuschinas"
+  }
+},
+{
+  "type": "node",
+  "id": 198439183,
+  "tags": {
+    "name": "Angulos",
+    "place": "village",
+    "population": "127",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q8199720",
+    "wikipedia": "es:Angulos"
+  }
+},
+{
+  "type": "node",
+  "id": 198439239,
+  "tags": {
+    "name": "Antinaco",
+    "place": "village",
+    "population": "102",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4774979",
+    "wikipedia": "es:Antinaco (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198441532,
+  "tags": {
+    "name": "Campanas",
+    "place": "village",
+    "population": "892",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2841460",
+    "wikipedia": "es:Campanas"
+  }
+},
+{
+  "type": "node",
+  "id": 198443479,
+  "tags": {
+    "name": "Chañarmuyo",
+    "place": "village",
+    "population": "268",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5088707",
+    "wikipedia": "es:Chañarmuyo"
+  }
+},
+{
+  "type": "node",
+  "id": 198446427,
+  "tags": {
+    "name": "Los corrales",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448779,
+  "tags": {
+    "name": "El Potrerillo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198450237,
+  "tags": {
+    "name": "Famatina",
+    "place": "village",
+    "population": "2466",
+    "postal_code": "F5365",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q58386",
+    "wikipedia": "es:Famatina"
+  }
+},
+{
+  "type": "node",
+  "id": 198453898,
+  "tags": {
+    "name": "Jumeal",
+    "place": "neighbourhood",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198456886,
+  "tags": {
+    "name": "La Mesada",
+    "place": "neighbourhood",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6463861",
+    "wikipedia": "en:La Mesada, Catamarca"
+  }
+},
+{
+  "type": "node",
+  "id": 535253853,
+  "tags": {
+    "name": "Bajo Carrizal",
+    "place": "village",
+    "population": "150",
+    "source:population": "INDEC 2010",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4848912",
+    "wikipedia": "es:Bajo Carrizal"
+  }
+},
+{
+  "type": "node",
+  "id": 3702161215,
+  "tags": {
+    "name": "Alto Carrizal",
+    "place": "village",
+    "population": "200",
+    "source:population": "INDEC 2010",
+    "wikidata": "Q4736780",
+    "wikipedia": "es:Alto Carrizal"
+  }
+},
+{
+  "type": "node",
+  "id": 3702578642,
+  "tags": {
+    "name": "Barrio Gali",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407556,
+  "tags": {
+    "name": "La Cuadra",
+    "place": "village",
+    "population": "122",
+    "wikidata": "Q16587421",
+    "wikipedia": "es:La Cuadra (Argentina)"
+  }
+},
+{
+  "type": "node",
+  "id": 6146042073,
+  "tags": {
+    "name": "Tres Piedras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6146043410,
+  "tags": {
+    "name": "El Agencal",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6146108895,
+  "tags": {
+    "name": "Los Berros",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

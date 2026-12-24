@@ -1,0 +1,804 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T13:53:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198399443,
+  "tags": {
+    "name": "Los Molinos",
+    "place": "village",
+    "population": "244",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6682976",
+    "wikipedia": "es:Los Molinos (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198409846,
+  "tags": {
+    "name": "Patquía",
+    "place": "village",
+    "population": "1808",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2287812",
+    "wikimedia_commons": "Category:Patquía",
+    "wikipedia": "es:Patquía"
+  }
+},
+{
+  "type": "node",
+  "id": 198409853,
+  "tags": {
+    "name": "Patquía Viejo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198410820,
+  "tags": {
+    "name": "Pinchas",
+    "place": "village",
+    "population": "390",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6076128",
+    "wikipedia": "es:Pinchas"
+  }
+},
+{
+  "type": "node",
+  "id": 198414567,
+  "tags": {
+    "name": "Balde de la Punta",
+    "place": "hamlet",
+    "population": "116",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4850382",
+    "wikipedia": "es:Balde de la Punta"
+  }
+},
+{
+  "type": "node",
+  "id": 198414866,
+  "tags": {
+    "name": "Punta de los Llanos",
+    "place": "village",
+    "population": "532",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7260571",
+    "wikipedia": "es:Punta de los Llanos"
+  }
+},
+{
+  "type": "node",
+  "id": 198421957,
+  "tags": {
+    "name": "San Martín",
+    "place": "village",
+    "population": "309",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7414869",
+    "wikipedia": "es:San Martín (Catamarca)"
+  }
+},
+{
+  "type": "node",
+  "id": 198422716,
+  "tags": {
+    "name": "San Pedro",
+    "place": "village",
+    "population": "372",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7415097",
+    "wikipedia": "es:San Pedro (Capayán)"
+  }
+},
+{
+  "type": "node",
+  "id": 198428430,
+  "tags": {
+    "name": "Talamuyuna",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198429153,
+  "tags": {
+    "name": "Telaritos",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198433555,
+  "tags": {
+    "name": "Villa Sanagasta",
+    "old_name": "Villa Bustos",
+    "place": "village",
+    "population": "2275",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q58388",
+    "wikipedia": "es:Villa Sanagasta"
+  }
+},
+{
+  "type": "node",
+  "id": 198437596,
+  "tags": {
+    "name": "Adolfo E. Carranza",
+    "place": "village",
+    "population": "32",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4684227",
+    "wikipedia": "es:Adolfo E. Carranza"
+  }
+},
+{
+  "type": "node",
+  "id": 198437698,
+  "tags": {
+    "name": "Agua Blanca",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4694423",
+    "wikipedia": "es:Agua Blanca (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198439033,
+  "tags": {
+    "name": "Anchico Nuevo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439186,
+  "tags": {
+    "name": "Anillaco",
+    "place": "village",
+    "population": "1365",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2103589",
+    "wikipedia": "es:Anillaco"
+  }
+},
+{
+  "type": "node",
+  "id": 198439187,
+  "tags": {
+    "name": "Aminga",
+    "place": "village",
+    "population": "833",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q940540",
+    "wikipedia": "es:Aminga"
+  }
+},
+{
+  "type": "node",
+  "id": 198439206,
+  "tags": {
+    "name": "Anquincila",
+    "place": "village",
+    "population": "200",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4770470",
+    "wikipedia": "es:Anquincila"
+  }
+},
+{
+  "type": "node",
+  "id": 198440618,
+  "tags": {
+    "name": "Bazán",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198441953,
+  "tags": {
+    "name": "Capayán",
+    "place": "village",
+    "population": "701",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q3656770",
+    "wikipedia": "es:Capayán (Catamarca)"
+  }
+},
+{
+  "type": "node",
+  "id": 198442439,
+  "tags": {
+    "name": "Carrizal",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198442836,
+  "tags": {
+    "name": "Cebollar",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q55811118"
+  }
+},
+{
+  "type": "node",
+  "id": 198444087,
+  "tags": {
+    "name": "Chumbicha",
+    "place": "village",
+    "population": "4029",
+    "source_ref": "http://geoengine.nga.mil/ftpdir/archive/vpf_data/v0soa.tar.gz",
+    "wikidata": "Q5116156",
+    "wikipedia": "es:Chumbicha"
+  }
+},
+{
+  "type": "node",
+  "id": 198444097,
+  "tags": {
+    "name": "Chuquis",
+    "place": "village",
+    "population": "236",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5116504",
+    "wikipedia": "es:Chuquis"
+  }
+},
+{
+  "type": "node",
+  "id": 198444548,
+  "tags": {
+    "name": "Cochangasta",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445758,
+  "tags": {
+    "name": "Comedero",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447480,
+  "tags": {
+    "name": "San Miguel",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198447619,
+  "tags": {
+    "name": "El Cantadero",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448203,
+  "tags": {
+    "name": "El Huaco",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448289,
+  "tags": {
+    "name": "El Médano",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448911,
+  "tags": {
+    "name": "El Quebracho",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448942,
+  "tags": {
+    "name": "Balde de La Punta",
+    "place": "hamlet",
+    "population": "116",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4850382",
+    "wikipedia": "es:Balde de la Punta"
+  }
+},
+{
+  "type": "node",
+  "id": 198449211,
+  "tags": {
+    "name": "El Sunchal",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198452996,
+  "tags": {
+    "name": "Ipizca",
+    "place": "hamlet",
+    "population": "305",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454740,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198454746,
+  "tags": {
+    "name": "La Calera",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198455317,
+  "tags": {
+    "name": "La Esperanza",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198456366,
+  "tags": {
+    "name": "La Lata",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198456606,
+  "tags": {
+    "name": "La Majada",
+    "place": "village",
+    "population": "154",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q263679",
+    "wikipedia": "es:La Majada (Catamarca)"
+  }
+},
+{
+  "type": "node",
+  "id": 198457801,
+  "tags": {
+    "capital": "4",
+    "name": "La Rioja",
+    "name:el": "Λα Ριόχα",
+    "name:en": "La Rioja",
+    "name:he": "לה ריוחה",
+    "name:ru": "Ла-Риоха",
+    "name:uk": "Ла-Ріоха",
+    "place": "city",
+    "population": "180219",
+    "wikidata": "Q44236",
+    "wikipedia": "es:La Rioja (ciudad)"
+  }
+},
+{
+  "type": "node",
+  "id": 198458127,
+  "tags": {
+    "name": "Las Cloacas",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458485,
+  "tags": {
+    "name": "Las Padercitas",
+    "place": "suburb",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458498,
+  "tags": {
+    "name": "Las Palmas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 4385364542,
+  "tags": {
+    "name": "Barrio Facundo Quiroga",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5207812424,
+  "tags": {
+    "ele": "603.686",
+    "name": "San Gerónimo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5207812425,
+  "tags": {
+    "ele": "750",
+    "name": "Trampasacha",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562345,
+  "tags": {
+    "name": "Puerta del Cura",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437677,
+  "tags": {
+    "name": "San Pedro",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437683,
+  "tags": {
+    "ele": "452.292",
+    "name": "El Tala",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437684,
+  "tags": {
+    "name": "Los Herreras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437687,
+  "tags": {
+    "ele": "477.4169999999999",
+    "name": "La Cañada",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437689,
+  "tags": {
+    "ele": "250",
+    "name": "La Antigua",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437690,
+  "tags": {
+    "ele": "374",
+    "name": "Pozo de La Yegua",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437691,
+  "tags": {
+    "ele": "397",
+    "name": "Puerto Del Valle",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437694,
+  "tags": {
+    "ele": "310.36",
+    "name": "San José",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437697,
+  "tags": {
+    "name": "El Plumerillo de Los Bazanes",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437700,
+  "tags": {
+    "ele": "342.03",
+    "name": "San Nicolás",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437704,
+  "tags": {
+    "ele": "334.295",
+    "name": "Ampata",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437707,
+  "tags": {
+    "ele": "397.118",
+    "name": "El Topón",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437710,
+  "tags": {
+    "ele": "349.464",
+    "name": "La Ramadita",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437711,
+  "tags": {
+    "ele": "617.144",
+    "name": "Villa Parisi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437712,
+  "tags": {
+    "ele": "780.981",
+    "name": "El Duraznillo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437713,
+  "tags": {
+    "ele": "858.3150000000001",
+    "name": "Las Cañas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437714,
+  "tags": {
+    "ele": "795.016",
+    "name": "La Lancha",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437719,
+  "tags": {
+    "ele": "340.116",
+    "name": "San Lorenzo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215437720,
+  "tags": {
+    "ele": "300",
+    "name": "El Rosario",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442221,
+  "tags": {
+    "ele": "300",
+    "name": "Las Catas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5215442229,
+  "tags": {
+    "ele": "1500",
+    "name": "Las Peñas",
+    "place": "hamlet",
+    "wikidata": "Q23542464",
+    "wikipedia": "es:Las Peñas (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 5394679597,
+  "tags": {
+    "name": "12 de Junio",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8398018666,
+  "tags": {
+    "name": "Los Olmos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8437875254,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8677744363,
+  "tags": {
+    "name": "Matadero",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8677744364,
+  "tags": {
+    "name": "Faldeo del Velasco Sur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8690929723,
+  "tags": {
+    "name": "San Bernardo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8690929730,
+  "tags": {
+    "name": "El Barreal",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8734821486,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8734821487,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8734821488,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8988643348,
+  "tags": {
+    "name": "Arquitecta Emeli Bestani",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10001315912,
+  "tags": {
+    "name": "El Quemado",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11105870894,
+  "tags": {
+    "name": "Los Cerros",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11590099788,
+  "tags": {
+    "alt_name": "Barrio Antipana",
+    "description": "30 Viviendas",
+    "name": "Antipana",
+    "place": "neighbourhood",
+    "source": "https://www.catamarcactual.com.ar/politica/2012/8/6/gobernadora-dej-inauguradas-viviendas-31494.html"
+  }
+},
+{
+  "type": "node",
+  "id": 12235056743,
+  "tags": {
+    "name": "Antartida III",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14127327197,
+  "tags": {
+    "name": "Santa Isabel",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

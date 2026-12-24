@@ -1,0 +1,284 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T14:09:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198400178,
+  "tags": {
+    "name": "Los Robles",
+    "place": "village",
+    "population": "524",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q6683249",
+    "wikipedia": "es:Los Robles"
+  }
+},
+{
+  "type": "node",
+  "id": 198411047,
+  "tags": {
+    "name": "Pituil",
+    "place": "village",
+    "population": "849",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5663314",
+    "wikipedia": "es:Pituil"
+  }
+},
+{
+  "type": "node",
+  "id": 198418339,
+  "tags": {
+    "name": "Salado",
+    "place": "village",
+    "population": "900",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5352066",
+    "wikipedia": "es:El Salado (Catamarca)"
+  }
+},
+{
+  "type": "node",
+  "id": 198418488,
+  "tags": {
+    "name": "Salicas",
+    "place": "village",
+    "population": "702",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7404449",
+    "wikipedia": "es:Salicas"
+  }
+},
+{
+  "type": "node",
+  "id": 198419485,
+  "tags": {
+    "name": "San Blas de los Sauces",
+    "place": "village",
+    "population": "1130",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2287790",
+    "wikipedia": "es:San Blas de los Sauces"
+  }
+},
+{
+  "type": "node",
+  "id": 198426075,
+  "tags": {
+    "name": "Schaqui",
+    "place": "village",
+    "population": "438",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5673017",
+    "wikipedia": "es:Schaqui"
+  }
+},
+{
+  "type": "node",
+  "id": 198427780,
+  "tags": {
+    "name": "Suriyaco",
+    "place": "village",
+    "population": "208",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7646381",
+    "wikipedia": "es:Suriyaco"
+  }
+},
+{
+  "type": "node",
+  "id": 198431817,
+  "tags": {
+    "name": "Tuyubil",
+    "place": "village",
+    "population": "72",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q7857249",
+    "wikipedia": "es:Tuyubil"
+  }
+},
+{
+  "type": "node",
+  "id": 198438515,
+  "tags": {
+    "name": "Alpasinche",
+    "place": "village",
+    "population": "450",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4734768",
+    "wikipedia": "es:Alpasinche"
+  }
+},
+{
+  "type": "node",
+  "id": 198438974,
+  "tags": {
+    "name": "Amuschina",
+    "place": "village",
+    "population": "28",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4749016",
+    "wikipedia": "es:Amuschinas"
+  }
+},
+{
+  "type": "node",
+  "id": 198439186,
+  "tags": {
+    "name": "Anillaco",
+    "place": "village",
+    "population": "1365",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q2103589",
+    "wikipedia": "es:Anillaco"
+  }
+},
+{
+  "type": "node",
+  "id": 198439239,
+  "tags": {
+    "name": "Antinaco",
+    "place": "village",
+    "population": "102",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q4774979",
+    "wikipedia": "es:Antinaco (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 198443119,
+  "tags": {
+    "name": "Cerro Negro",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198444097,
+  "tags": {
+    "name": "Chuquis",
+    "place": "village",
+    "population": "236",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5116504",
+    "wikipedia": "es:Chuquis"
+  }
+},
+{
+  "type": "node",
+  "id": 198446758,
+  "tags": {
+    "name": "Cuipán",
+    "place": "village",
+    "population": "379",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5192751",
+    "wikipedia": "es:Cuipán"
+  }
+},
+{
+  "type": "node",
+  "id": 2796845670,
+  "tags": {
+    "name": "El Pueblito",
+    "place": "hamlet",
+    "population": "58",
+    "source": "GNS,bing",
+    "wikidata": "Q5351933",
+    "wikipedia": "es:El Pueblito (Catamarca)"
+  }
+},
+{
+  "type": "node",
+  "id": 5206923583,
+  "tags": {
+    "ele": "1411.043",
+    "name": "La Isla",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407522,
+  "tags": {
+    "name": "Las Talas",
+    "place": "village",
+    "population": "334",
+    "wikidata": "Q6492450",
+    "wikipedia": "es:Las Talas (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407523,
+  "tags": {
+    "name": "Andolucas",
+    "place": "village",
+    "population": "155",
+    "wikidata": "Q4754527",
+    "wikipedia": "es:Andolucas"
+  }
+},
+{
+  "type": "node",
+  "id": 5214407524,
+  "tags": {
+    "name": "Chaupihuasi",
+    "place": "village",
+    "population": "203",
+    "wikidata": "Q5088359",
+    "wikipedia": "es:Chaupihuasi"
+  }
+},
+{
+  "type": "node",
+  "id": 5214562346,
+  "tags": {
+    "name": "Santa Vera Cruz",
+    "place": "village",
+    "population": "123",
+    "wikidata": "Q7419972",
+    "wikipedia": "es:Santa Vera Cruz (La Rioja)"
+  }
+},
+{
+  "type": "node",
+  "id": 5487042737,
+  "tags": {
+    "name": "Monseñor Enrique Angelelli",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5792870732,
+  "tags": {
+    "name": "Cordobita",
+    "place": "hamlet",
+    "population": "61",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q5170032",
+    "wikipedia": "es:Cordobita"
+  }
+},
+{
+  "type": "node",
+  "id": 5792872730,
+  "tags": {
+    "name": "Los Balverdis",
+    "place": "hamlet",
+    "wikidata": "Q6682482",
+    "wikipedia": "es:Los Balverdi"
+  }
+}
+
+  ]
+}

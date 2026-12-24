@@ -1,0 +1,547 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T13:50:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 5187536449,
+  "lat": -28.5607958,
+  "lon": -66.8166790,
+  "tags": {
+    "addr:city": "Aimogasta",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 174",
+    "official_name": "Escuela Nº 174",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 5187536450,
+  "lat": -28.5612952,
+  "lon": -66.8165717,
+  "tags": {
+    "addr:city": "Aimogasta",
+    "addr:street": "Manuel Dorrego",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario 17",
+    "official_name": "Colegio Secundario Nº 17",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 7387098577,
+  "lat": -28.5580258,
+  "lon": -66.7927335,
+  "tags": {
+    "addr:city": "Arauco",
+    "addr:full": "Casimiro Godoy S/N",
+    "addr:place": "Arauco",
+    "amenity": "hospital",
+    "description": "Bajo riesgo con internación simple",
+    "healthcare": "hospital",
+    "name": "Hospital Zonal San Nicolas - Aimogasta",
+    "operator:type": "public",
+    "ref:sisa_codigo": "10460072155037",
+    "ref:sisa_tipologia": "ESCIG",
+    "source": "sedronar.gov.ar | Public Domain (PD)",
+    "wikidata": "Q105133233"
+  }
+},
+{
+  "type": "node",
+  "id": 11226275804,
+  "lat": -28.5543580,
+  "lon": -66.8132378,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Iglesia Inmaculada Concepción",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 11226275805,
+  "lat": -28.5537007,
+  "lon": -66.8114179,
+  "tags": {
+    "addr:city": "Aimogasta",
+    "addr:street": "20 de mayo",
+    "amenity": "townhall",
+    "name": "Municipalidad de Aimogasta"
+  }
+},
+{
+  "type": "node",
+  "id": 11226275808,
+  "lat": -28.5550978,
+  "lon": -66.8076682,
+  "tags": {
+    "amenity": "police",
+    "name": "Policía"
+  }
+},
+{
+  "type": "node",
+  "id": 11226275810,
+  "lat": -28.5830332,
+  "lon": -66.7931038,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Capilla",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 11226275812,
+  "lat": -28.5670323,
+  "lon": -66.7977735,
+  "tags": {
+    "amenity": "police",
+    "name": "Gendarmería Nacional"
+  }
+},
+{
+  "type": "node",
+  "id": 11973944657,
+  "lat": -28.5589212,
+  "lon": -66.8044029,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Terminal de Omnibus Aimogasta",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13542200313,
+  "lat": -28.5511569,
+  "lon": -66.8116380,
+  "tags": {
+    "addr:city": "Arauco",
+    "addr:street": "20 de mayo",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 257 José de San Martín",
+    "official_name": "Escuela N° 257 José de San Martín",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 13542200314,
+  "lat": -28.5518460,
+  "lon": -66.8114292,
+  "tags": {
+    "addr:city": "Arauco",
+    "addr:street": "20 de mayo",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Cornelio Sánchez Oviedo",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 13542200321,
+  "lat": -28.5439092,
+  "lon": -66.8152948,
+  "tags": {
+    "addr:street": "Hipólito Yrigoyen",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 256 Gregoria Matorras de San Martín",
+    "official_name": "Escuela N° 256 Gregoria Matorras de San Martín",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 121183313,
+  "bounds": {
+    "minlat": -28.5543413,
+    "minlon": -66.8142535,
+    "maxlat": -28.5530557,
+    "maxlon": -66.8127145
+  },
+  "geometry": [
+    { "lat": -28.5543413, "lon": -66.8139400 },
+    { "lat": -28.5540499, "lon": -66.8127145 },
+    { "lat": -28.5530557, "lon": -66.8130572 },
+    { "lat": -28.5533471, "lon": -66.8142535 },
+    { "lat": -28.5543413, "lon": -66.8139400 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza San Martín"
+  }
+},
+{
+  "type": "way",
+  "id": 128829305,
+  "bounds": {
+    "minlat": -28.5605761,
+    "minlon": -66.8102106,
+    "maxlat": -28.5603933,
+    "maxlon": -66.8098986
+  },
+  "geometry": [
+    { "lat": -28.5605453, "lon": -66.8102106 },
+    { "lat": -28.5603933, "lon": -66.8099435 },
+    { "lat": -28.5605303, "lon": -66.8098986 },
+    { "lat": -28.5605761, "lon": -66.8101935 },
+    { "lat": -28.5605453, "lon": -66.8102106 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 169172148,
+  "bounds": {
+    "minlat": -28.5833553,
+    "minlon": -66.7930736,
+    "maxlat": -28.5823294,
+    "maxlon": -66.7919180
+  },
+  "geometry": [
+    { "lat": -28.5833553, "lon": -66.7927336 },
+    { "lat": -28.5830643, "lon": -66.7919180 },
+    { "lat": -28.5823294, "lon": -66.7922580 },
+    { "lat": -28.5826204, "lon": -66.7930736 },
+    { "lat": -28.5833553, "lon": -66.7927336 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 244076828,
+  "bounds": {
+    "minlat": -28.5513442,
+    "minlon": -66.8181788,
+    "maxlat": -28.5487605,
+    "maxlon": -66.8169371
+  },
+  "geometry": [
+    { "lat": -28.5490212, "lon": -66.8181788 },
+    { "lat": -28.5489251, "lon": -66.8181093 },
+    { "lat": -28.5487605, "lon": -66.8173922 },
+    { "lat": -28.5488158, "lon": -66.8172895 },
+    { "lat": -28.5511424, "lon": -66.8169371 },
+    { "lat": -28.5513442, "lon": -66.8178262 },
+    { "lat": -28.5490212, "lon": -66.8181788 }
+  ],
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Cementerio Municipal"
+  }
+},
+{
+  "type": "way",
+  "id": 535255054,
+  "bounds": {
+    "minlat": -28.5615362,
+    "minlon": -66.8167525,
+    "maxlat": -28.5612633,
+    "maxlon": -66.8163454
+  },
+  "geometry": [
+    { "lat": -28.5613617, "lon": -66.8167525 },
+    { "lat": -28.5615362, "lon": -66.8166874 },
+    { "lat": -28.5614378, "lon": -66.8163454 },
+    { "lat": -28.5612633, "lon": -66.8164105 },
+    { "lat": -28.5613617, "lon": -66.8167525 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1066824100,
+  "bounds": {
+    "minlat": -28.5656780,
+    "minlon": -66.7939224,
+    "maxlat": -28.5654217,
+    "maxlon": -66.7933434
+  },
+  "geometry": [
+    { "lat": -28.5654217, "lon": -66.7939014 },
+    { "lat": -28.5654484, "lon": -66.7933434 },
+    { "lat": -28.5656780, "lon": -66.7933457 },
+    { "lat": -28.5654750, "lon": -66.7938734 },
+    { "lat": -28.5654525, "lon": -66.7939224 },
+    { "lat": -28.5654217, "lon": -66.7939014 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1066824101,
+  "bounds": {
+    "minlat": -28.5651392,
+    "minlon": -66.8015666,
+    "maxlat": -28.5641892,
+    "maxlon": -66.8004001
+  },
+  "geometry": [
+    { "lat": -28.5651392, "lon": -66.8004095 },
+    { "lat": -28.5651058, "lon": -66.8004001 },
+    { "lat": -28.5642290, "lon": -66.8006164 },
+    { "lat": -28.5642006, "lon": -66.8006379 },
+    { "lat": -28.5641892, "lon": -66.8006767 },
+    { "lat": -28.5643387, "lon": -66.8014804 },
+    { "lat": -28.5643671, "lon": -66.8015450 },
+    { "lat": -28.5644087, "lon": -66.8015644 },
+    { "lat": -28.5644561, "lon": -66.8015666 },
+    { "lat": -28.5645034, "lon": -66.8015580 },
+    { "lat": -28.5645450, "lon": -66.8015386 },
+    { "lat": -28.5645866, "lon": -66.8015041 },
+    { "lat": -28.5646491, "lon": -66.8014394 },
+    { "lat": -28.5647664, "lon": -66.8012671 },
+    { "lat": -28.5648535, "lon": -66.8011055 },
+    { "lat": -28.5650673, "lon": -66.8006314 },
+    { "lat": -28.5651316, "lon": -66.8004806 },
+    { "lat": -28.5651392, "lon": -66.8004095 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Nasif Estéfano"
+  }
+},
+{
+  "type": "way",
+  "id": 1066824106,
+  "bounds": {
+    "minlat": -28.5662964,
+    "minlon": -66.7982060,
+    "maxlat": -28.5657970,
+    "maxlon": -66.7972593
+  },
+  "geometry": [
+    { "lat": -28.5659319, "lon": -66.7982060 },
+    { "lat": -28.5657970, "lon": -66.7981747 },
+    { "lat": -28.5661092, "lon": -66.7973417 },
+    { "lat": -28.5661591, "lon": -66.7972877 },
+    { "lat": -28.5662065, "lon": -66.7972593 },
+    { "lat": -28.5662964, "lon": -66.7972593 },
+    { "lat": -28.5659319, "lon": -66.7982060 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1066824107,
+  "bounds": {
+    "minlat": -28.5660043,
+    "minlon": -66.7949563,
+    "maxlat": -28.5654475,
+    "maxlon": -66.7947744
+  },
+  "geometry": [
+    { "lat": -28.5659344, "lon": -66.7949563 },
+    { "lat": -28.5660043, "lon": -66.7948085 },
+    { "lat": -28.5654475, "lon": -66.7947744 },
+    { "lat": -28.5659344, "lon": -66.7949563 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1066824113,
+  "bounds": {
+    "minlat": -28.5565826,
+    "minlon": -66.8059255,
+    "maxlat": -28.5549263,
+    "maxlon": -66.8044519
+  },
+  "geometry": [
+    { "lat": -28.5549263, "lon": -66.8052761 },
+    { "lat": -28.5549440, "lon": -66.8052134 },
+    { "lat": -28.5549932, "lon": -66.8051305 },
+    { "lat": -28.5562501, "lon": -66.8044788 },
+    { "lat": -28.5563170, "lon": -66.8044519 },
+    { "lat": -28.5563505, "lon": -66.8044855 },
+    { "lat": -28.5565826, "lon": -66.8050790 },
+    { "lat": -28.5550601, "lon": -66.8059255 },
+    { "lat": -28.5549263, "lon": -66.8052761 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1066824115,
+  "bounds": {
+    "minlat": -28.5421759,
+    "minlon": -66.8173419,
+    "maxlat": -28.5415660,
+    "maxlon": -66.8166701
+  },
+  "geometry": [
+    { "lat": -28.5421759, "lon": -66.8173419 },
+    { "lat": -28.5420401, "lon": -66.8166880 },
+    { "lat": -28.5420106, "lon": -66.8166701 },
+    { "lat": -28.5415896, "lon": -66.8168202 },
+    { "lat": -28.5415660, "lon": -66.8168515 },
+    { "lat": -28.5415660, "lon": -66.8169008 },
+    { "lat": -28.5415877, "lon": -66.8169904 },
+    { "lat": -28.5420952, "lon": -66.8173173 },
+    { "lat": -28.5421759, "lon": -66.8173419 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1066824121,
+  "bounds": {
+    "minlat": -28.5372060,
+    "minlon": -66.7901186,
+    "maxlat": -28.5364793,
+    "maxlon": -66.7894284
+  },
+  "geometry": [
+    { "lat": -28.5365077, "lon": -66.7895178 },
+    { "lat": -28.5369096, "lon": -66.7894284 },
+    { "lat": -28.5370341, "lon": -66.7897150 },
+    { "lat": -28.5372060, "lon": -66.7899861 },
+    { "lat": -28.5366498, "lon": -66.7901186 },
+    { "lat": -28.5366065, "lon": -66.7900924 },
+    { "lat": -28.5364793, "lon": -66.7896148 },
+    { "lat": -28.5365077, "lon": -66.7895178 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1066917884,
+  "bounds": {
+    "minlat": -28.5459183,
+    "minlon": -66.8240688,
+    "maxlat": -28.5451091,
+    "maxlon": -66.8229843
+  },
+  "geometry": [
+    { "lat": -28.5459183, "lon": -66.8239148 },
+    { "lat": -28.5453418, "lon": -66.8240688 },
+    { "lat": -28.5451091, "lon": -66.8231507 },
+    { "lat": -28.5457180, "lon": -66.8229843 },
+    { "lat": -28.5459183, "lon": -66.8239148 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1423962752,
+  "bounds": {
+    "minlat": -28.5482829,
+    "minlon": -66.8161889,
+    "maxlat": -28.5469697,
+    "maxlon": -66.8149175
+  },
+  "geometry": [
+    { "lat": -28.5471856, "lon": -66.8161889 },
+    { "lat": -28.5469697, "lon": -66.8152417 },
+    { "lat": -28.5480670, "lon": -66.8149175 },
+    { "lat": -28.5482829, "lon": -66.8158649 },
+    { "lat": -28.5471856, "lon": -66.8161889 }
+  ],
+  "tags": {
+    "capacity": "800",
+    "leisure": "stadium",
+    "name": "Club Sportivo San Francisco",
+    "operator": "Club Sportivo San Francisco",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1423970276,
+  "bounds": {
+    "minlat": -28.5626540,
+    "minlon": -66.8102510,
+    "maxlat": -28.5608816,
+    "maxlon": -66.8085670
+  },
+  "geometry": [
+    { "lat": -28.5620635, "lon": -66.8099022 },
+    { "lat": -28.5620507, "lon": -66.8099063 },
+    { "lat": -28.5618864, "lon": -66.8099600 },
+    { "lat": -28.5614293, "lon": -66.8101101 },
+    { "lat": -28.5609637, "lon": -66.8102510 },
+    { "lat": -28.5608816, "lon": -66.8099153 },
+    { "lat": -28.5612697, "lon": -66.8097931 },
+    { "lat": -28.5610903, "lon": -66.8091010 },
+    { "lat": -28.5614075, "lon": -66.8090005 },
+    { "lat": -28.5614261, "lon": -66.8090324 },
+    { "lat": -28.5615256, "lon": -66.8089970 },
+    { "lat": -28.5616157, "lon": -66.8088377 },
+    { "lat": -28.5624685, "lon": -66.8085670 },
+    { "lat": -28.5626540, "lon": -66.8093247 },
+    { "lat": -28.5619749, "lon": -66.8095402 },
+    { "lat": -28.5620635, "lon": -66.8099022 }
+  ],
+  "tags": {
+    "addr:city": "Aimogasta",
+    "leisure": "sports_centre",
+    "name": "Club Atlético Chacarita Juniors",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1424119839,
+  "bounds": {
+    "minlat": -28.5823875,
+    "minlon": -66.7938413,
+    "maxlat": -28.5806731,
+    "maxlon": -66.7922795
+  },
+  "geometry": [
+    { "lat": -28.5809958, "lon": -66.7938413 },
+    { "lat": -28.5806731, "lon": -66.7928659 },
+    { "lat": -28.5820394, "lon": -66.7922795 },
+    { "lat": -28.5820923, "lon": -66.7922795 },
+    { "lat": -28.5822965, "lon": -66.7929111 },
+    { "lat": -28.5823429, "lon": -66.7930547 },
+    { "lat": -28.5823566, "lon": -66.7930971 },
+    { "lat": -28.5823875, "lon": -66.7931926 },
+    { "lat": -28.5823844, "lon": -66.7932457 },
+    { "lat": -28.5821219, "lon": -66.7933582 },
+    { "lat": -28.5809958, "lon": -66.7938413 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Club Social y Deportivo Santa Rosa",
+    "sport": "soccer"
+  }
+}
+
+  ]
+}
